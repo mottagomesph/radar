@@ -1,7 +1,7 @@
 /* Gerado por ferramentas/injetar-farol.py a partir de reports.json.
    Nao edite aqui: edite reports.json e rode o script. */
 window.RADAR = {
-  "atualizado": "2026-11-04",
+  "atualizado": "2026-12-01",
   "github": {
     "usuario": "mottagomesph",
     "repo": "radar",
@@ -139,6 +139,20 @@ window.RADAR = {
       "fichas": 8,
       "produzido": "2026-11-02",
       "descricao": "Triagem dos Informativos de Jurisprudência do STJ n. 904 a 907 (outubro de 2026) para concursos de outorga de delegações de notas e de registro."
+    },
+    {
+      "slug": "stj-2026-nov",
+      "arquivo": "relatorios/stj-2026-nov.html",
+      "titulo": "Jurisprudência do STJ — novembro de 2026",
+      "orgao": "STJ",
+      "tipo": "jurisprudencia",
+      "inicio": "2026-11",
+      "fim": "2026-11",
+      "periodo": "novembro de 2026",
+      "fonte": "Informativos 908 a 911",
+      "fichas": 14,
+      "produzido": "2026-12-01",
+      "descricao": "Triagem dos Informativos de Jurisprudência do STJ n. 908 a 911 (novembro de 2026) para concursos de outorga de delegações de notas e de registro."
     },
     {
       "slug": "cnj-2024-s2",

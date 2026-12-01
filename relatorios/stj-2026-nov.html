@@ -1,0 +1,995 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STJ novembro 2026 · Serventias</title>
+<meta name="description" content="Triagem dos Informativos de Jurisprudência do STJ n. 908 a 911 (novembro de 2026) para concursos de outorga de delegações de notas e de registro.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<style>
+/* VOICE: documento jurídico sóbrio. IDEA: ficha de caderno de revisão. PICTURE: painel de abertura com contadores.
+   COLOUR and TYPE: creme e tinta, acento laranja-vermelho, azul só nos destaques, verde só em conferida; Newsreader, Inter Tight, IBM Plex Mono.
+   LAYOUT: índice lateral fixo, coluna de leitura de 68 caracteres. Temas claro e escuro. */
+:root{
+  color-scheme:light dark;
+  --paper:#F4F2EE; --paper-2:#EAE7E1; --white:#FBFAF8;
+  --ink:#151515; --ink-2:#3B3A38; --muted:#7A766F; --line:#D6D1C8; --line-2:#BDB7AC;
+  --night:#161616; --night-2:#232323; --night-line:#3A3A3A; --night-ink:#EDEAE4; --night-muted:#9A958C;
+  --accent:#FF5B45; --accent-ink:#151515; --accent-soft:#FFE7E2; --accent-deep:#D9412D;
+  --hl:#3D47D9; --hl-soft:#E6E8FB;          /* reservado ao grupo de destaques */
+  --ok:#1E8A5A; --ok-soft:#E3F1E8;          /* exclusivo do estado conferida */
+  --sans:"Inter Tight","Helvetica Neue",Arial,system-ui,sans-serif;
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  --measure:68ch; --tb-h:64px; --cut:22px;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-padding-top:calc(var(--tb-h) + 20px)}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1280px;margin:0 auto;padding-inline:28px}
+.mono{font-family:var(--mono)}
+.up{text-transform:uppercase;letter-spacing:.08em}
+
+/* ---------- barra superior ---------- */
+.topbar{border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:58px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--sans);font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+.brand svg{width:20px;height:20px}
+.topbar nav{display:flex;align-items:center;gap:22px;font-family:var(--sans);font-size:13px;color:var(--ink-2)}
+.topbar nav a{text-decoration:none}
+.topbar nav a:hover{color:var(--accent-deep)}
+.radar-voltar{display:inline-flex;align-items:center;gap:6px;font-family:var(--sans);font-size:13px;font-weight:500;text-decoration:none;color:var(--ink);border:1px solid var(--ink);padding:6px 12px}
+.radar-voltar:hover{background:var(--ink);color:var(--paper)}
+
+/* ---------- herói ---------- */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 340px;border:1px solid var(--line);border-top:0;margin-bottom:0}
+.hero-main{background:var(--accent);color:var(--accent-ink);padding:34px 36px 30px;display:flex;flex-direction:column;justify-content:space-between;min-height:360px}
+.hero-kicker{display:flex;justify-content:space-between;gap:16px;font-family:var(--sans);font-size:12.5px;font-weight:500;letter-spacing:.08em;text-transform:uppercase}
+.hero h1{font-family:var(--sans);font-weight:600;font-size:clamp(44px,7.4vw,104px);line-height:.9;letter-spacing:-.045em;text-transform:uppercase;margin:46px 0 0}
+.hero h1 .row{display:flex;align-items:center;gap:.22em;flex-wrap:wrap}
+.hero h1 .dash{display:inline-block;width:1.25em;height:.075em;background:currentColor;margin-top:.08em}
+.hero h1 .aside{font-size:13.5px;line-height:1.35;letter-spacing:0;text-transform:none;font-weight:400;max-width:22ch;align-self:center}
+.hero-side{display:grid;grid-template-rows:auto 1fr auto;border-left:1px solid var(--line)}
+.side-intro{margin:0;background:var(--white);padding:26px 24px;font-family:var(--sans);font-size:14.5px;line-height:1.45;color:var(--ink-2);border-bottom:1px solid var(--line)}
+.overview{background:var(--night-2);color:var(--night-ink);padding:18px 24px 20px;font-family:var(--sans)}
+.overview h2{font-size:13px;font-weight:500;margin:0 0 10px;padding-bottom:10px;border-bottom:1px solid var(--night-line);letter-spacing:.02em}
+.overview dl{display:grid;grid-template-columns:96px 1fr;gap:8px 10px;margin:0;font-size:12.5px}
+.overview dt{color:var(--night-muted)}
+.overview dd{margin:0}
+.go{display:flex;flex-direction:column;justify-content:space-between;background:var(--accent);color:var(--ink);padding:18px 24px 16px;min-height:150px;text-decoration:none;border-top:1px solid var(--accent-deep)}
+.go svg{width:58px;height:58px;stroke:currentColor;stroke-width:5;fill:none;align-self:flex-end;transition:transform .25s}
+.go:hover svg{transform:translate(4px,-4px)}
+.go-foot{display:flex;justify-content:space-between;align-items:flex-end;border-top:1px solid var(--ink);padding-top:8px;font-family:var(--sans);font-size:13px}
+.go-foot b{font-family:var(--mono);font-weight:500;font-size:13px}
+
+/* ---------- declaração e indicadores ---------- */
+.statement{background:var(--white);border:1px solid var(--line);border-top:0;padding:40px 36px 36px}
+.statement p{font-family:var(--sans);font-weight:500;font-size:clamp(20px,2.3vw,28px);line-height:1.28;letter-spacing:-.015em;margin:0 0 34px;max-width:46ch}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.kpi{position:relative;background:var(--line-2);padding:1px;clip-path:polygon(var(--cut) 0,100% 0,100% calc(100% - var(--cut)),calc(100% - var(--cut)) 100%,0 100%,0 var(--cut))}
+.kpi-in{background:var(--white);height:100%;padding:18px 18px 16px;min-height:150px;display:flex;flex-direction:column;justify-content:space-between;clip-path:polygon(calc(var(--cut) - .4px) 0,100% 0,100% calc(100% - var(--cut) + .4px),calc(100% - var(--cut) + .4px) 100%,0 100%,0 calc(var(--cut) - .4px))}
+.kpi.hot{background:var(--accent)}
+.kpi.hot .kpi-in{background:var(--accent)}
+.kpi .k-t{font-family:var(--sans);font-size:15px;font-weight:500;line-height:1.2;margin:0}
+.kpi .k-n{font-family:var(--sans);font-weight:500;font-size:46px;line-height:1;letter-spacing:-.04em;margin:14px 0 10px;font-variant-numeric:tabular-nums}
+.kpi .k-s{font-family:var(--sans);font-size:11.5px;text-decoration:underline;text-underline-offset:3px;color:var(--ink-2)}
+.kpi.hot .k-s{color:var(--ink)}
+.kpi .k-bar{height:4px;background:var(--paper-2);margin-top:4px}
+.kpi .k-bar i{display:block;height:100%;width:0;background:var(--ok);transition:width .4s}
+
+/* ---------- "o que o relatório oferece": grupos ---------- */
+.offer{border:1px solid var(--line);border-top:0;background:var(--paper)}
+.offer-h{display:flex;justify-content:space-between;align-items:end;gap:16px;padding:30px 36px 20px}
+.offer-h h2{font-family:var(--sans);font-weight:500;font-size:30px;letter-spacing:-.025em;margin:0}
+.offer-h p{font-family:var(--sans);font-size:13px;color:var(--muted);margin:0;max-width:42ch;text-align:right}
+.offer-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.cell{appearance:none;border:0;border-right:1px solid var(--line);background:transparent;text-align:left;padding:26px 28px 22px;cursor:pointer;color:var(--ink);font:inherit;display:flex;flex-direction:column;gap:12px;transition:background .2s}
+.cell:last-child{border-right:0}
+.cell:hover{background:var(--white)}
+.cell[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.cell[aria-pressed="true"] .c-d{color:var(--night-muted)}
+.cell svg{width:64px;height:64px;stroke:currentColor;stroke-width:1.2;fill:none;margin-bottom:6px}
+.c-t{display:flex;justify-content:space-between;align-items:baseline;font-family:var(--sans);font-size:16px;font-weight:500}
+.c-t span{font-family:var(--mono);font-size:13px}
+.c-d{font-family:var(--sans);font-size:12.5px;line-height:1.45;color:var(--muted)}
+
+/* ---------- barra de ferramentas ---------- */
+.toolbar{position:sticky;top:0;z-index:30;background:var(--paper);border-bottom:1px solid var(--ink);margin-top:34px}
+.tb{display:grid;grid-template-columns:minmax(0,1fr) auto auto;grid-template-areas:"search prog clear" "chips chips seg";border-left:1px solid var(--line);border-right:1px solid var(--line)}
+.search{grid-area:search}.progress{grid-area:prog}.clear{grid-area:clear}.chips{grid-area:chips;border-top:1px solid var(--line)}.seg{grid-area:seg;border-top:1px solid var(--line)}
+.chips,.seg{min-height:44px}
+.tb > *{border-right:1px solid var(--line)}
+.tb > *:last-child{border-right:0}
+.search{display:flex;align-items:center;gap:10px;padding:0 16px;min-height:52px}
+.search svg{width:16px;height:16px;stroke:var(--ink);fill:none;stroke-width:1.8;flex:none}
+.search input{flex:1;min-width:0;border:0;background:transparent;font-family:var(--sans);font-size:14.5px;color:var(--ink);padding:14px 0}
+.search input::placeholder{color:var(--muted)}
+.search input:focus{outline:none}
+.search:focus-within{background:var(--white)}
+.chips,.seg{display:flex;align-items:stretch}
+.chip,.seg button{appearance:none;border:0;border-right:1px solid var(--line);background:transparent;font-family:var(--sans);font-size:13px;color:var(--ink-2);padding:0 14px;cursor:pointer;display:flex;align-items:center;gap:7px;white-space:nowrap}
+.chips .chip:last-child,.seg button:last-child{border-right:0}
+.chip:hover,.seg button:hover{background:var(--white)}
+.chip[aria-pressed="true"],.seg button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.chip .n{font-family:var(--mono);font-size:11.5px;opacity:.75}
+.sq{width:8px;height:8px;flex:none}
+.progress{display:flex;align-items:center;gap:10px;padding:0 16px;font-family:var(--sans);font-size:12.5px;color:var(--muted);min-width:190px}
+.bar{flex:1;height:6px;background:var(--paper-2);min-width:60px;border:1px solid var(--line)}
+.bar i{display:block;height:100%;width:0;background:var(--ok);transition:width .4s}
+.progress b{font-family:var(--mono);font-weight:500;color:var(--ink)}
+.clear{display:flex;align-items:center;padding:0 10px}
+.btn{appearance:none;font-family:var(--sans);font-size:13px;font-weight:500;padding:8px 13px;border:1px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:8px;white-space:nowrap;text-decoration:none;border-radius:0}
+.btn:hover{background:var(--ink);color:var(--paper)}
+.btn svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:1.8}
+.btn.danger{border-color:var(--line-2);color:var(--ink-2)}
+.btn.danger:hover{background:var(--accent-deep);border-color:var(--accent-deep);color:#fff}
+.btn.copied{background:var(--ok);border-color:var(--ok);color:#fff}
+.confirm{display:inline-flex;align-items:center;gap:8px;font-family:var(--sans);font-size:12.5px}
+
+/* ---------- corpo: índice + fichas ---------- */
+.layout{display:grid;grid-template-columns:290px minmax(0,1fr);gap:0;border-left:1px solid var(--line);border-right:1px solid var(--line)}
+.index{position:sticky;top:calc(var(--tb-h) + 1px);align-self:start;max-height:calc(100vh - var(--tb-h) - 1px);overflow:auto;border-right:1px solid var(--line);font-family:var(--sans)}
+.index summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;padding:18px 20px;font-size:12px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line)}
+.index summary::-webkit-details-marker{display:none}
+.index h3{display:flex;align-items:center;gap:8px;margin:0;padding:14px 20px 8px;font-size:11.5px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.index ol{list-style:none;margin:0;padding:0}
+.index a{display:grid;grid-template-columns:30px 1fr 16px;gap:8px;align-items:start;padding:12px 20px;text-decoration:none;font-size:13.5px;line-height:1.35;border-bottom:1px solid var(--line);transition:background .2s}
+.index a:hover{background:var(--white)}
+.index a .num{font-family:var(--mono);font-size:12px;color:var(--muted);padding-top:1px}
+.index a .ck{width:14px;height:14px;border:1px solid var(--line-2);margin-top:2px;display:grid;place-items:center}
+.index a.done .ck{background:var(--ok);border-color:var(--ok)}
+.index a.done .ck::after{content:"";width:6px;height:3px;border:1.6px solid #fff;border-top:0;border-right:0;transform:rotate(-45deg) translate(1px,-1px)}
+.index a.done .t{color:var(--muted)}
+.index a.off{opacity:.35}
+.index .i-empty{padding:10px 20px 14px;font-size:12.5px;color:var(--muted);border-bottom:1px solid var(--line)}
+
+main{min-width:0}
+.group{border-bottom:1px solid var(--line)}
+.group-head{display:grid;grid-template-columns:auto 1fr;gap:6px 22px;align-items:end;padding:34px 40px 22px;border-bottom:1px solid var(--line)}
+.group-head .roman{grid-row:span 2;font-family:var(--mono);font-size:13px;color:var(--muted);align-self:start;padding-top:10px}
+.group-head h2{font-family:var(--sans);font-weight:500;font-size:30px;line-height:1.1;letter-spacing:-.025em;margin:0;display:flex;align-items:baseline;gap:12px}
+.group-head h2 .n{font-family:var(--mono);font-size:14px;font-weight:400;color:var(--muted)}
+.group-head p{margin:0;font-family:var(--sans);font-size:13.5px;color:var(--muted);max-width:62ch}
+.group-empty{margin:0;padding:22px 40px 26px;font-family:var(--sans);font-size:14px;color:var(--muted)}
+
+.ficha{position:relative;padding:34px 40px 26px;border-bottom:1px solid var(--line);background:var(--paper);transition:background .3s}
+.ficha:last-child{border-bottom:0}
+.ficha::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:transparent;transition:background .3s}
+.ficha.done{background:var(--ok-soft)}
+.ficha.done::before{background:var(--ok)}
+.ficha[data-g="D"]::before{background:var(--hl)}
+.ficha-in{max-width:calc(var(--measure) + 2px)}
+.f-top{display:flex;align-items:flex-start;gap:18px;margin-bottom:14px}
+.f-no{font-family:var(--sans);font-weight:500;font-size:42px;line-height:.9;letter-spacing:-.04em;color:var(--accent)}
+.ficha.done .f-no{color:var(--ok)}
+.f-meta{display:flex;flex-wrap:wrap;gap:6px;padding-top:4px;flex:1}
+.tag{display:inline-flex;align-items:center;gap:6px;height:24px;padding:0 9px;border:1px solid var(--line-2);font-family:var(--sans);font-size:11.5px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-2);background:var(--white)}
+.tag.lvl{font-family:var(--mono);text-transform:none;letter-spacing:0}
+.tag.g-D{background:var(--hl);border-color:var(--hl);color:#fff}
+.tag.ok{background:var(--ok);border-color:var(--ok);color:#fff;margin-left:auto}
+.tag.ok svg{width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:2.6}
+.ficha h3{font-family:var(--sans);font-weight:500;font-size:25px;line-height:1.2;letter-spacing:-.02em;margin:0 0 22px;text-wrap:balance}
+.blk{border-top:1px solid var(--line);padding:14px 0 16px}
+.lbl{display:block;font-family:var(--sans);font-size:11px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.idbox{display:flex;align-items:stretch;gap:0;border:1px solid var(--ink);background:var(--white)}
+.id{flex:1 1 auto;min-width:0;font-family:var(--mono);font-size:13.5px;line-height:1.6;padding:11px 14px;overflow-wrap:anywhere}
+.id .sc{font-variant:small-caps;font-variant-caps:small-caps;letter-spacing:.02em}
+.id b{font-weight:600}
+.id-tools{display:flex;align-items:stretch;border-left:1px solid var(--ink)}
+.switch{display:flex;align-items:center;gap:8px;padding:0 12px;font-family:var(--mono);font-size:12px;color:var(--ink-2);cursor:pointer;user-select:none;border-right:1px solid var(--ink)}
+.switch input{appearance:none;-webkit-appearance:none;width:28px;height:16px;background:var(--line-2);position:relative;cursor:pointer;margin:0;transition:background .2s}
+.switch input::after{content:"";position:absolute;top:2px;left:2px;width:12px;height:12px;background:#fff;transition:transform .2s}
+.switch input:checked{background:var(--accent)}
+.switch input:checked::after{transform:translateX(12px)}
+.ibtn{appearance:none;border:0;background:transparent;width:44px;cursor:pointer;display:grid;place-items:center;color:var(--ink)}
+.ibtn:hover{background:var(--ink);color:var(--paper)}
+.ibtn svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.8}
+.ibtn .i-ok{display:none}
+.ibtn.copied{background:var(--ok);color:#fff}
+.ibtn.copied .i-ok{display:block}.ibtn.copied .i-cp{display:none}
+.disc{margin:0;font-family:var(--sans);font-size:14.5px;line-height:1.5;color:var(--ink-2)}
+.sint{margin:0;padding-left:18px;border-left:3px solid var(--accent);font-size:19px;line-height:1.55;font-weight:500;color:var(--ink)}
+.ficha[data-g="D"] .sint{border-left-color:var(--hl)}
+.ctx p{margin:0 0 11px;color:var(--ink-2)}
+.ctx p:last-child{margin-bottom:0}
+.pts{list-style:none;margin:0;padding:0;counter-reset:p}
+.pts li{counter-increment:p;display:grid;grid-template-columns:34px 1fr;gap:4px;padding:9px 0;border-bottom:1px dashed var(--line);color:var(--ink-2)}
+.pts li:last-child{border-bottom:0}
+.pts li::before{content:counter(p,decimal-leading-zero);font-family:var(--mono);font-size:12px;color:var(--accent-deep);padding-top:4px}
+.pert{margin:0;font-family:var(--sans);font-size:13px;line-height:1.5;color:var(--muted)}
+.f-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid var(--ink);padding-top:16px;margin-top:4px}
+.lnks{display:flex;flex-wrap:wrap;gap:8px}
+.btn-conf{appearance:none;border:1px solid var(--ink);background:var(--ink);color:var(--paper);font-family:var(--sans);font-size:13.5px;font-weight:500;padding:10px 16px;cursor:pointer;display:inline-flex;align-items:center;gap:10px}
+.btn-conf .ring{width:16px;height:16px;border:1.5px solid currentColor;display:grid;place-items:center}
+.btn-conf svg{width:11px;height:11px;stroke:currentColor;fill:none;stroke-width:2.8;opacity:0}
+.btn-conf:hover{background:var(--accent);border-color:var(--accent);color:var(--ink)}
+.ficha.done .btn-conf{background:var(--ok);border-color:var(--ok);color:#fff}
+.ficha.done .btn-conf svg{opacity:1}
+.empty{padding:30px 40px;font-family:var(--sans);color:var(--muted)}
+
+/* ---------- nota metodológica (painel escuro) ---------- */
+.notes{background:var(--night);color:var(--night-ink);margin-top:0;border:1px solid var(--night)}
+.notes-in{display:grid;grid-template-columns:290px minmax(0,1fr)}
+.notes-side{padding:40px 28px;border-right:1px solid var(--night-line);font-family:var(--sans)}
+.notes-side .ttl-s{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+.notes-side h2{font-weight:500;font-size:30px;line-height:1.1;letter-spacing:-.025em;margin:0}
+.notes-body{padding:40px 40px 44px;max-width:calc(var(--measure) + 80px);font-size:16.5px}
+.notes-body p{margin:0 0 14px;color:#D8D4CC}
+.notes-body b{font-family:var(--sans);font-weight:600;color:#fff}
+.notes-body ul{margin:0 0 14px;padding-left:20px;color:#D8D4CC}
+.notes-body li{margin-bottom:5px}
+.notes-body li::marker{color:var(--accent)}
+.notes hr{border:0;border-top:1px solid var(--night-line);margin:0}
+.notes-body h3{font-family:var(--sans);font-weight:500;font-size:15px;margin:26px 0 10px;color:#fff;display:flex;gap:10px;align-items:baseline}
+.notes-body h3 .n{font-family:var(--mono);font-size:12px;color:var(--night-muted)}
+.tbl-wrap{overflow-x:auto;border:1px solid var(--night-line)}
+table{width:100%;border-collapse:collapse;font-family:var(--sans);font-size:13px}
+th{text-align:left;font-weight:500;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--night-muted);padding:10px 12px;border-bottom:1px solid var(--night-line);background:var(--night-2)}
+td{padding:10px 12px;border-bottom:1px solid var(--night-line);vertical-align:top;color:#D8D4CC}
+tr:last-child td{border-bottom:0}
+th:nth-child(2),td:nth-child(2){width:130px}
+td.proc{font-family:var(--mono);font-size:12px;white-space:nowrap;color:#fff}
+.foot{font-family:var(--sans);font-size:12px;color:var(--muted);padding:20px 0 40px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* ---------- responsivo ---------- */
+@media (max-width:1060px){
+  .hero{grid-template-columns:1fr}
+  .hero-side{border-left:0;border-top:1px solid var(--line);grid-template-columns:1fr 1fr;grid-template-rows:auto auto}
+  .side-intro{grid-column:1/-1}
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .layout,.notes-in{grid-template-columns:1fr}
+  .index{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line)}
+  .notes-side{border-right:0;border-bottom:1px solid var(--night-line)}
+}
+@media (max-width:720px){
+  .wrap{padding-inline:12px}
+  body{font-size:17px}
+  .topbar nav .opt{display:none}
+  .hero-main{padding:24px 20px;min-height:0}
+  .hero h1{margin-top:30px}
+  .hero h1 .aside{display:none}
+  .hero-kicker{flex-direction:column;gap:4px}
+  .hero-side{grid-template-columns:1fr}
+  .statement,.offer-h{padding:26px 20px}
+  .offer-h{flex-direction:column;align-items:start}.offer-h p{text-align:left}
+  .offer-grid{grid-template-columns:1fr}
+  .cell{border-right:0;border-bottom:1px solid var(--line)}
+  .kpi .k-n{font-size:36px}
+  .tb{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"search clear" "chips chips" "seg prog"}
+  .progress .bar,.progress .w,.clear .w{display:none}
+  .progress{min-width:0;justify-content:flex-end;border-top:1px solid var(--line)}
+  .tb > *{border-right:0}
+  .search{border-right:1px solid var(--line)}
+  .chips{overflow-x:auto}
+  .seg button,.chip{padding:12px 12px}
+  .clear{padding:0 8px}
+  .clear .btn{padding:6px 10px}
+  .seg button{padding:0 10px}
+  .group-head,.ficha{padding-left:18px;padding-right:18px}
+  .group-empty{padding-inline:18px}
+  .ficha h3{font-size:21px}
+  .f-no{font-size:34px}
+  .idbox{flex-direction:column}
+  .id-tools{border-left:0;border-top:1px solid var(--ink);height:40px}
+  .notes-body,.notes-side{padding:28px 18px}
+}
+
+/* ---------- impressão ---------- */
+@media print{
+  body{background:#fff;font-size:11pt}
+  .topbar nav,.radar-voltar,.toolbar,.index,.id-tools,.f-foot,.go,.offer,.kpi .k-s{display:none!important}
+  .hero{grid-template-columns:1fr}
+  .hero-main,.overview,.kpi.hot,.kpi.hot .kpi-in,.ficha.done,.ficha.done::before,.tag.ok,.tag.g-D,.notes,th{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .layout{display:block;border:0}
+  .ficha{break-inside:avoid;padding:18px 0}
+  .ficha:not(.done){background:#fff}
+  .group-head{padding:24px 0 14px}
+  .ficha.done::before{left:-10px}
+  .notes-in{display:block}
+}
+
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--paper:#141412; --paper-2:#1E1D1B; --white:#1A1917;
+  --ink:#ECE8E1; --ink-2:#CBC6BD; --muted:#948F86; --line:#33312D; --line-2:#4C4944;
+  --night:#0C0C0B; --night-2:#181816; --night-line:#2E2D2A; --night-ink:#EDEAE4; --night-muted:#9A958C;
+  --accent:#FF6A55; --accent-ink:#151515; --accent-soft:#3A1F1A; --accent-deep:#FF8A78;
+  --hl:#6E77F2; --hl-soft:#1F2242;
+  --ok:#3BB07A; --ok-soft:#14271D;}}
+:root[data-theme=dark]{color-scheme:dark;--paper:#141412; --paper-2:#1E1D1B; --white:#1A1917;
+  --ink:#ECE8E1; --ink-2:#CBC6BD; --muted:#948F86; --line:#33312D; --line-2:#4C4944;
+  --night:#0C0C0B; --night-2:#181816; --night-line:#2E2D2A; --night-ink:#EDEAE4; --night-muted:#9A958C;
+  --accent:#FF6A55; --accent-ink:#151515; --accent-soft:#3A1F1A; --accent-deep:#FF8A78;
+  --hl:#6E77F2; --hl-soft:#1F2242;
+  --ok:#3BB07A; --ok-soft:#14271D;}
+:root[data-theme=light]{color-scheme:light}
+.kpi.hot .kpi-in,.go{color:var(--accent-ink)}
+.go-foot{border-top-color:currentColor}
+.offer-grid{grid-template-columns:repeat(4,1fr)}
+.tag.tema{background:var(--ink);border-color:var(--ink);color:var(--paper);text-transform:none;letter-spacing:0}
+.tag.lvl{cursor:help}
+.sint.tese{font-style:italic}
+.ficha.tang h3{font-size:21px}
+.ficha.tang .sint{font-size:17.5px}
+@media (max-width:1060px){.offer-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:720px){.offer-grid{grid-template-columns:1fr}}
+@media print{.tag.lvl,.tag.tema{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+<!-- radar:icone --><link rel="icon" type="image/png" href="data:image/png;base64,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"><!-- radar:icone-fim -->
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="brand"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 18V8l8-6 8 6v10h-6v-6H8v6z" fill="currentColor"/></svg>Radar Extrajudicial</div>
+    <nav aria-label="Navegação da página">
+      <a class="opt" href="#grupo-D">Fichas</a>
+      <a class="opt" href="#nota">Nota metodológica</a>
+      <a class="opt" href="#apendice">Apêndice</a>
+      <a class="radar-voltar" href="../index.html" aria-label="Voltar ao índice do Radar Extrajudicial">← Voltar ao Radar</a>
+    </nav>
+  </div>
+</div>
+
+<header class="wrap">
+  <div class="hero">
+    <div class="hero-main">
+      <div class="hero-kicker"><span>Superior Tribunal de Justiça</span><span>Informativos n. 908 a 911</span></div>
+      <h1>
+        <span class="row">STJ <span class="dash" aria-hidden="true"></span> <span class="aside">Jurisprudência publicada em novembro de 2026, triada para o edital.</span></span>
+        <span class="row">Novembro 2026</span>
+      </h1>
+    </div>
+    <div class="hero-side">
+      <p class="side-intro">Triagem dos Informativos de Jurisprudência do STJ n. 908, 909, 910 e 911, publicados entre 3 e 24 de novembro de 2026, com fichas de revisão para o caderno de direito notarial e registral e matérias correlatas.</p>
+      <div class="overview">
+        <h2>Visão geral</h2>
+        <dl>
+          <dt>Período</dt><dd>Novembro de 2026</dd>
+          <dt>Fonte</dt><dd>Informativos 908 a 911</dd>
+          <dt>Órgão</dt><dd>STJ: Corte Especial, Seções e Turmas</dd>
+          <dt>Repetitivos</dt><dd>1 selecionado (Tema 1180)</dd>
+          <dt>Produzido</dt><dd>01/12/2026</dd>
+        </dl>
+      </div>
+      <a class="go" href="#grupo-D" aria-label="Ir para as fichas">
+        <svg viewBox="0 0 60 60" aria-hidden="true"><path d="M12 48L48 12M20 12h28v28"/></svg>
+        <span class="go-foot"><span>Ir para as fichas</span><b id="goCount">0/14 conferidas</b></span>
+      </a>
+    </div>
+  </div>
+
+  <section class="statement" aria-label="Resumo">
+    <p>Quatro informativos, 49 destaques examinados e 14 fichas: dois destaques, dois julgados de direito notarial e registral, cinco de outras matérias e cinco de leitura tangencial.</p>
+    <div class="kpis">
+      <div class="kpi"><div class="kpi-in"><p class="k-t">Informativos<br>analisados</p><div><div class="k-n">4</div><span class="k-s">n. 908 a 911</span></div></div></div>
+      <div class="kpi"><div class="kpi-in"><p class="k-t">Julgados<br>examinados</p><div><div class="k-n">49</div><span class="k-s">10 + 10 + 17 + 12 destaques</span></div></div></div>
+      <div class="kpi hot"><div class="kpi-in"><p class="k-t">Julgados<br>selecionados</p><div><div class="k-n">14</div><span class="k-s">29% do universo</span></div></div></div>
+      <div class="kpi"><div class="kpi-in"><p class="k-t">Fichas<br>conferidas</p><div><div class="k-n" id="kDone">0/14</div><div class="k-bar" aria-hidden="true"><i id="kBar"></i></div></div></div></div>
+    </div>
+  </section>
+
+  <section class="offer" aria-label="Grupos temáticos">
+    <div class="offer-h"><h2>Grupos do relatório</h2><p>Clique em um grupo para filtrar as fichas. Clique de novo para voltar a todas.</p></div>
+    <div class="offer-grid" id="cells"></div>
+  </section>
+</header>
+
+<div class="toolbar" id="toolbar">
+  <div class="wrap">
+    <div class="tb">
+      <label class="search" for="q">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+        <input id="q" type="search" placeholder="Buscar por tese, processo, relator ou dispositivo legal" autocomplete="off">
+      </label>
+      <div class="chips" id="chips" role="group" aria-label="Grupo temático"></div>
+      <div class="seg" role="group" aria-label="Situação">
+        <button type="button" data-st="all" aria-pressed="true">Todas</button>
+        <button type="button" data-st="pending" aria-pressed="false">Pendentes</button>
+        <button type="button" data-st="done" aria-pressed="false">Conferidas</button>
+      </div>
+      <div class="progress" aria-live="polite">
+        <div class="bar" aria-hidden="true"><i id="barFill"></i></div>
+        <span><b id="pDone">0</b>/<b id="pTot">14</b><span class="w"> conferidas</span></span>
+      </div>
+      <span id="clearWrap" class="clear"><button type="button" class="btn danger" id="clearBtn">Limpar<span class="w"> marcações</span></button></span>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="layout">
+    <nav class="index" id="index" aria-label="Índice das fichas"></nav>
+    <main id="main">
+      <div id="groups"></div>
+      <p class="empty" id="empty" hidden>Nenhuma ficha corresponde à busca e aos filtros selecionados.</p>
+    </main>
+  </div>
+
+  <section class="notes" id="nota">
+    <div class="notes-in">
+      <div class="notes-side"><p class="ttl-s">Nota metodológica</p><h2>Período, critério e cobertura</h2></div>
+      <div class="notes-body">
+        <p><b>Período coberto.</b> Novembro de 2026: Informativos de Jurisprudência do STJ n. 908 (03/11/2026), n. 909 (10/11/2026), n. 910 (17/11/2026) e n. 911 (24/11/2026).</p>
+        <p><b>Critério temporal.</b> Data de publicação no informativo, e não data do julgamento. Por isso constam julgados realizados entre 04/08/2026 e 17/11/2026, todos divulgados nos informativos de novembro.</p>
+        <p><b>Universo examinado.</b> 49 destaques, contados como aparecem nos informativos: 10 no n. 908, 10 no n. 909, 17 no n. 910 e 12 no n. 911. Recursos julgados em conjunto sob um mesmo tema repetitivo ou de relevância foram contados uma vez. O AgRg no HC 1118211, que gerou três destaques no n. 911, foi contado três vezes. Estão incluídas 7 propostas de afetação ao regime da relevância da questão federal, ainda sem tese.</p>
+        <p><b>Seleção.</b> 14 julgados: 2 destaques, 2 de direito notarial e registral, 5 de outras matérias e 5 tangenciais. A classificação seguiu o filtro de pertinência (perguntas P1, P2 e P3); o nível de cada ficha aparece na etiqueta e sua justificativa, ao passar o cursor sobre ela. Os 35 restantes constam do apêndice.</p>
+        <p><b>Identificação.</b> Os números de processo foram reduzidos aos dígitos. Quando houve relator para o acórdão, a linha de identificação indica o redator, e o contexto registra o relator originário. Nos temas julgados em mais de um recurso, indica-se o primeiro recurso listado no informativo. O botão de sigla do órgão julgador vale para todas as fichas ao mesmo tempo. Corte Especial foi abreviada como CE.</p>
+        <p><b>Observação de contexto.</b> Os informativos do período já refletem o novo filtro da relevância da questão de direito federal infraconstitucional (Emenda Constitucional n. 125/2022, Lei n. 15484/2026 e Emenda Regimental STJ n. 55/2026), em vigor desde 03/09/2026, com conversão dos repetitivos pendentes em temas de relevância.</p>
+        <p><b>Temas sem julgados no período.</b> Não houve julgados sobre:</p>
+        <ul>
+          <li>regime jurídico da delegação: ingresso, concursos, interinos, teto remuneratório, acumulação e desacumulação, responsabilidade civil e disciplinar de notários e registradores;</li>
+          <li>emolumentos, gratuidades, selos e tributação da atividade (ISS, responsabilidade tributária do art. 134, VI, do CTN);</li>
+          <li>tabelionato de protesto de títulos, inclusive protesto de CDA e cancelamento;</li>
+          <li>registro civil das pessoas naturais (nome, gênero, filiação socioafetiva, casamento e união estável);</li>
+          <li>registro de títulos e documentos e registro civil das pessoas jurídicas;</li>
+          <li>alienação fiduciária de imóveis, hipoteca, Marco Legal das Garantias, fraude à execução e concentração na matrícula;</li>
+          <li>usucapião e adjudicação compulsória extrajudiciais, REURB e multipropriedade;</li>
+          <li>ITBI e ITCMD em tese própria (o ITCMD aparece apenas como fundamento nas fichas 01 e 05);</li>
+          <li>regime de bens, testamento, inventário e divórcio extrajudiciais em tese própria;</li>
+          <li>controle de leis estaduais sobre serventias e alterações do CNN/CN/CNJ.</li>
+        </ul>
+      </div>
+    </div>
+    <hr>
+    <div class="notes-in" id="apendice">
+      <div class="notes-side"><p class="ttl-s">Apêndice</p><h2>Matérias examinadas e descartadas</h2></div>
+      <div class="notes-body">
+        <p>Julgados lidos integralmente e descartados por impertinência com o edital dos concursos de outorga de delegações: direito penal, processual penal e execução penal; consumidor e planos de saúde sem ato notarial ou registral; tributário sem transmissão de bens; previdenciário; servidores públicos em geral; e processo civil puramente recursal.</p>
+        <div id="appendix"></div>
+      </div>
+    </div>
+  </section>
+  <div class="foot"><span>Radar Extrajudicial · STJ · novembro de 2026</span><span>Produzido em 01/12/2026</span></div>
+</div>
+
+<script>
+(function(){
+"use strict";
+
+var GROUPS = {
+  D: {roman:"I", name:"Destaques", short:"Destaques", color:"var(--hl)", desc:"Julgamentos de maior relevância para o concurso, independentemente da disciplina.",
+      icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6l7.6 16.4L58 24.6 44.6 37l3.6 18L32 46.2 15.8 55l3.6-18L6 24.6l18.4-2.2z"/></svg>'},
+  N: {roman:"II", name:"Direito Notarial e Registral", short:"Notarial e Registral", color:"var(--accent)", desc:"Julgamentos com repercussão objetiva ou subjetiva na atividade notarial e registral e na vida funcional de notários, registradores e serventias.",
+      icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M6 30L32 8l26 22"/><path d="M12 25v31h40V25"/><path d="M24 56V38h16v18"/><path d="M18 30l14-12 14 12"/><path d="M2 56h60"/></svg>'},
+  O: {roman:"III", name:"Outras matérias", short:"Outras matérias", color:"var(--ink)", desc:"Julgamentos de outras disciplinas do edital com relevância direta para o concurso.",
+      icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 14h18v42H10z"/><path d="M28 22h14v34H28z"/><path d="M42 30h12v26H42z"/><path d="M10 14l6-6h18l-6 6"/><path d="M28 22l6-6h14l-6 6"/><path d="M42 30l6-6h12l-6 6"/><path d="M54 30v26l6-6V24"/></svg>'},
+  T: {roman:"IV", name:"Julgamentos tangenciais", short:"Tangenciais", color:"var(--line-2)", desc:"Julgamentos de relevância indireta, para leitura rápida.",
+      icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 8h36v48H14z"/><path d="M14 8l8 8v48"/><path d="M22 16h28"/><path d="M28 26v22M36 26v22"/><path d="M22 64h28"/></svg>'}
+};
+var EMPTY = {};
+
+var F = [
+/* ===================== I. DESTAQUES ===================== */
+{
+  g:"D", title:"Valores de VGBL pagos ao beneficiário pela morte do titular não são herança e ficam fora do inventário e da partilha",
+  tipo:"REsp", num:"1676801", cargo:"min.", nome:"moura ribeiro", turma:"CE", data:"21/10/2026", inf:"910",
+  nivel:"A", pert:"P1 (c): sucessão, inventário e partilha, inclusive extrajudiciais. P2: Corte Especial, com superação de divergência entre Turmas. P3: questão binária (o VGBL integra a herança?) alinhada ao Tema 1214/STF.",
+  disc:"Direito Civil; Direito Processual Civil. Sucessões, inventário e partilha, colação, previdência privada aberta na modalidade VGBL e seguro de vida.",
+  sl:"Síntese",
+  sint:"Os valores recebidos pelo beneficiário em razão da morte do titular de plano de previdência privada aberta na modalidade VGBL (Vida Gerador de Benefício Livre) não configuram herança, mas direito próprio decorrente do contrato, que tem natureza de seguro de vida (art. 794 do Código Civil). Por isso, devem ser excluídos do inventário e da partilha, ainda que o falecimento ocorra na fase de acumulação ou diferimento, e não se sujeitam à colação.",
+  ctx:[
+   "A Corte Especial, por maioria, resolveu divergência entre Turmas. A Terceira Turma entendia que, na fase de acumulação, o VGBL tem natureza preponderante de investimento financeiro e deve ser partilhado na dissolução do vínculo conjugal e na sucessão (REsp 1726577/SP). A Segunda Turma o qualificava como seguro de vida, fora da herança e da base de cálculo do ITCMD (REsp 1961488/RS).",
+   "Prevaleceu a orientação da Segunda Turma, em consonância com o Tema 1214 da repercussão geral, no qual o STF declarou inconstitucional a incidência do ITCMD sobre o repasse aos beneficiários de valores do VGBL ou do PGBL na hipótese de morte do titular, por inexistir transmissão causa mortis. No caso, os aportes foram destinados à beneficiária indicada pelo segurado, sem elementos que descaracterizassem a natureza securitária do plano.",
+   "A tese delimita o monte partilhável e repercute no inventário e na partilha, judiciais ou extrajudiciais, bem como na conferência do imposto de transmissão."
+  ],
+  kw:"VGBL PGBL previdência privada aberta seguro de vida herança inventário partilha colação art. 794 Código Civil ITCMD Tema 1214 STF REsp 1726577 REsp 1961488 Corte Especial divergência sucessão causa mortis"
+},
+{
+  g:"D", title:"Imóvel inundado para formar reservatório de usina hidrelétrica é bem da União e não pode ser usucapido, ainda que registrado em nome de particular",
+  tipo:"REsp", num:"2230789", cargo:"min.", nome:"nancy andrighi", turma:"T3", data:"10/11/2026", inf:"910",
+  nivel:"A", pert:"P1 (c): usucapião, bens públicos e titularidade dominial em descompasso com o registro. P2: Turma, com tese nova. P3: questão binária (é possível usucapir imóvel submerso ainda registrado em nome de particular?).",
+  disc:"Direito Civil; Direito Administrativo. Usucapião, bens públicos, imprescritibilidade e domínio da União sobre áreas afetadas ao aproveitamento energético dos cursos de água.",
+  sl:"Síntese",
+  sint:"Não é juridicamente possível a usucapião de imóvel submerso para a formação de reservatório de usina hidrelétrica, ainda que o proprietário registral continue a ser um particular. O alagamento, com a afetação da área à geração de energia elétrica, basta para enquadrar o bem entre os da União (art. 20, VIII, da Constituição Federal) e para transferir o domínio ao poder concedente. O registro no registro de imóveis não é indispensável, porque a transferência decorre de determinação constitucional. Incide a vedação dos arts. 183, § 3º, da Constituição Federal e 102 do Código Civil.",
+  ctx:[
+   "O fundamento parte do regime de concessão do serviço público de energia elétrica. Compete à União explorar os serviços e instalações de energia elétrica e o aproveitamento energético dos cursos de água (art. 21, XII, b, da Constituição Federal); ela figura como poder concedente (art. 2º, I, da Lei n. 8987/1995), e a regulação e a fiscalização cabem à ANEEL, autarquia federal criada pela Lei n. 9427/1996.",
+   "O julgado reconhece hipótese em que a titularidade dominial se desloca para o ente público por força da Constituição, sem passar pelo fólio real. A inscrição em nome do particular, portanto, não afasta a natureza pública do bem nem a imprescritibilidade. A tese interessa ao estudo da usucapião e dos bens públicos e à relação entre a presunção registral e a aquisição de domínio independente de registro."
+  ],
+  kw:"usucapião imóvel submerso reservatório usina hidrelétrica bem público União imprescritibilidade art. 20 VIII art. 21 XII b art. 183 § 3º Constituição Federal art. 102 Código Civil ANEEL Lei 8987/1995 Lei 9427/1996 poder concedente proprietário registral registro de imóveis"
+},
+/* ===================== II. NOTARIAL E REGISTRAL ===================== */
+{
+  g:"N", title:"Sobreposição de matrículas: prevalece o registro mais antigo quando as cadeias dominiais são hígidas",
+  tipo:"REsp", num:"2189786", cargo:"min.", nome:"nancy andrighi", turma:"T3", data:"20/10/2026", inf:"908",
+  nivel:"B", pert:"P1 (a): registro de imóveis, prioridade, continuidade e nulidade de registro. P2: Turma, com reafirmação de precedente da própria Terceira Turma (AREsp 3107384/MT). P3: questão binária sobre o critério de solução da sobreposição de matrículas.",
+  disc:"Direito Notarial e Registral; Direito Civil. Registro de imóveis, presunção relativa de veracidade, fé pública, continuidade, prioridade, sobreposição de matrículas e invalidação de registros.",
+  sl:"Síntese",
+  sint:"Havendo sobreposição de matrículas válidas sobre o mesmo imóvel, aplica-se a prioridade registral: prevalece a cadeia dominial mais remota, desde que não haja vício de origem na matrícula reputada preferencial. Esse critério não viola o regime do ônus da prova nem desconsidera a prova técnica. O registro goza de presunção relativa (juris tantum) de veracidade, que subsiste enquanto não for anulado e só cede diante de prova robusta em sentido contrário.",
+  ctx:[
+   "A causa remonta à abertura de matrículas no registro de imóveis de Palmas após a criação do Estado do Tocantins. A recorrente pedia o cancelamento de uma matrícula e o restabelecimento de outras três. A Terceira Turma afastou o julgamento extra petita: o exame da validade do título da autora era pressuposto lógico do pedido de restabelecimento, o que exige a análise da cadeia dominial em sua integralidade. Reconhecida a anterioridade do título dos recorridos, não houve ofensa à continuidade.",
+   "O acórdão sistematiza as vias de correção do registro: retificação pelo registrador, de ofício ou a requerimento, nas hipóteses do art. 213 da LRP; decretação da nulidade de pleno direito, uma vez provada, independentemente de ação direta (art. 214 da LRP); e retificação ou anulação por sentença em processo contencioso (art. 216 da LRP). Reafirma que a transmissão entre vivos depende do registro (art. 1245 do Código Civil) e que a continuidade (art. 195 da LRP) exige apenas encadeamento lógico e formal entre os titulares sucessivos. Ressalva, ainda, que a nulidade de atos registrais, pelos efeitos sobre toda a cadeia dominial, depende de elementos suficientemente fortes para afastar a presunção de veracidade."
+  ],
+  kw:"sobreposição de matrículas prioridade registral anterioridade cadeia dominial presunção relativa juris tantum fé pública continuidade art. 195 art. 213 art. 214 art. 216 LRP Lei 6015/1973 art. 1245 Código Civil retificação nulidade cancelamento restabelecimento matrícula Tocantins Palmas AREsp 3107384 AREsp 2747969 extra petita"
+},
+{
+  g:"N", title:"Captura de tela de aplicativo de mensagens é fotografia digital e vale como prova sem ata notarial, que é faculdade da parte",
+  tipo:"REsp", num:"2277583", cargo:"min.", nome:"nancy andrighi", turma:"T3", data:"17/11/2026", inf:"911",
+  nivel:"B", pert:"P1 (a): ata notarial e documentação de fatos em ambiente digital. P2: Turma, com primeira sistematização dos requisitos de autenticação do print screen. P3: questão binária (a ata notarial é requisito de validade da prova por captura de tela?).",
+  disc:"Direito Processual Civil; Direito Notarial e Registral. Prova documental, documento digital, fotografia digital, autenticação eletrônica e ata notarial (art. 384 do CPC).",
+  sl:"Síntese",
+  sint:"A captura de tela (print screen) é espécie de fotografia digital e submete-se ao art. 422 do CPC: goza de presunção relativa de veracidade, que cessa com impugnação específica, caso em que se deve apresentar a autenticação eletrônica ou, não sendo possível, realizar perícia (art. 422, § 1º, do CPC). Para a autenticação, são indispensáveis: (i) a integralidade das mensagens; (ii) a plena identificação dos usuários, com os números de telefone vinculados às contas e os nomes dos perfis; e (iii) os registros de data e horário das interações. A ausência de ata notarial não torna a captura de tela inadmissível, pois o art. 384 do CPC a prevê como faculdade da parte, e não como requisito.",
+  ctx:[
+   "A controvérsia nasceu de condenação por danos morais fundamentada em capturas de tela de aplicativo de mensagens. A Terceira Turma partiu da atipicidade dos meios de prova (art. 369 do CPC) e da leitura sistemática dos arts. 411, III, 412, 422, 428 e 430 do CPC. Admitida a captura de tela, o juiz a valora em conjunto com as demais provas, e as partes respondem por litigância de má-fé se produzirem prova falsa (arts. 77 e 80 do CPC).",
+   "Para o concurso, o julgado delimita o papel da ata notarial em meio eletrônico. O acórdão reconhece que ela pode conferir maior segurança à documentação de fatos ocorridos em ambiente digital, inclusive de dados representados por imagem ou som gravados em arquivos eletrônicos (art. 384, parágrafo único, do CPC), mas afasta sua obrigatoriedade como condição de eficácia probatória."
+  ],
+  kw:"ata notarial print screen captura de tela fotografia digital documento digital aplicativo de mensagens WhatsApp autenticação eletrônica perícia art. 384 art. 422 art. 369 art. 411 art. 412 art. 428 art. 430 CPC prova documental presunção relativa tabelião de notas"
+},
+/* ===================== III. OUTRAS MATÉRIAS ===================== */
+{
+  g:"O", title:"Transferência particular de posse e direitos sem registro, ainda que comunicada ao município, não exclui o proprietário registral do polo passivo do IPTU",
+  tipo:"REsp", num:"2294977", cargo:"min.", nome:"francisco falcão", turma:"T2", data:"20/10/2026", inf:"908",
+  nivel:"B", pert:"P1 (c): tributo sobre imóvel e eficácia constitutiva do registro. P2: Turma, com aplicação do Tema 122/STJ. P3: questão binária sobre a legitimidade do titular registral quando o fisco conhece o negócio.",
+  disc:"Direito Tributário; Direito Civil. IPTU, sujeição passiva, proprietário registral e aquisição da propriedade imobiliária pelo registro do título (arts. 1227 e 1245 do Código Civil).",
+  sl:"Síntese",
+  sint:"A transferência da posse e dos direitos sobre o imóvel por instrumento particular não registrado, ainda que comunicada ao município antes do fato gerador, não elimina o vínculo dominial do proprietário registral nem afasta sua legitimidade para responder pelo IPTU. Enquanto não registrado o título translativo, o alienante continua a ser havido como dono do imóvel (arts. 1227 e 1245 do Código Civil).",
+  ctx:[
+   "A Segunda Turma aplicou o Tema 122/STJ: tanto o possuidor a qualquer título (promitente comprador) quanto o proprietário ou promitente vendedor que permanece no registro de imóveis podem responder pelo IPTU, cabendo à lei municipal eleger o sujeito passivo (art. 34 do CTN). A tese repetitiva não condiciona a responsabilidade do titular registral ao desconhecimento do negócio pelo fisco, e somente a legislação municipal poderia afastá-la. O art. 123 do CTN reforça a conclusão, pois convenções particulares não se opõem à Fazenda Pública.",
+   "O acórdão invocou, por identidade de razões, o EREsp 2174294/DF, em que a Primeira Seção reconheceu que o fato gerador do ITCMD, na doação decorrente de excesso de meação, ocorre com o registro do título. A comunicação ao município pode revelar terceiro possuidor elegível como sujeito passivo, mas não produz os efeitos próprios do registro imobiliário."
+  ],
+  kw:"IPTU proprietário registral promitente comprador possuidor sujeito passivo legitimidade passiva execução fiscal instrumento particular registro art. 34 art. 123 CTN art. 1227 art. 1245 Código Civil Tema 122 STJ EREsp 2174294 ITCMD excesso de meação"
+},
+{
+  g:"O", title:"Desfazimento de promessa de compra e venda de lote sob a Lei n. 13786/2018: taxa de fruição dedutível mesmo em lote não edificado",
+  tipo:"AREsp", num:"2653658", cargo:"min.", nome:"joão otávio de noronha", turma:"T4", data:"17/11/2026", inf:"911",
+  nivel:"B", pert:"P1 (c): parcelamento do solo urbano e compromisso de compra e venda de lote. P2: Turma, por maioria, com primeira interpretação do art. 32-A da Lei n. 6766/1979 para lote não edificado. P3: questão binária sobre a dedução da fruição sem prova de proveito econômico.",
+  disc:"Direito Civil. Parcelamento do solo urbano, promessa de compra e venda de lote, resolução por fato imputável ao adquirente e deduções da restituição (arts. 26-A e 32-A da Lei n. 6766/1979).",
+  sl:"Síntese",
+  sint:"Nos contratos de promessa de compra e venda de lote urbano firmados sob a Lei n. 13786/2018, é possível deduzir dos valores a restituir ao adquirente desistente a taxa de fruição, inclusive em lote não edificado e independentemente de prova de exploração econômica, desde que observados os requisitos legais e contratuais e o teto de 0,75% sobre o valor atualizado do contrato, no período entre a transmissão da posse e a restituição do imóvel ao loteador.",
+  ctx:[
+   "A Quarta Turma, por maioria, reformou acórdão que negava a dedução por se tratar de lote sem edificação. O art. 32-A, I, da Lei n. 6766/1979, incluído pela Lei n. 13786/2018, não distingue lotes edificados e não edificados: o critério legal é a disponibilidade do lote ao adquirente e a correlata indisponibilidade ao loteador. O adjetivo eventual, contido no dispositivo, refere-se à fruição que a posse torna possível, e não à prova de exploração econômica.",
+   "A dedução foi tida como compatível com o art. 53 do CDC, porque a lei especial e posterior exige quadro-resumo com destaque das penalidades (art. 26-A, V, da Lei n. 6766/1979) e anuência prévia e específica do adquirente (art. 26-A, § 2º, da Lei n. 6766/1979). Observados esses requisitos e o teto legal, não há desvantagem exagerada nem perda total das prestações pagas."
+  ],
+  kw:"loteamento lote urbano promessa de compra e venda compromisso resolução distrato desistência taxa de fruição lote não edificado Lei 13786/2018 Lei 6766/1979 art. 32-A art. 26-A quadro-resumo 0,75% art. 53 CDC loteador parcelamento do solo"
+},
+{
+  g:"O", title:"Ação de sonegados contra herdeiro pode ser proposta antes do fim do inventário quando evidente a resistência à colação",
+  tipo:"REsp", num:"2296199", cargo:"min.", nome:"ricardo villas bôas cueva", turma:"T3", data:"20/10/2026", inf:"908",
+  nivel:"B", pert:"P1 (c): sucessões, colação e sonegados. P2: Turma, com aplicação de orientação existente sobre o marco do interesse processual. P3: distinção binária entre inventariante e herdeiro quanto ao momento da ação.",
+  disc:"Direito Civil; Direito Processual Civil. Sucessões, colação, sonegados e interesse processual (art. 1996 do Código Civil e art. 621 do CPC).",
+  sl:"Síntese",
+  sint:"Há interesse processual na ação de sonegados contra herdeiros, ainda que antes do encerramento do inventário, quando demonstrada inequívoca oposição à colação dos bens apontados como objeto de fraude. Contra o inventariante, o interesse surge com a declaração de que não há outros bens a inventariar, o que normalmente ocorre nas últimas declarações. Contra herdeiro, a ação pode ser proposta a qualquer momento, desde que já seja evidente a intenção de desviar os bens.",
+  ctx:[
+   "O inventariante apontou quinze imóveis adquiridos com recursos do falecido e não colacionados pelas rés, suas filhas. A Terceira Turma interpretou os arts. 621 do CPC e 1996 do Código Civil, que fixam marcos distintos conforme o polo passivo. Para o inventariante, a ação exige o encerramento da descrição dos bens, pois até então é possível retificá-la. Para os herdeiros, basta a arguição, a omissão ou a resistência em apresentar os bens, sem necessidade de interpelação.",
+   "No caso, a contestação revelou resistência expressa à colação, o que afastou a possibilidade de retificação voluntária e caracterizou a pretensão resistida. O acórdão invocou, ainda, a instrumentalidade das formas e a primazia do mérito, pois o mérito já havia sido julgado."
+  ],
+  kw:"sonegados sonegação colação inventário herdeiro inventariante últimas declarações interesse processual pretensão resistida art. 1996 Código Civil art. 621 CPC sucessão fraude simulação"
+},
+{
+  g:"O", title:"Recuperação judicial: encargos de inadimplência do adiantamento de contrato de câmbio, inclusive comissão de permanência, também são extraconcursais",
+  tipo:"AREsp", num:"2390189", cargo:"min.", nome:"joão otávio de noronha", turma:"T4", data:"03/11/2026", inf:"909",
+  nivel:"A", pert:"P1 (c): créditos na recuperação judicial. P2: Turma, com superação prospectiva de precedentes. P3: questão binária (os encargos do ACC se sujeitam à recuperação?) com novidade.",
+  disc:"Direito Empresarial. Recuperação judicial, adiantamento de contrato de câmbio (ACC), créditos extraconcursais, princípio da acessoriedade e superação prospectiva de precedentes.",
+  sl:"Síntese",
+  sint:"Os encargos acessórios de inadimplência decorrentes de adiantamento de contrato de câmbio (ACC), inclusive a comissão de permanência, têm natureza extraconcursal e não podem ser cindidos do crédito principal para fins de submissão à recuperação judicial (arts. 49, § 4º, e 86, II, da Lei n. 11101/2005, em interpretação sistemática com o art. 75, § 1º, da Lei n. 4728/1965).",
+  ctx:[
+   "A Quarta Turma manteve a premissa, consolidada na Segunda Seção, de que o principal do ACC, acrescido de correção monetária, é extraconcursal e deve ser restituído por meio de pedido de restituição. Superou, porém, com efeitos prospectivos (prospective overruling), precedentes das Turmas de direito privado que reputavam concursais os encargos de inadimplência, orientação inspirada na antiga lei de concordatas (Decreto-Lei n. 7661/1945).",
+   "Dois fundamentos sustentaram a superação. No plano material, o princípio da acessoriedade: juros, correção monetária, encargos bancários, multas e comissão de permanência seguem o regime jurídico do principal. No plano formal, a Lei n. 11101/2005 excluiu integralmente os créditos de ACC dos efeitos da recuperação, em consonância com a política de incentivo às exportações e de desenvolvimento do mercado de capitais."
+  ],
+  kw:"recuperação judicial adiantamento de contrato de câmbio ACC crédito extraconcursal comissão de permanência encargos de inadimplência acessoriedade pedido de restituição art. 49 § 4º art. 86 II Lei 11101/2005 Lei 4728/1965 art. 75 Decreto-Lei 7661/1945 overruling prospectivo superação"
+},
+{
+  g:"O", title:"Condomínio edilício: é ilegal a taxa de lazer cobrada apenas de locatários, cessionários e comodatários",
+  tipo:"REsp", num:"1890939", cargo:"des.", nome:"luís carlos gambogi", turma:"T4", data:"20/10/2026", inf:"908",
+  nivel:"B", pert:"P1 (c): condomínio edilício. P2: Turma, aplicação de regras do Código Civil a deliberação assemblear. P3: questão binária sobre a validade de rateio diferenciado por condição do ocupante.",
+  disc:"Direito Civil. Condomínio edilício, regimento interno, deliberação assemblear, rateio de despesas e isonomia entre ocupantes das unidades.",
+  sl:"Síntese",
+  sint:"É indevida a cobrança de taxa geral de lazer exclusivamente dos possuidores não proprietários, em razão da locação, cessão ou empréstimo da unidade. A mera condição jurídica do ocupante, sem demonstração de incremento específico das despesas condominiais, não é critério objetivo apto a legitimar o tratamento diferenciado instituído pelo regimento interno, ainda que aprovado em assembleia, e ofende a isonomia (art. 5º, caput, da Constituição Federal).",
+  ctx:[
+   "Relator o desembargador convocado do TJMG Luís Carlos Gambogi. Os direitos de cada condômino às partes comuns são inseparáveis de sua propriedade exclusiva (art. 1339 do Código Civil), de modo que a cessão da unidade transfere ao ocupante o direito de uso das áreas comuns. O acórdão examinou cada figura: o locatário já arca com as despesas ordinárias, inclusive de manutenção de equipamentos de esporte e lazer (art. 23, XII e § 1º, e, da Lei n. 8245/1991); o cessionário de direitos equipara-se ao proprietário para o rateio (art. 1334, § 2º, do Código Civil); e o comodatário não pode recobrar do comodante as despesas de uso da coisa (art. 584 do Código Civil).",
+   "O julgado admite o controle judicial de legalidade das deliberações assembleares e do regimento interno, sem negar a autonomia dos condôminos para disciplinar o uso das áreas comuns e os critérios de custeio."
+  ],
+  kw:"condomínio edilício taxa de lazer regimento interno assembleia possuidor não proprietário locatário cessionário comodatário isonomia art. 1339 art. 1334 § 2º art. 584 Código Civil art. 23 Lei 8245/1991 despesas condominiais rateio"
+},
+/* ===================== IV. TANGENCIAIS ===================== */
+{
+  g:"T", title:"Tema 1180: na duplicidade de intimações, o prazo conta da intimação pelo portal eletrônico, e resolução do CNJ não pode alterar essa regra",
+  tipo:"REsp", num:"1995908", cargo:"min.", nome:"sebastião reis júnior", turma:"CE", data:"04/11/2026", inf:"910", tema:"Tema 1180",
+  nivel:"B", pert:"Relevância indireta: tese processual geral, com fundamento útil sobre os limites do poder normativo do CNJ diante de matéria reservada à lei federal (art. 22, I, da Constituição Federal).",
+  disc:"Direito Processual Civil; Direito Constitucional. Recurso repetitivo (Tema 1180). Comunicação dos atos processuais, termo inicial de prazos e limites do poder normativo do CNJ.",
+  sl:"Tese fixada",
+  sint:"O termo inicial de contagem dos prazos processuais, nas hipóteses de duplicidade de intimações - publicação no Diário de Justiça Eletrônico (DJe ou DJEN) e intimação pelo portal eletrônico - é o previsto no art. 5 º da Lei n.11.419/2006 (intimação pelo portal eletrônico), norma de caráter específico, assegurando previsibilidade e segurança na contagem de prazos, preservadas, quanto ao mais, as diretrizes para realização dos atos de comunicação constantes da Resolução CNJ n. 455/2022.",
+  ctx:[
+   "Recurso repetitivo julgado pela Corte Especial, por maioria, com relatoria para o acórdão do Ministro Sebastião Reis Júnior (relator originário o Ministro João Otávio de Noronha); a tese foi retificada em questão de ordem na sessão de 18/11/2026. Julgado em conjunto o REsp 2004485/SP. Interessa pela fundamentação: as Resoluções CNJ n. 455/2022 e n. 569/2024 têm natureza administrativa e operacional e não podem inovar em matéria de direito processual, de competência legislativa privativa da União (art. 22, I, da Constituição Federal), pois a competência normativa do CNJ decorre do poder de administração do Judiciário, e não de função legislativa."
+  ],
+  kw:"Tema 1180 repetitivo intimação portal eletrônico DJEN DJe Diário da Justiça Eletrônico duplicidade termo inicial prazo Lei 11419/2006 art. 5º Resolução CNJ 455/2022 569/2024 poder normativo CNJ art. 22 I Constituição Federal REsp 2004485 EAREsp 1663952"
+},
+{
+  g:"T", title:"Prescrição da pretensão punitiva penal não desconstitui, por si só, a demissão aplicada em processo disciplinar autônomo",
+  tipo:"RMS", num:"75683", cargo:"min.", nome:"regina helena costa", turma:"T1", data:"03/11/2026", inf:"909",
+  nivel:"B", pert:"Relevância indireta: tese geral de direito administrativo disciplinar (independência das instâncias), útil ao estudo do regime disciplinar e da perda da delegação.",
+  disc:"Direito Administrativo. Processo administrativo disciplinar, independência entre as instâncias penal e administrativa e efeitos da prescrição penal.",
+  sl:"Síntese",
+  sint:"A prescrição da pretensão punitiva penal afasta os efeitos da condenação criminal, inclusive a perda do cargo dela decorrente, mas não desconstitui, por si só, a demissão aplicada em processo administrativo disciplinar com fundamento autônomo. O sobrestamento do processo disciplinar até o desfecho da ação penal não vincula o mérito administrativo ao resultado criminal; a comunicabilidade restringe-se à absolvição por inexistência do fato ou negativa de autoria.",
+  ctx:[
+   "Julgado por maioria, com relatoria para o acórdão da Ministra Regina Helena Costa (relator originário o Ministro Benedito Gonçalves), em caso de delegado de polícia demitido. A absolvição pelo art. 386, III, do CPP (fato que não constitui infração penal) não implica inexistência de infração disciplinar. A isonomia não autoriza estender automaticamente a servidor a decisão concedida a corréus com base em circunstância processual distinta."
+  ],
+  kw:"independência das instâncias processo administrativo disciplinar demissão prescrição da pretensão punitiva sobrestamento absolvição art. 386 III CPP inexistência do fato negativa de autoria isonomia mandado de segurança perda do cargo"
+},
+{
+  g:"T", title:"Improbidade administrativa após a Lei n. 14230/2021: dano moral coletivo é possível, mas não é automático",
+  tipo:"REsp", num:"2209648", cargo:"min.", nome:"marco aurélio bellizze", turma:"T2", data:"20/10/2026", inf:"908",
+  nivel:"B", pert:"Relevância indireta: direito administrativo sancionador, sem conexão direta com a atividade notarial e registral.",
+  disc:"Direito Administrativo. Improbidade administrativa, art. 17-D da Lei n. 8429/1992 e dano moral coletivo.",
+  sl:"Síntese",
+  sint:"É cabível a condenação por dano moral coletivo na ação de improbidade administrativa, mesmo após a Lei n. 14230/2021, mas ele não é in re ipsa: exige prova de lesão extrapatrimonial grave e de repercussão social qualificada. O art. 17-D da Lei n. 8429/1992 veda o uso da ação de improbidade como substitutiva da ação civil pública, mas não impede o pedido quando vinculado à responsabilização pelo ato ímprobo.",
+  ctx:[
+   "A Segunda Turma conciliou o art. 17-D com a interpretação conforme fixada pelo STF nas ADIs 7156 e 7236 e evitou a fragmentação da tutela em duas ações sobre os mesmos fatos. No caso de prática de rachadinha, não houve prova de repercussão social extraordinária, e o dano moral coletivo foi afastado. Comparar com a ficha seguinte, em que o dano moral coletivo ao patrimônio cultural é tratado como in re ipsa."
+  ],
+  kw:"improbidade administrativa dano moral coletivo art. 17-D art. 12 Lei 8429/1992 Lei 14230/2021 ADI 7156 ADI 7236 ação civil pública rachadinha in re ipsa repercussão social"
+},
+{
+  g:"T", title:"Patrimônio cultural tombado: dano moral coletivo in re ipsa e dano interino quando a degradação se prolonga",
+  tipo:"REsp", num:"2238000", cargo:"min.", nome:"paulo sérgio domingues", turma:"T1", data:"10/11/2026", inf:"911",
+  nivel:"B", pert:"Relevância indireta: tombamento como restrição administrativa à propriedade imobiliária e deveres do proprietário de bem tombado.",
+  disc:"Direito Ambiental; Direito Administrativo. Tombamento, patrimônio histórico-cultural, dano moral coletivo e dano interino.",
+  sl:"Síntese",
+  sint:"Em matéria de proteção histórico-cultural, o dano moral coletivo é in re ipsa e deve ser aferido por critérios objetivos, bastando a prova da materialidade (demolição, descaracterização, reforma não autorizada) e do nexo causal com a conduta do réu. Admite-se o dano interino quando a degradação do bem tombado se prolonga no tempo.",
+  ctx:[
+   "Ação civil pública contra particulares e Município pela degradação, durante anos, de imóveis tombados. O tombamento impõe deveres de preservação prioritariamente aos proprietários, sem excluir deveres correlatos do Poder Público (arts. 216 e 225 da Constituição Federal). O dano interino, já pacífico para o meio ambiente natural, foi estendido à tutela do patrimônio cultural."
+  ],
+  kw:"tombamento patrimônio cultural histórico dano moral coletivo in re ipsa dano interino imóvel tombado proprietário ação civil pública art. 216 art. 225 Constituição Federal meio ambiente cultural"
+},
+{
+  g:"T", title:"Afetado: a impenhorabilidade de até 40 salários mínimos em caderneta de poupança beneficia pessoas jurídicas?",
+  tipo:"ProRQF no REsp", num:"2263604", cargo:"min.", nome:"maria thereza de assis moura", turma:"CE", data:"14/10/2026", inf:"910", tema:"Tema de Relevância 1484",
+  nivel:"B", pert:"Relevância indireta: proposta de afetação ainda sem tese, sobre os limites da penhora (processo civil com reflexo em execução).",
+  disc:"Direito Processual Civil. Proposta de afetação ao regime da relevância da questão federal (Tema de Relevância 1484). Impenhorabilidade (art. 833, X, do CPC).",
+  sl:"Síntese",
+  sint:"A Corte Especial acolheu a proposta de submissão do recurso ao regime da relevância da questão de direito federal infraconstitucional para definir se a impenhorabilidade da quantia de até 40 salários mínimos depositada em caderneta de poupança (art. 833, X, do CPC) beneficia as pessoas jurídicas. Não há tese fixada.",
+  ctx:[
+   "Acompanhar o julgamento de mérito, que repercutirá na penhora de valores de pessoas jurídicas. O informativo classifica a matéria como Direito do Trabalho e Direito Processual Civil."
+  ],
+  kw:"impenhorabilidade 40 salários mínimos caderneta de poupança pessoa jurídica art. 833 X CPC penhora Tema de Relevância 1484 afetação relevância da questão federal"
+}
+];
+
+var DISCARD = [
+ {inf:"908", date:"03/11/2026", rows:[
+  ["AREsp 3044883","Processual civil","Ausência de intimação do Ministério Público como fiscal da ordem jurídica em segundo grau, quando já atua como parte na ação civil pública, não gera nulidade sem prejuízo."],
+  ["AREsp 3095458","Processual civil","Prompt injection em peça recursal: ato atentatório à dignidade da justiça e multa pessoal aos advogados."],
+  ["REsp 2263523","Consumidor","Plano de saúde: cobertura de sensor contínuo de glicose, produto para a saúde fora das exceções do art. 10, VI e VII, da Lei n. 9656/1998."],
+  ["Segredo de justiça (T4)","Processual civil","Gratuidade de justiça em ação de alimentos alcança a remuneração de tradutor juramentado para carta rogatória."],
+  ["Segredo de justiça (T6)","Penal","Importunação sexual sem contato físico: verbalizações de cunho sexual podem configurar ato libidinoso."]
+ ]},
+ {inf:"909", date:"10/11/2026", rows:[
+  ["REsp 2225548 (RQF Tema 1403)","Processual penal","Termo inicial do prazo recursal do Ministério Público e da Defensoria no Tribunal do Júri: entrega dos autos na repartição."],
+  ["REsp 2101592 e 2115433 (Tema 1270)","Execução penal","Remição proporcional da pena por aprovação parcial no Enem."],
+  ["EAREsp 222660 (CE)","Consumidor; processual civil","Legitimidade do Ministério Público para ação civil pública sobre direitos individuais homogêneos disponíveis exige interesse social qualificado."],
+  ["REsp 2212566","Tributário; financeiro","Valor adicionado fiscal do ICMS: saída no município do estabelecimento produtor, ainda que intermediada por cooperativa."],
+  ["REsp 1776753","Administrativo sanitário","Presença física e contínua do farmacêutico em farmácias e drogarias; telessaúde não a substitui."],
+  ["AgRg no HC 1092822","Penal","Majorante do art. 40, IV, da Lei de Drogas exige nexo finalístico; ausente, concurso material com crime de arma."],
+  ["AgRg no HC 1056253","Processual penal","Reconhecimento fotográfico viciado de suspeito com cicatriz; absolvição (Tema 1258)."],
+  ["REsp 2266601","Penal","Embriaguez ao volante: etilômetro não é confissão; agravante da falta de habilitação sem bis in idem."]
+ ]},
+ {inf:"910", date:"17/11/2026", rows:[
+  ["REsp 2221794 (Tema 1412)","Tributário","Descontos e bonificações recebidos pelo varejista não integram a base do PIS e da Cofins do adquirente."],
+  ["REsp 2258164 (Tema 1426)","Processual civil","Complementação de cumprimento de sentença contra a Fazenda Pública com base nos Temas 810, 1170 e 1361 do STF."],
+  ["REsp 2189004 (Tema 1352)","Previdenciário","Prorrogação do período de graça por mais de 120 contribuições incorpora-se ao patrimônio do segurado."],
+  ["REsp 2230606 (Tema 1400)","Processual civil; responsabilidade civil","Inadmissibilidade de recurso especial para rever nexo causal e dano moral por mau cheiro de estação de tratamento de esgoto."],
+  ["REsp 2178234 (Tema 1322)","Administrativo","Remoção de docentes do magistério superior federal entre instituições: quadro único."],
+  ["REsp 2126604 (Tema 1334)","Administrativo; trabalhista","Vale-transporte pago em pecúnia integra a base de cálculo do FGTS."],
+  ["REsp 2242339 (Tema de Relevância 1469)","Financeiro","Regularidade fiscal para transferências voluntárias e exceções do art. 25, § 3º, da LRF."],
+  ["ProRQF no REsp 2260165 (Tema de Relevância 1479)","Consumidor; saúde suplementar","Operadora não é obrigada a custear canabidiol de uso domiciliar sem previsão legal ou contratual."],
+  ["ProRQF no REsp 2276480 (Tema de Relevância 1482)","Bancário; consumidor","Reporte ao SCR do Banco Central dispensa notificação prévia a cada evento."],
+  ["ProRQF no REsp 2270835 (Tema de Relevância 1485)","Administrativo (afetação)","Concessão de pensão por morte e novo prazo decadencial para autotutela."],
+  ["ProRQF no REsp 2261411 (Tema de Relevância 1483)","Tributário (afetação)","Extinção antecipada do benefício do PERSE pelo atingimento do limite fiscal."],
+  ["ProRQF no REsp 2264193 (Tema de Relevância 1480)","Processual penal (afetação)","Fixação, no juízo criminal, de valor mínimo de reparação à Fazenda em crimes tributários."],
+  ["ProRQF no REsp 2279795 (Tema de Relevância 1481)","Penal (afetação)","Necessidade de laudo técnico para valorar negativamente a personalidade do agente."]
+ ]},
+ {inf:"911", date:"24/11/2026", rows:[
+  ["REsp 1963770 (Tema 929, CE)","Consumidor","Restituição em dobro do art. 42, parágrafo único, do CDC independe do elemento volitivo; má-fé objetiva."],
+  ["REsp 2246949","Administrativo","Controle judicial de multa do Banco Central em operações de câmbio: vedada a redução sem ilegalidade ou desproporção."],
+  ["Segredo de justiça (T5)","Penal","Lesão corporal em violência doméstica: materialidade por prova indireta sem exame de corpo de delito."],
+  ["AgRg no HC 1118211 (3 destaques)","Execução penal","Classificação quadripartite da prisão domiciliar; requisitos da substitutiva do cárcere; reavaliação semestral."],
+  ["REsp 2294353","Penal","Furto privilegiado: pequeno valor aferido pela coisa furtada, sem os danos da execução."],
+  ["ProRQF no REsp 2270423 (Tema de Relevância 1487)","Tributário (afetação)","Contribuição previdenciária patronal sobre rateio do FUNDEB/FUNDEF."],
+  ["ProRQF no REsp 2270193 (Tema de Relevância 1486)","Tributário (afetação)","Natureza da Hora Repouso Alimentação para contribuições previdenciárias."]
+ ]}
+];
+
+/* ---------- armazenamento local ---------- */
+var KEY = "stj-2026-nov-v1";
+var state = {done:{}, turma:true};
+try { var raw = localStorage.getItem(KEY); if (raw) { var p = JSON.parse(raw); state.done = p.done || {}; state.turma = p.turma !== false; } } catch(e) {}
+function save(){ try { localStorage.setItem(KEY, JSON.stringify(state)); } catch(e) {} }
+
+/* ---------- utilidades ---------- */
+function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+function fid(i){ return "f" + (i+1); }
+function showT(){ return state.turma; }
+function idParts(f, withT){
+  var head = f.seg ? "em segredo de justiça" : (f.tipo + " n. " + f.num);
+  return {head:head, rel:"rel. " + f.cargo + " ", nome:f.nome, t: withT ? f.turma + ", " : "", tail:"j. " + f.data + ", ", inf:"n. " + f.inf};
+}
+function idText(f, withT){ var p = idParts(f, withT); return "(" + p.head + ", " + p.rel + p.nome + ", " + p.t + p.tail + "Informativo " + p.inf + ")"; }
+function idHTML(f, withT, inline){
+  var p = idParts(f, withT);
+  var sc = inline ? '<span style="font-variant:small-caps">' : '<span class="sc">';
+  return "(" + esc(p.head) + ", " + esc(p.rel) + sc + esc(p.nome) + "</span>, " + esc(p.t) + esc(p.tail) + "<b>Informativo</b> " + esc(p.inf) + ")";
+}
+function fichaText(f){
+  return [f.title, "",
+    "Identificação: " + idText(f, showT()),
+    "Informativo: Informativo de Jurisprudência do STJ n. " + f.inf + (f.tema ? " (" + f.tema + ")" : ""),
+    "Disciplina e assunto: " + f.disc,
+    f.sl + ": " + f.sint,
+    "Contexto: " + f.ctx.join("\n\n")
+  ].join("\n");
+}
+function fichaHTML(f){
+  return '<p><b>' + esc(f.title) + '</b></p>' +
+    '<p><b>Identificação:</b> ' + idHTML(f, showT(), true) + '</p>' +
+    '<p><b>Informativo:</b> Informativo de Jurisprudência do STJ n. ' + esc(f.inf) + (f.tema ? ' (' + esc(f.tema) + ')' : '') + '</p>' +
+    '<p><b>Disciplina e assunto:</b> ' + esc(f.disc) + '</p>' +
+    '<p><b>' + esc(f.sl) + ':</b> ' + esc(f.sint) + '</p>' +
+    '<p><b>Contexto:</b> ' + f.ctx.map(esc).join('</p><p>') + '</p>';
+}
+function flash(btn, msg){
+  btn.classList.add("copied");
+  var lab = btn.querySelector("[data-l]");
+  if (lab) { if (!lab.getAttribute("data-o")) lab.setAttribute("data-o", lab.textContent); lab.textContent = msg; }
+  btn.setAttribute("title", msg);
+  clearTimeout(btn._t);
+  btn._t = setTimeout(function(){ btn.classList.remove("copied"); if (lab) lab.textContent = lab.getAttribute("data-o"); btn.setAttribute("title", btn.getAttribute("aria-label") || ""); }, 1600);
+}
+function legacyCopy(text){
+  var ta = document.createElement("textarea"); ta.value = text; ta.setAttribute("readonly","");
+  ta.style.position = "fixed"; ta.style.opacity = "0"; document.body.appendChild(ta); ta.select();
+  var ok = false; try { ok = document.execCommand("copy"); } catch(e) {}
+  document.body.removeChild(ta); return ok;
+}
+function copy(html, text, btn, selectEl){
+  function fail(){
+    if (legacyCopy(text)) { flash(btn, "Copiado"); return; }
+    if (selectEl) { var r = document.createRange(); r.selectNodeContents(selectEl); var s = window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+    flash(btn, "Selecionado: use Ctrl+C");
+  }
+  try {
+    if (navigator.clipboard && window.ClipboardItem && navigator.clipboard.write) {
+      var item = new ClipboardItem({"text/html": new Blob([html], {type:"text/html"}), "text/plain": new Blob([text], {type:"text/plain"})});
+      navigator.clipboard.write([item]).then(function(){ flash(btn, "Copiado"); }, function(){
+        navigator.clipboard.writeText(text).then(function(){ flash(btn, "Copiado"); }, fail);
+      });
+    } else if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function(){ flash(btn, "Copiado"); }, fail);
+    } else { fail(); }
+  } catch(e) { fail(); }
+}
+
+/* ---------- ícones ---------- */
+var IC = {
+  copy:'<svg class="i-cp" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12"></rect><path d="M16 8V4H4v12h4"></path></svg>',
+  ok:'<svg class="i-ok" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>',
+  doc:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l5 5v13H6z"></path><path d="M14 3v5h5M9 13h7M9 17h7"></path></svg>',
+  chk:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>'
+};
+
+/* ---------- renderização ---------- */
+var order = ["D","N","O","T"];
+var groupsEl = document.getElementById("groups");
+var indexEl = document.getElementById("index");
+var C = {D:0,N:0,O:0,T:0}; F.forEach(function(f){ C[f.g]++; });
+
+document.getElementById("cells").innerHTML = order.map(function(g){
+  return '<button type="button" class="cell" data-g="' + g + '" aria-pressed="false">' + GROUPS[g].icon +
+    '<span class="c-t">' + GROUPS[g].short + '<span>' + String(C[g]).padStart(2,"0") + '</span></span>' +
+    '<span class="c-d">' + GROUPS[g].desc + '</span></button>';
+}).join("");
+
+document.getElementById("chips").innerHTML =
+  '<button type="button" class="chip" data-g="all" aria-pressed="true">Todos <span class="n">' + F.length + '</span></button>' +
+  order.map(function(g){
+    return '<button type="button" class="chip" data-g="' + g + '" aria-pressed="false"><span class="sq" style="background:' + GROUPS[g].color + '"></span>' + GROUPS[g].short + ' <span class="n">' + C[g] + '</span></button>';
+  }).join("");
+
+var html = "", idx = '<details open><summary><span>Índice das fichas</span><span class="mono">' + String(F.length).padStart(2,"0") + '</span></summary>';
+var n = 0;
+order.forEach(function(g){
+  var items = []; F.forEach(function(f, i){ if (f.g === g) items.push(i); });
+  if (!items.length && !EMPTY[g]) return;
+  html += '<section class="group" data-g="' + g + '" id="grupo-' + g + '"><div class="group-head"><span class="roman">' + GROUPS[g].roman + '</span><h2>' + GROUPS[g].name + ' <span class="n">(' + String(items.length).padStart(2,"0") + ')</span></h2><p>' + GROUPS[g].desc + '</p></div>';
+  idx += '<h3><span class="sq" style="background:' + GROUPS[g].color + '"></span>' + GROUPS[g].short + '</h3><ol>';
+  items.forEach(function(i){
+    var f = F[i]; n++; var id = fid(i), nn = String(n).padStart(2,"0");
+    var tags = '<span class="tag' + (g === "D" ? " g-D" : "") + '">' + GROUPS[g].short + '</span>' +
+      '<span class="tag">Inf. ' + esc(f.inf) + '</span>' +
+      (f.tema ? '<span class="tag tema">' + esc(f.tema) + '</span>' : '') +
+      '<span class="tag lvl" tabindex="0" title="' + esc(f.pert) + '">Nível ' + esc(f.nivel) + '</span>' +
+      '<span class="tag ok" data-ok hidden>' + IC.chk + 'conferida</span>';
+    html += '<article class="ficha' + (g === "T" ? ' tang' : '') + '" id="' + id + '" data-i="' + i + '" data-g="' + g + '"><div class="ficha-in">' +
+      '<div class="f-top"><span class="f-no">' + nn + '</span><div class="f-meta">' + tags + '</div></div>' +
+      '<h3>' + esc(f.title) + '</h3>' +
+      '<div class="blk"><span class="lbl">Identificação</span><div class="idbox"><div class="id" data-id>' + idHTML(f, showT()) + '</div>' +
+        '<div class="id-tools"><label class="switch" title="Incluir ou suprimir a sigla do órgão julgador em todas as fichas"><input type="checkbox" data-sw' + (showT() ? " checked" : "") + '> ' + esc(f.turma) + '</label>' +
+        '<button type="button" class="ibtn" data-copy-id aria-label="Copiar identificação" title="Copiar identificação">' + IC.copy + IC.ok + '</button></div></div></div>' +
+      '<div class="blk"><span class="lbl">Disciplina e assunto</span><p class="disc">' + esc(f.disc) + '</p></div>' +
+      '<div class="blk"><span class="lbl">' + esc(f.sl) + '</span><p class="sint' + (f.sl === "Tese fixada" ? ' tese' : '') + '">' + esc(f.sint) + '</p></div>' +
+      '<div class="blk ctx"><span class="lbl">Contexto</span>' + f.ctx.map(function(p){ return "<p>" + esc(p) + "</p>"; }).join("") + '</div>' +
+      '<div class="f-foot"><div class="lnks"><button type="button" class="btn" data-copy-f aria-label="Copiar ficha completa">' + IC.doc + '<span data-l>Copiar ficha</span></button></div>' +
+      '<button type="button" class="btn-conf" data-conf aria-pressed="false"><span class="ring">' + IC.chk + '</span><span>Marcar como conferida</span></button></div>' +
+      '</div></article>';
+    idx += '<li><a href="#' + id + '" data-ix="' + i + '"><span class="num">' + nn + '</span><span class="t">' + esc(f.title) + '</span><span class="ck" aria-hidden="true"></span></a></li>';
+  });
+  html += '</section>';
+  idx += '</ol>';
+});
+idx += '</details>';
+groupsEl.innerHTML = html;
+indexEl.innerHTML = idx;
+
+document.getElementById("appendix").innerHTML = DISCARD.map(function(b){
+  return '<h3>Informativo n. ' + esc(b.inf) + ' <span class="n">' + esc(b.date) + ' · ' + b.rows.length + ' itens descartados</span></h3><div class="tbl-wrap"><table><thead><tr><th>Processo</th><th>Ramo</th><th>Matéria</th></tr></thead><tbody>' +
+    b.rows.map(function(r){ return '<tr><td class="proc">' + esc(r[0]) + '</td><td>' + esc(r[1]) + '</td><td>' + esc(r[2]) + '</td></tr>'; }).join("") + '</tbody></table></div>';
+}).join("");
+
+/* ---------- estado visual ---------- */
+function paint(i){
+  var id = fid(i), el = document.getElementById(id), done = !!state.done[id];
+  el.classList.toggle("done", done);
+  if (done) el.setAttribute("data-done", "true"); else el.removeAttribute("data-done");
+  el.querySelector("[data-ok]").hidden = !done;
+  var b = el.querySelector("[data-conf]");
+  b.setAttribute("aria-pressed", done ? "true" : "false");
+  b.lastChild.textContent = done ? "Conferida · desmarcar" : "Marcar como conferida";
+  var a = indexEl.querySelector('a[data-ix="' + i + '"]'); if (a) a.classList.toggle("done", done);
+}
+function progress(){
+  var d = F.filter(function(f, i){ return state.done[fid(i)]; }).length, t = F.length, pct = Math.round(100 * d / t);
+  document.getElementById("pDone").textContent = d;
+  document.getElementById("pTot").textContent = t;
+  document.getElementById("barFill").style.width = pct + "%";
+  document.getElementById("kBar").style.width = pct + "%";
+  document.getElementById("kDone").textContent = d + "/" + t;
+  document.getElementById("goCount").textContent = d + "/" + t + " conferidas";
+}
+function paintIds(){
+  groupsEl.querySelectorAll(".ficha").forEach(function(art){
+    var i = +art.getAttribute("data-i");
+    art.querySelector("[data-id]").innerHTML = idHTML(F[i], showT());
+    art.querySelector("[data-sw]").checked = showT();
+  });
+}
+F.forEach(function(f, i){ paint(i); });
+progress();
+
+/* ---------- filtros ---------- */
+var fGroup = "all", fStatus = "all", fQuery = "";
+function norm(s){ return String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[.\-\/]/g,""); }
+var hay = F.map(function(f){
+  return norm([f.title, f.disc, f.sint, f.ctx.join(" "), idText(f, true), f.tipo, f.num, f.nome, f.tema || "", f.kw || ""].join(" "));
+});
+function syncGroupButtons(){
+  document.querySelectorAll("#chips .chip").forEach(function(c){ c.setAttribute("aria-pressed", c.getAttribute("data-g") === fGroup ? "true" : "false"); });
+  document.querySelectorAll("#cells .cell").forEach(function(c){ c.setAttribute("aria-pressed", c.getAttribute("data-g") === fGroup ? "true" : "false"); });
+}
+function apply(){
+  var q = norm(fQuery).trim(), terms = q ? q.split(/\s+/) : [], shown = 0;
+  F.forEach(function(f, i){
+    var id = fid(i), done = !!state.done[id];
+    var ok = (fGroup === "all" || f.g === fGroup) &&
+             (fStatus === "all" || (fStatus === "done" ? done : !done)) &&
+             terms.every(function(t){ return hay[i].indexOf(t) !== -1; });
+    document.getElementById(id).hidden = !ok;
+    var a = indexEl.querySelector('a[data-ix="' + i + '"]'); if (a) a.classList.toggle("off", !ok);
+    if (ok) shown++;
+  });
+  groupsEl.querySelectorAll(".group").forEach(function(s){ s.hidden = !s.querySelector(".ficha:not([hidden])"); });
+  document.getElementById("empty").hidden = shown > 0;
+}
+function setGroup(g){ fGroup = g; syncGroupButtons(); apply(); }
+document.getElementById("q").addEventListener("input", function(e){ fQuery = e.target.value; apply(); });
+document.getElementById("chips").addEventListener("click", function(e){
+  var b = e.target.closest(".chip"); if (b) setGroup(b.getAttribute("data-g"));
+});
+document.getElementById("cells").addEventListener("click", function(e){
+  var b = e.target.closest(".cell"); if (!b) return;
+  var g = b.getAttribute("data-g");
+  setGroup(fGroup === g ? "all" : g);
+  document.getElementById("toolbar").scrollIntoView();
+});
+document.querySelector(".seg").addEventListener("click", function(e){
+  var b = e.target.closest("button"); if (!b) return;
+  fStatus = b.getAttribute("data-st");
+  this.querySelectorAll("button").forEach(function(c){ c.setAttribute("aria-pressed", c === b ? "true" : "false"); });
+  apply();
+});
+
+/* ---------- ações das fichas ---------- */
+groupsEl.addEventListener("click", function(e){
+  var art = e.target.closest(".ficha"); if (!art) return;
+  var i = +art.getAttribute("data-i"), f = F[i], id = fid(i), b;
+  if ((b = e.target.closest("[data-copy-id]"))) { copy(idHTML(f, showT(), true), idText(f, showT()), b, art.querySelector("[data-id]")); }
+  else if ((b = e.target.closest("[data-copy-f]"))) { copy(fichaHTML(f), fichaText(f), b, art); }
+  else if ((b = e.target.closest("[data-conf]"))) {
+    if (state.done[id]) delete state.done[id]; else state.done[id] = true;
+    save(); paint(i); progress(); apply();
+  }
+});
+groupsEl.addEventListener("change", function(e){
+  if (!e.target.matches("[data-sw]")) return;
+  state.turma = e.target.checked; save(); paintIds();
+});
+
+/* ---------- limpar marcações ---------- */
+var clearWrap = document.getElementById("clearWrap");
+function clearIdle(){ clearWrap.innerHTML = '<button type="button" class="btn danger" id="clearBtn">Limpar<span class="w"> marcações</span></button>'; }
+clearWrap.addEventListener("click", function(e){
+  var t = e.target.closest("button"); if (!t) return;
+  if (t.id === "clearBtn") {
+    clearWrap.innerHTML = '<span class="confirm">Desmarcar todas? <button type="button" class="btn danger" id="clearYes">Sim</button><button type="button" class="btn" id="clearNo">Não</button></span>';
+    document.getElementById("clearNo").focus();
+  } else if (t.id === "clearYes") {
+    state.done = {}; save(); F.forEach(function(f, i){ paint(i); }); progress(); apply(); clearIdle();
+  } else if (t.id === "clearNo") { clearIdle(); }
+});
+
+/* ---------- altura da barra ---------- */
+var tb = document.getElementById("toolbar");
+function setTb(){ document.documentElement.style.setProperty("--tb-h", tb.offsetHeight + "px"); }
+setTb();
+if (window.ResizeObserver) { var tbObs = new ResizeObserver(setTb); tbObs.observe(tb); } else window.addEventListener("resize", setTb);
+
+if (window.matchMedia) {
+  var mq = window.matchMedia("(max-width:1060px)"), det = indexEl.querySelector("details");
+  var syncDet = function(){ if (det) det.open = !mq.matches; };
+  syncDet();
+  if (mq.addEventListener) mq.addEventListener("change", syncDet); else if (mq.addListener) mq.addListener(syncDet);
+}
+
+apply();
+})();
+</script>
+
+<script type="application/json" id="radar-meta">
+{
+  "slug": "stj-2026-nov",
+  "titulo": "Jurisprudência do STJ — novembro de 2026",
+  "orgao": "STJ",
+  "tipo": "jurisprudencia",
+  "inicio": "2026-11",
+  "fim": "2026-11",
+  "periodo": "novembro de 2026",
+  "fonte": "Informativos 908 a 911",
+  "fichas": 14,
+  "produzido": "2026-12-01"
+}
+</script>
+<script>
+/* Radar Extrajudicial - publica o progresso desta pagina para o indice. */
+(function(){
+  var SLUG = "stj-2026-nov";
+  var FICHA = ".ficha";
+  var FEITA = ".ficha.done,.ficha.feita,.ficha.feito,.ficha.is-done,.ficha.conferida,.ficha[data-done='true']";
+  var t;
+  function publicar(){
+    try{
+      var total = document.querySelectorAll(FICHA).length;
+      if(!total) return;
+      var feitas = document.querySelectorAll(FEITA).length;
+      localStorage.setItem("radar:progresso:" + SLUG, JSON.stringify({
+        feitas: feitas, total: total, visto: Date.now()
+      }));
+    }catch(e){}
+  }
+  function agendar(){ clearTimeout(t); t = setTimeout(publicar, 200); }
+  function iniciar(){
+    agendar();
+    try{
+      new MutationObserver(agendar).observe(document.body, {
+        subtree: true, childList: true,
+        attributes: true, attributeFilter: ["class", "data-done"]
+      });
+    }catch(e){}
+  }
+  if(document.readyState === "loading"){
+    document.addEventListener("DOMContentLoaded", iniciar);
+  } else { iniciar(); }
+})();
+</script>
+</body>
+</html>
