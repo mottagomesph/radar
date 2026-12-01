@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<script>try{var t=localStorage.getItem("radar:tema");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <style>
 /* VOICE: documento jurídico sóbrio. IDEA: ficha de caderno de revisão. PICTURE: painel de abertura com contadores.
    COLOUR and TYPE: creme e tinta, acento laranja-vermelho, azul só nos destaques, verde só em conferida; Newsreader, Inter Tight, IBM Plex Mono.
@@ -46,6 +47,10 @@ a{color:inherit}
 .topbar nav a:hover{color:var(--accent-deep)}
 .radar-voltar{display:inline-flex;align-items:center;gap:6px;font-family:var(--sans);font-size:13px;font-weight:500;text-decoration:none;color:var(--ink);border:1px solid var(--ink);padding:6px 12px}
 .radar-voltar:hover{background:var(--ink);color:var(--paper)}
+.tema-btn{display:inline-flex;align-items:center;gap:6px;font-family:var(--sans);font-size:13px;font-weight:500;line-height:inherit;background:transparent;color:var(--ink);border:1px solid var(--ink);padding:6px 12px;cursor:pointer}
+.tema-btn svg{width:14px;height:14px;flex:none}
+.tema-btn:hover{background:var(--ink);color:var(--paper)}
+@media (max-width:720px){.topbar .wrap{gap:10px;padding-inline:16px}.topbar .brand{font-size:11px;letter-spacing:.02em;gap:7px}.topbar nav{gap:8px}.tema-btn span{display:none}.tema-btn{padding:6px 9px;min-height:33px}.radar-voltar{white-space:nowrap;font-size:12px;padding:6px 9px;min-height:33px}}
 
 /* ---------- herói ---------- */
 .hero{display:grid;grid-template-columns:minmax(0,1fr) 340px;border:1px solid var(--line);border-top:0;margin-bottom:0}
@@ -330,6 +335,7 @@ td.proc{font-family:var(--mono);font-size:12px;white-space:nowrap;color:#fff}
       <a class="opt" href="#grupo-D">Fichas</a>
       <a class="opt" href="#nota">Nota metodológica</a>
       <a class="opt" href="#apendice">Apêndice</a>
+      <button type="button" class="tema-btn" id="temaBtn" role="switch" aria-checked="false" aria-label="Modo escuro" title="Alternar entre modo claro e escuro"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg><span>Modo escuro</span></button>
       <a class="radar-voltar" href="../index.html" aria-label="Voltar ao índice do Radar Extrajudicial">← Voltar ao Radar</a>
     </nav>
   </div>
@@ -945,6 +951,36 @@ apply();
 })();
 </script>
 
+<script>
+/* modo claro/escuro: mesma preferencia do indice do Radar (radar:tema) */
+(function(){
+  var raiz = document.documentElement, btn = document.getElementById("temaBtn");
+  var mq = window.matchMedia("(prefers-color-scheme: dark)");
+  function escuro(){ var t = raiz.getAttribute("data-theme"); return t ? t === "dark" : mq.matches; }
+  function pintar(){
+    var e = escuro();
+    btn.setAttribute("aria-checked", e ? "true" : "false");
+    btn.querySelector("span").textContent = e ? "Modo claro" : "Modo escuro";
+  }
+  btn.addEventListener("click", function(){
+    var t = escuro() ? "light" : "dark";
+    raiz.setAttribute("data-theme", t);
+    try { localStorage.setItem("radar:tema", t); } catch(e) {}
+    pintar();
+  });
+  if (mq.addEventListener) mq.addEventListener("change", pintar);
+  window.addEventListener("storage", function(ev){
+    if (ev.key !== "radar:tema") return;
+    if (ev.newValue) raiz.setAttribute("data-theme", ev.newValue); else raiz.removeAttribute("data-theme");
+    pintar();
+  });
+  /* imprime sempre no tema claro */
+  var antes = null;
+  window.addEventListener("beforeprint", function(){ antes = raiz.getAttribute("data-theme"); raiz.setAttribute("data-theme", "light"); });
+  window.addEventListener("afterprint", function(){ if (antes) raiz.setAttribute("data-theme", antes); else raiz.removeAttribute("data-theme"); });
+  pintar();
+})();
+</script>
 <script type="application/json" id="radar-meta">
 {
   "slug": "stj-2026-nov",

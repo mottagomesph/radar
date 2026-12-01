@@ -327,3 +327,8 @@ Nasceram conforme a especificação: `cnj-2025-s1`, `cnj-2026-set`,
 - **2026-12-01** — Acrescentado `stj-2026-nov` (Inf. 908–911, nov/2026, 14 fichas).
   Veio completo (meta, farol, botão de voltar, interruptores vinculados, sem
   números de processo corridos); só o favicon foi injetado.
+- **2026-12-01** — `stj-2026-nov`: tinha temas claro/escuro só automáticos;
+  acrescentado botão de alternância na barra superior (`#temaBtn`), com a mesma
+  chave do índice (`radar:tema`, logo a escolha vale nos dois), aplicado antes do
+  desenho da página, impressão sempre no claro; barra ajustada no celular. Feito
+  à mão: substituir o arquivo apaga o botão. Só esse relatório foi alterado.
