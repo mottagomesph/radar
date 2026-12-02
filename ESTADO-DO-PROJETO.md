@@ -6,7 +6,7 @@
 > atualize as seções afetadas e acrescente uma linha ao *Histórico*.
 > Um documento desatualizado é pior que nenhum.
 
-Última atualização: 2026-12-01
+Última atualização: 2026-12-02
 
 ---
 
@@ -157,10 +157,11 @@ Radar/
   "Lei n. NNNN/AAAA"; artigos acima de mil sem ponto; LRP; CNN/CN/CNJ;
   "serventias" em vez de "cartórios"; especialidades por extenso.
 
-## 5. Acervo atual (20 relatórios, 467 fichas)
+## 5. Acervo atual (21 relatórios, 478 fichas)
 
 | slug | órgão | recorte | fonte | fichas |
 |---|---|---|---|---|
+| stf-2024-s1 | STF | 2024-01 → 2024-06 | Inf. 1121–1142 | 11 |
 | stf-2024-s2 | STF | 2024-07 → 2024-12 | Inf. 1143–1162 | 13 |
 | stf-2025-s1 | STF | 2025-01 → 2025-06 | Inf. 1163–1182 | 39 |
 | stf-2025-s2 | STF | 2025-07 → 2025-12 | Inf. 1183–1202 | 45 |
@@ -189,7 +190,7 @@ Nasceram conforme a especificação: `cnj-2025-s1`, `cnj-2026-set`,
 
 **Lacunas (o que pedir em seguida):**
 - **STJ — a mais grave:** 2024 inteiro, 2025·S1, 2026·S1, julho de 2026.
-- **STF:** 2024·S1, 2026·S2.
+- **STF:** 2026·S2. (2024 e 2025 completos.)
 - **CNJ:** 2024·S1, nov–dez de 2026.
 - **Kollemata:** ago, set e out/2026 cobertos; meses seguintes (e antes de ago/2026).
 
@@ -332,3 +333,7 @@ Nasceram conforme a especificação: `cnj-2025-s1`, `cnj-2026-set`,
   chave do índice (`radar:tema`, logo a escolha vale nos dois), aplicado antes do
   desenho da página, impressão sempre no claro; barra ajustada no celular. Feito
   à mão: substituir o arquivo apaga o botão. Só esse relatório foi alterado.
+- **2026-12-02** — Acrescentado `stf-2024-s1` (Inf. 1121–1142, 1º sem./2024, 11
+  fichas). Veio completo, já no modelo com botão de tema e de voltar,
+  interruptores vinculados e chaves próprias (`KEY`/`SLUG`); só o favicon foi
+  injetado. Lacuna do STF em 2024 fechada.
