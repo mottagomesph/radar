@@ -1,0 +1,1265 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CNJ 2º semestre 2023 · Serventias</title>
+<meta name="description" content="Triagem dos Informativos de Jurisprudência do CNJ n. 11 a 20/2023 (segundo semestre de 2023) para concursos de outorga de delegações de notas e de registro.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<script>try{var t=localStorage.getItem("radar:tema");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<style>
+/* VOICE: documento jurídico sóbrio. IDEA: ficha de caderno de revisão. PICTURE: painel de abertura com contadores.
+   COLOUR and TYPE: creme e tinta, acento laranja-vermelho, azul só nos destaques, verde só em conferida; Newsreader, Inter Tight, IBM Plex Mono.
+   LAYOUT: índice lateral fixo, coluna de leitura de 68 caracteres. Temas claro e escuro. */
+:root{
+  color-scheme:light dark;
+  --paper:#F4F2EE; --paper-2:#EAE7E1; --white:#FBFAF8;
+  --ink:#151515; --ink-2:#3B3A38; --muted:#7A766F; --line:#D6D1C8; --line-2:#BDB7AC;
+  --night:#161616; --night-2:#232323; --night-line:#3A3A3A; --night-ink:#EDEAE4; --night-muted:#9A958C;
+  --accent:#FF5B45; --accent-ink:#151515; --accent-soft:#FFE7E2; --accent-deep:#D9412D;
+  --hl:#3D47D9; --hl-soft:#E6E8FB;          /* reservado ao grupo de destaques */
+  --ok:#1E8A5A; --ok-soft:#E3F1E8;          /* exclusivo do estado conferida */
+  --sans:"Inter Tight","Helvetica Neue",Arial,system-ui,sans-serif;
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  --measure:68ch; --tb-h:64px; --cut:22px;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-padding-top:calc(var(--tb-h) + 20px)}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1280px;margin:0 auto;padding-inline:28px}
+.mono{font-family:var(--mono)}
+.up{text-transform:uppercase;letter-spacing:.08em}
+
+/* ---------- barra superior ---------- */
+.topbar{border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:58px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--sans);font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+.brand svg{width:20px;height:20px}
+.topbar nav{display:flex;align-items:center;gap:22px;font-family:var(--sans);font-size:13px;color:var(--ink-2)}
+.topbar nav a{text-decoration:none}
+.topbar nav a:hover{color:var(--accent-deep)}
+.radar-voltar{display:inline-flex;align-items:center;gap:6px;font-family:var(--sans);font-size:13px;font-weight:500;text-decoration:none;color:var(--ink);border:1px solid var(--ink);padding:6px 12px}
+.radar-voltar:hover{background:var(--ink);color:var(--paper)}
+.tema-btn{display:inline-flex;align-items:center;gap:6px;font-family:var(--sans);font-size:13px;font-weight:500;line-height:inherit;background:transparent;color:var(--ink);border:1px solid var(--ink);padding:6px 12px;cursor:pointer}
+.tema-btn svg{width:14px;height:14px;flex:none}
+.tema-btn:hover{background:var(--ink);color:var(--paper)}
+@media (max-width:720px){.topbar .wrap{gap:10px;padding-inline:16px}.topbar .brand{font-size:11px;letter-spacing:.02em;gap:7px}.topbar nav{gap:8px}.tema-btn span{display:none}.tema-btn{padding:6px 9px;min-height:33px}.radar-voltar{white-space:nowrap;font-size:12px;padding:6px 9px;min-height:33px}}
+
+/* ---------- herói ---------- */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 340px;border:1px solid var(--line);border-top:0;margin-bottom:0}
+.hero-main{background:var(--accent);color:var(--accent-ink);padding:34px 36px 30px;display:flex;flex-direction:column;justify-content:space-between;min-height:360px}
+.hero-kicker{display:flex;justify-content:space-between;gap:16px;font-family:var(--sans);font-size:12.5px;font-weight:500;letter-spacing:.08em;text-transform:uppercase}
+.hero h1{font-family:var(--sans);font-weight:600;font-size:clamp(44px,7.4vw,104px);line-height:.9;letter-spacing:-.045em;text-transform:uppercase;margin:46px 0 0}
+.hero h1 .row{display:flex;align-items:center;gap:.22em;flex-wrap:wrap}
+.hero h1 .dash{display:inline-block;width:1.25em;height:.075em;background:currentColor;margin-top:.08em}
+.hero h1 .aside{font-size:13.5px;line-height:1.35;letter-spacing:0;text-transform:none;font-weight:400;max-width:22ch;align-self:center}
+.hero-side{display:grid;grid-template-rows:auto 1fr auto;border-left:1px solid var(--line)}
+.side-intro{margin:0;background:var(--white);padding:26px 24px;font-family:var(--sans);font-size:14.5px;line-height:1.45;color:var(--ink-2);border-bottom:1px solid var(--line)}
+.overview{background:var(--night-2);color:var(--night-ink);padding:18px 24px 20px;font-family:var(--sans)}
+.overview h2{font-size:13px;font-weight:500;margin:0 0 10px;padding-bottom:10px;border-bottom:1px solid var(--night-line);letter-spacing:.02em}
+.overview dl{display:grid;grid-template-columns:96px 1fr;gap:8px 10px;margin:0;font-size:12.5px}
+.overview dt{color:var(--night-muted)}
+.overview dd{margin:0}
+.go{display:flex;flex-direction:column;justify-content:space-between;background:var(--accent);color:var(--ink);padding:18px 24px 16px;min-height:150px;text-decoration:none;border-top:1px solid var(--accent-deep)}
+.go svg{width:58px;height:58px;stroke:currentColor;stroke-width:5;fill:none;align-self:flex-end;transition:transform .25s}
+.go:hover svg{transform:translate(4px,-4px)}
+.go-foot{display:flex;justify-content:space-between;align-items:flex-end;border-top:1px solid var(--ink);padding-top:8px;font-family:var(--sans);font-size:13px}
+.go-foot b{font-family:var(--mono);font-weight:500;font-size:13px}
+
+/* ---------- declaração e indicadores ---------- */
+.statement{background:var(--white);border:1px solid var(--line);border-top:0;padding:40px 36px 36px}
+.statement p{font-family:var(--sans);font-weight:500;font-size:clamp(20px,2.3vw,28px);line-height:1.28;letter-spacing:-.015em;margin:0 0 34px;max-width:46ch}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.kpi{position:relative;background:var(--line-2);padding:1px;clip-path:polygon(var(--cut) 0,100% 0,100% calc(100% - var(--cut)),calc(100% - var(--cut)) 100%,0 100%,0 var(--cut))}
+.kpi-in{background:var(--white);height:100%;padding:18px 18px 16px;min-height:150px;display:flex;flex-direction:column;justify-content:space-between;clip-path:polygon(calc(var(--cut) - .4px) 0,100% 0,100% calc(100% - var(--cut) + .4px),calc(100% - var(--cut) + .4px) 100%,0 100%,0 calc(var(--cut) - .4px))}
+.kpi.hot{background:var(--accent)}
+.kpi.hot .kpi-in{background:var(--accent)}
+.kpi .k-t{font-family:var(--sans);font-size:15px;font-weight:500;line-height:1.2;margin:0}
+.kpi .k-n{font-family:var(--sans);font-weight:500;font-size:46px;line-height:1;letter-spacing:-.04em;margin:14px 0 10px;font-variant-numeric:tabular-nums}
+.kpi .k-s{font-family:var(--sans);font-size:11.5px;text-decoration:underline;text-underline-offset:3px;color:var(--ink-2)}
+.kpi.hot .k-s{color:var(--ink)}
+.kpi .k-bar{height:4px;background:var(--paper-2);margin-top:4px}
+.kpi .k-bar i{display:block;height:100%;width:0;background:var(--ok);transition:width .4s}
+
+/* ---------- "o que o relatório oferece": grupos ---------- */
+.offer{border:1px solid var(--line);border-top:0;background:var(--paper)}
+.offer-h{display:flex;justify-content:space-between;align-items:end;gap:16px;padding:30px 36px 20px}
+.offer-h h2{font-family:var(--sans);font-weight:500;font-size:30px;letter-spacing:-.025em;margin:0}
+.offer-h p{font-family:var(--sans);font-size:13px;color:var(--muted);margin:0;max-width:42ch;text-align:right}
+.offer-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.cell{appearance:none;border:0;border-right:1px solid var(--line);background:transparent;text-align:left;padding:26px 28px 22px;cursor:pointer;color:var(--ink);font:inherit;display:flex;flex-direction:column;gap:12px;transition:background .2s}
+.cell:last-child{border-right:0}
+.cell:hover{background:var(--white)}
+.cell[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.cell[aria-pressed="true"] .c-d{color:var(--night-muted)}
+.cell svg{width:64px;height:64px;stroke:currentColor;stroke-width:1.2;fill:none;margin-bottom:6px}
+.c-t{display:flex;justify-content:space-between;align-items:baseline;font-family:var(--sans);font-size:16px;font-weight:500}
+.c-t span{font-family:var(--mono);font-size:13px}
+.c-d{font-family:var(--sans);font-size:12.5px;line-height:1.45;color:var(--muted)}
+
+/* ---------- barra de ferramentas ---------- */
+.toolbar{position:sticky;top:0;z-index:30;background:var(--paper);border-bottom:1px solid var(--ink);margin-top:34px}
+.tb{display:grid;grid-template-columns:minmax(0,1fr) auto auto;grid-template-areas:"search prog clear" "chips chips seg";border-left:1px solid var(--line);border-right:1px solid var(--line)}
+.search{grid-area:search}.progress{grid-area:prog}.clear{grid-area:clear}.chips{grid-area:chips;border-top:1px solid var(--line)}.seg{grid-area:seg;border-top:1px solid var(--line)}
+.chips,.seg{min-height:44px}
+.tb > *{border-right:1px solid var(--line)}
+.tb > *:last-child{border-right:0}
+.search{display:flex;align-items:center;gap:10px;padding:0 16px;min-height:52px}
+.search svg{width:16px;height:16px;stroke:var(--ink);fill:none;stroke-width:1.8;flex:none}
+.search input{flex:1;min-width:0;border:0;background:transparent;font-family:var(--sans);font-size:14.5px;color:var(--ink);padding:14px 0}
+.search input::placeholder{color:var(--muted)}
+.search input:focus{outline:none}
+.search:focus-within{background:var(--white)}
+.chips,.seg{display:flex;align-items:stretch}
+.chip,.seg button{appearance:none;border:0;border-right:1px solid var(--line);background:transparent;font-family:var(--sans);font-size:13px;color:var(--ink-2);padding:0 14px;cursor:pointer;display:flex;align-items:center;gap:7px;white-space:nowrap}
+.chips .chip:last-child,.seg button:last-child{border-right:0}
+.chip:hover,.seg button:hover{background:var(--white)}
+.chip[aria-pressed="true"],.seg button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.chip .n{font-family:var(--mono);font-size:11.5px;opacity:.75}
+.sq{width:8px;height:8px;flex:none}
+.progress{display:flex;align-items:center;gap:10px;padding:0 16px;font-family:var(--sans);font-size:12.5px;color:var(--muted);min-width:190px}
+.bar{flex:1;height:6px;background:var(--paper-2);min-width:60px;border:1px solid var(--line)}
+.bar i{display:block;height:100%;width:0;background:var(--ok);transition:width .4s}
+.progress b{font-family:var(--mono);font-weight:500;color:var(--ink)}
+.clear{display:flex;align-items:center;padding:0 10px}
+.btn{appearance:none;font-family:var(--sans);font-size:13px;font-weight:500;padding:8px 13px;border:1px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:8px;white-space:nowrap;text-decoration:none;border-radius:0}
+.btn:hover{background:var(--ink);color:var(--paper)}
+.btn svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:1.8}
+.btn.danger{border-color:var(--line-2);color:var(--ink-2)}
+.btn.danger:hover{background:var(--accent-deep);border-color:var(--accent-deep);color:#fff}
+.btn.copied{background:var(--ok);border-color:var(--ok);color:#fff}
+.confirm{display:inline-flex;align-items:center;gap:8px;font-family:var(--sans);font-size:12.5px}
+
+/* ---------- corpo: índice + fichas ---------- */
+.layout{display:grid;grid-template-columns:290px minmax(0,1fr);gap:0;border-left:1px solid var(--line);border-right:1px solid var(--line)}
+.index{position:sticky;top:calc(var(--tb-h) + 1px);align-self:start;max-height:calc(100vh - var(--tb-h) - 1px);overflow:auto;border-right:1px solid var(--line);font-family:var(--sans)}
+.index summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;padding:18px 20px;font-size:12px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line)}
+.index summary::-webkit-details-marker{display:none}
+.index h3{display:flex;align-items:center;gap:8px;margin:0;padding:14px 20px 8px;font-size:11.5px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.index ol{list-style:none;margin:0;padding:0}
+.index a{display:grid;grid-template-columns:30px 1fr 16px;gap:8px;align-items:start;padding:12px 20px;text-decoration:none;font-size:13.5px;line-height:1.35;border-bottom:1px solid var(--line);transition:background .2s}
+.index a:hover{background:var(--white)}
+.index a .num{font-family:var(--mono);font-size:12px;color:var(--muted);padding-top:1px}
+.index a .ck{width:14px;height:14px;border:1px solid var(--line-2);margin-top:2px;display:grid;place-items:center}
+.index a.done .ck{background:var(--ok);border-color:var(--ok)}
+.index a.done .ck::after{content:"";width:6px;height:3px;border:1.6px solid #fff;border-top:0;border-right:0;transform:rotate(-45deg) translate(1px,-1px)}
+.index a.done .t{color:var(--muted)}
+.index a.off{opacity:.35}
+.index .i-empty{padding:10px 20px 14px;font-size:12.5px;color:var(--muted);border-bottom:1px solid var(--line)}
+
+main{min-width:0}
+.group{border-bottom:1px solid var(--line)}
+.group-head{display:grid;grid-template-columns:auto 1fr;gap:6px 22px;align-items:end;padding:34px 40px 22px;border-bottom:1px solid var(--line)}
+.group-head .roman{grid-row:span 2;font-family:var(--mono);font-size:13px;color:var(--muted);align-self:start;padding-top:10px}
+.group-head h2{font-family:var(--sans);font-weight:500;font-size:30px;line-height:1.1;letter-spacing:-.025em;margin:0;display:flex;align-items:baseline;gap:12px}
+.group-head h2 .n{font-family:var(--mono);font-size:14px;font-weight:400;color:var(--muted)}
+.group-head p{margin:0;font-family:var(--sans);font-size:13.5px;color:var(--muted);max-width:62ch}
+.group-empty{margin:0;padding:22px 40px 26px;font-family:var(--sans);font-size:14px;color:var(--muted)}
+
+.ficha{position:relative;padding:34px 40px 26px;border-bottom:1px solid var(--line);background:var(--paper);transition:background .3s}
+.ficha:last-child{border-bottom:0}
+.ficha::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:transparent;transition:background .3s}
+.ficha.done{background:var(--ok-soft)}
+.ficha.done::before{background:var(--ok)}
+.ficha[data-g="D"]::before{background:var(--hl)}
+.ficha-in{max-width:calc(var(--measure) + 2px)}
+.f-top{display:flex;align-items:flex-start;gap:18px;margin-bottom:14px}
+.f-no{font-family:var(--sans);font-weight:500;font-size:42px;line-height:.9;letter-spacing:-.04em;color:var(--accent)}
+.ficha.done .f-no{color:var(--ok)}
+.f-meta{display:flex;flex-wrap:wrap;gap:6px;padding-top:4px;flex:1}
+.tag{display:inline-flex;align-items:center;gap:6px;height:24px;padding:0 9px;border:1px solid var(--line-2);font-family:var(--sans);font-size:11.5px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-2);background:var(--white)}
+.tag.lvl{font-family:var(--mono);text-transform:none;letter-spacing:0}
+.tag.g-D{background:var(--hl);border-color:var(--hl);color:#fff}
+.tag.ok{background:var(--ok);border-color:var(--ok);color:#fff;margin-left:auto}
+.tag.ok svg{width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:2.6}
+.ficha h3{font-family:var(--sans);font-weight:500;font-size:25px;line-height:1.2;letter-spacing:-.02em;margin:0 0 22px;text-wrap:balance}
+.blk{border-top:1px solid var(--line);padding:14px 0 16px}
+.lbl{display:block;font-family:var(--sans);font-size:11px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.idbox{display:flex;align-items:stretch;gap:0;border:1px solid var(--ink);background:var(--white)}
+.id{flex:1 1 auto;min-width:0;font-family:var(--mono);font-size:13.5px;line-height:1.6;padding:11px 14px;overflow-wrap:anywhere}
+.id .sc{font-variant:small-caps;font-variant-caps:small-caps;letter-spacing:.02em}
+.id b{font-weight:600}
+.id-tools{display:flex;align-items:stretch;border-left:1px solid var(--ink)}
+.switch{display:flex;align-items:center;gap:8px;padding:0 12px;font-family:var(--mono);font-size:12px;color:var(--ink-2);cursor:pointer;user-select:none;border-right:1px solid var(--ink)}
+.switch input{appearance:none;-webkit-appearance:none;width:28px;height:16px;background:var(--line-2);position:relative;cursor:pointer;margin:0;transition:background .2s}
+.switch input::after{content:"";position:absolute;top:2px;left:2px;width:12px;height:12px;background:#fff;transition:transform .2s}
+.switch input:checked{background:var(--accent)}
+.switch input:checked::after{transform:translateX(12px)}
+.ibtn{appearance:none;border:0;background:transparent;width:44px;cursor:pointer;display:grid;place-items:center;color:var(--ink)}
+.ibtn:hover{background:var(--ink);color:var(--paper)}
+.ibtn svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.8}
+.ibtn .i-ok{display:none}
+.ibtn.copied{background:var(--ok);color:#fff}
+.ibtn.copied .i-ok{display:block}.ibtn.copied .i-cp{display:none}
+.disc{margin:0;font-family:var(--sans);font-size:14.5px;line-height:1.5;color:var(--ink-2)}
+.sint{margin:0;padding-left:18px;border-left:3px solid var(--accent);font-size:19px;line-height:1.55;font-weight:500;color:var(--ink)}
+.ficha[data-g="D"] .sint{border-left-color:var(--hl)}
+.ctx p{margin:0 0 11px;color:var(--ink-2)}
+.ctx p:last-child{margin-bottom:0}
+.pts{list-style:none;margin:0;padding:0;counter-reset:p}
+.pts li{counter-increment:p;display:grid;grid-template-columns:34px 1fr;gap:4px;padding:9px 0;border-bottom:1px dashed var(--line);color:var(--ink-2)}
+.pts li:last-child{border-bottom:0}
+.pts li::before{content:counter(p,decimal-leading-zero);font-family:var(--mono);font-size:12px;color:var(--accent-deep);padding-top:4px}
+.pert{margin:0;font-family:var(--sans);font-size:13px;line-height:1.5;color:var(--muted)}
+.f-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid var(--ink);padding-top:16px;margin-top:4px}
+.lnks{display:flex;flex-wrap:wrap;gap:8px}
+.btn-conf{appearance:none;border:1px solid var(--ink);background:var(--ink);color:var(--paper);font-family:var(--sans);font-size:13.5px;font-weight:500;padding:10px 16px;cursor:pointer;display:inline-flex;align-items:center;gap:10px}
+.btn-conf .ring{width:16px;height:16px;border:1.5px solid currentColor;display:grid;place-items:center}
+.btn-conf svg{width:11px;height:11px;stroke:currentColor;fill:none;stroke-width:2.8;opacity:0}
+.btn-conf:hover{background:var(--accent);border-color:var(--accent);color:var(--ink)}
+.ficha.done .btn-conf{background:var(--ok);border-color:var(--ok);color:#fff}
+.ficha.done .btn-conf svg{opacity:1}
+.empty{padding:30px 40px;font-family:var(--sans);color:var(--muted)}
+
+/* ---------- nota metodológica (painel escuro) ---------- */
+.notes{background:var(--night);color:var(--night-ink);margin-top:0;border:1px solid var(--night)}
+.notes-in{display:grid;grid-template-columns:290px minmax(0,1fr)}
+.notes-side{padding:40px 28px;border-right:1px solid var(--night-line);font-family:var(--sans)}
+.notes-side .ttl-s{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+.notes-side h2{font-weight:500;font-size:30px;line-height:1.1;letter-spacing:-.025em;margin:0}
+.notes-body{padding:40px 40px 44px;max-width:calc(var(--measure) + 80px);font-size:16.5px}
+.notes-body p{margin:0 0 14px;color:#D8D4CC}
+.notes-body b{font-family:var(--sans);font-weight:600;color:#fff}
+.notes-body ul{margin:0 0 14px;padding-left:20px;color:#D8D4CC}
+.notes-body li{margin-bottom:5px}
+.notes-body li::marker{color:var(--accent)}
+.notes hr{border:0;border-top:1px solid var(--night-line);margin:0}
+.notes-body h3{font-family:var(--sans);font-weight:500;font-size:15px;margin:26px 0 10px;color:#fff;display:flex;gap:10px;align-items:baseline}
+.notes-body h3 .n{font-family:var(--mono);font-size:12px;color:var(--night-muted)}
+.tbl-wrap{overflow-x:auto;border:1px solid var(--night-line)}
+table{width:100%;border-collapse:collapse;font-family:var(--sans);font-size:13px}
+th{text-align:left;font-weight:500;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--night-muted);padding:10px 12px;border-bottom:1px solid var(--night-line);background:var(--night-2)}
+td{padding:10px 12px;border-bottom:1px solid var(--night-line);vertical-align:top;color:#D8D4CC}
+tr:last-child td{border-bottom:0}
+th:nth-child(2),td:nth-child(2){width:130px}
+td.proc{font-family:var(--mono);font-size:12px;white-space:nowrap;color:#fff}
+.foot{font-family:var(--sans);font-size:12px;color:var(--muted);padding:20px 0 40px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* ---------- responsivo ---------- */
+@media (max-width:1060px){
+  .hero{grid-template-columns:1fr}
+  .hero-side{border-left:0;border-top:1px solid var(--line);grid-template-columns:1fr 1fr;grid-template-rows:auto auto}
+  .side-intro{grid-column:1/-1}
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .layout,.notes-in{grid-template-columns:1fr}
+  .index{position:static;max-height:none;border-right:0;border-bottom:1px solid var(--line)}
+  .notes-side{border-right:0;border-bottom:1px solid var(--night-line)}
+}
+@media (max-width:720px){
+  .wrap{padding-inline:12px}
+  body{font-size:17px}
+  .topbar nav .opt{display:none}
+  .hero-main{padding:24px 20px;min-height:0}
+  .hero h1{margin-top:30px}
+  .hero h1 .aside{display:none}
+  .hero-kicker{flex-direction:column;gap:4px}
+  .hero-side{grid-template-columns:1fr}
+  .statement,.offer-h{padding:26px 20px}
+  .offer-h{flex-direction:column;align-items:start}.offer-h p{text-align:left}
+  .offer-grid{grid-template-columns:1fr}
+  .cell{border-right:0;border-bottom:1px solid var(--line)}
+  .kpi .k-n{font-size:36px}
+  .tb{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"search clear" "chips chips" "seg prog"}
+  .progress .bar,.progress .w,.clear .w{display:none}
+  .progress{min-width:0;justify-content:flex-end;border-top:1px solid var(--line)}
+  .tb > *{border-right:0}
+  .search{border-right:1px solid var(--line)}
+  .chips{overflow-x:auto}
+  .seg button,.chip{padding:12px 12px}
+  .clear{padding:0 8px}
+  .clear .btn{padding:6px 10px}
+  .seg button{padding:0 10px}
+  .group-head,.ficha{padding-left:18px;padding-right:18px}
+  .group-empty{padding-inline:18px}
+  .ficha h3{font-size:21px}
+  .f-no{font-size:34px}
+  .idbox{flex-direction:column}
+  .id-tools{border-left:0;border-top:1px solid var(--ink);height:40px}
+  .notes-body,.notes-side{padding:28px 18px}
+}
+
+/* ---------- impressão ---------- */
+@media print{
+  body{background:#fff;font-size:11pt}
+  .topbar nav,.radar-voltar,.toolbar,.index,.id-tools,.f-foot,.go,.offer,.kpi .k-s{display:none!important}
+  .hero{grid-template-columns:1fr}
+  .hero-main,.overview,.kpi.hot,.kpi.hot .kpi-in,.ficha.done,.ficha.done::before,.tag.ok,.tag.g-D,.notes,th{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .layout{display:block;border:0}
+  .ficha{break-inside:avoid;padding:18px 0}
+  .ficha:not(.done){background:#fff}
+  .group-head{padding:24px 0 14px}
+  .ficha.done::before{left:-10px}
+  .notes-in{display:block}
+}
+
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--paper:#141412; --paper-2:#1E1D1B; --white:#1A1917;
+  --ink:#ECE8E1; --ink-2:#CBC6BD; --muted:#948F86; --line:#33312D; --line-2:#4C4944;
+  --night:#0C0C0B; --night-2:#181816; --night-line:#2E2D2A; --night-ink:#EDEAE4; --night-muted:#9A958C;
+  --accent:#FF6A55; --accent-ink:#151515; --accent-soft:#3A1F1A; --accent-deep:#FF8A78;
+  --hl:#6E77F2; --hl-soft:#1F2242;
+  --ok:#3BB07A; --ok-soft:#14271D;}}
+:root[data-theme=dark]{color-scheme:dark;--paper:#141412; --paper-2:#1E1D1B; --white:#1A1917;
+  --ink:#ECE8E1; --ink-2:#CBC6BD; --muted:#948F86; --line:#33312D; --line-2:#4C4944;
+  --night:#0C0C0B; --night-2:#181816; --night-line:#2E2D2A; --night-ink:#EDEAE4; --night-muted:#9A958C;
+  --accent:#FF6A55; --accent-ink:#151515; --accent-soft:#3A1F1A; --accent-deep:#FF8A78;
+  --hl:#6E77F2; --hl-soft:#1F2242;
+  --ok:#3BB07A; --ok-soft:#14271D;}
+:root[data-theme=light]{color-scheme:light}
+.kpi.hot .kpi-in,.go{color:var(--accent-ink)}
+.go-foot{border-top-color:currentColor}
+.offer-grid{grid-template-columns:repeat(4,1fr)}
+.tag.tema{background:var(--ink);border-color:var(--ink);color:var(--paper);text-transform:none;letter-spacing:0}
+.tag.lvl{cursor:help}
+.sint.tese{font-style:italic}
+.ficha.tang h3{font-size:21px}
+.ficha.tang .sint{font-size:17.5px}
+@media (max-width:1060px){.offer-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:720px){.offer-grid{grid-template-columns:1fr}}
+@media print{.tag.lvl,.tag.tema{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+.infl{margin:8px 0 0;font-family:var(--sans);font-size:12.5px;color:var(--muted)}
+.fonte{margin:0;padding:10px 12px;border:1px dashed var(--line-2);font-family:var(--sans);font-size:12.5px;line-height:1.45;color:var(--ink-2);background:var(--white)}
+.pert b{font-weight:600;color:var(--ink-2)}
+.tag.lvl.a{background:var(--hl);border-color:var(--hl);color:#fff}
+.ficha.tang .blk.ctx p{font-size:16.5px}
+@media print{.tag.lvl.a{-webkit-print-color-adjust:exact;print-color-adjust:exact}.fonte{border-color:#999}}
+</style>
+<!-- radar:icone --><link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAABCGlDQ1BJQ0MgUHJvZmlsZQAAeJxjYGA8wQAELAYMDLl5JUVB7k4KEZFRCuwPGBiBEAwSk4sLGHADoKpv1yBqL+viUYcLcKakFicD6Q9ArFIEtBxopAiQLZIOYWuA2EkQtg2IXV5SUAJkB4DYRSFBzkB2CpCtkY7ETkJiJxcUgdT3ANk2uTmlyQh3M/Ck5oUGA2kOIJZhKGYIYnBncAL5H6IkfxEDg8VXBgbmCQixpJkMDNtbGRgkbiHEVBYwMPC3MDBsO48QQ4RJQWJRIliIBYiZ0tIYGD4tZ2DgjWRgEL7AwMAVDQsIHG5TALvNnSEfCNMZchhSgSKeDHkMyQx6QJYRgwGDIYMZAKbWPz9HbOBQAAABIFBMVEVkoVuW3ZFzlGJm0FkYUx5dZy1wlmB3j2NPZDlGljuaxpVoc02O4HWn66YtkzRUckhacUWOr4wpXkKay5iPt4o6p0tSaT0+dzxbcUZ//3////+WoWdOaTqDrHeJuYYIJxg2NikA/wD//wBxODiHrXnT/6ldGV1////c/8iCvICNcVV/0IwAAAAVVTEQRypOl1JHiU0OOyQwZzVkqW5ttXQEKBFcomhVmmQ2dkYKNRlUplWJyI8saEYwdjclWTAZZTBKeUeR1JkQRho5hUg0hTl3uoRJajds1ms4lkh/f31NtFR6xYcBGwSa2KJwxXCW9YpVqlWq+JRntluj3KNVVVWo5KeqqqpLcz3K/LF25XB/v38eXEAbcyyJ6XdTx1i2+qWl2bk8AAAAYHRSTlP07mD//xiaK1r/Yxr/FP/epSj/o03/oAVtAgES0I6u/wcBAQRg/wQC//8J/wD///7+//3+/v/+/v7///z//v7//f7////+/P//A/////7//wP///4D/wP+//8E//////+5oFHXAAAIOklEQVR42o2XB3fbOBaFqeYStyR2MmmbOrM7s0sCYBNJSCAlkrKq5Vjujsv//xd7H0A5iZOZExwfWSJ5P9z38Ihi2T9pZ1v0+e8nW49023uySr+vzn72rPXjpa1XEG892q31+8enp6fHx/1ObXd3b0y3fgFA3Wzt1oz0+OCg3z+gBsruXnX7nwAvX9nvH5H6+KDfedBgZO+T/Z9X/wSAxUe109MDUgdoPrXAp68DzajtPTTxLWD8yn6ye9yHeAot51yIsiyFwDfpE2UAyttV++pvACA/6vd13z4XpfLSZp4keZI3U1WC0vYN4vfvcvkVcIXutXWoC5XmSYg2a6azcDabhbmnKgQRzn4CgL4G+QBy5eXQJs0UTfC02/XSPATjHvEv++zDQ8CVvdcx3RckTyCjlnKexnExkrJIYafknJIBwtYDwJn9pEPdR0I5Yeg+7XaXAOnEmtAYzlUYqnvC1XeAl/d6L58lT3vdbhx36SOWVlxowMQa3gxV2BwhDP8bggaMX76udQYUvpfMmjs9CLtxEaErK1hIjJ8lAWgMb46CpCL8VbfHXwFX9tu+0YdhuoOeu93I95FMD0l0kP/JfDhvNIbD2lEtzQ0hWLU/LwFnSOBA+4dehy4CrtL0qU5ippQqR5PNmyEAtbu7tMk1wRq//GgA41dPKn1S6X1fOSaPHgCUgmdyAvVl7fDw4qJZEVZ0OVhk4C2GLxJxMmMkigOeZXH3K6DQObwdQn54dPfncaILwvd1EBY+XqN42yJ2kH+YjoPymvPYEBzOnetiBAAycHl0dHR3cTHMwpK3QbAwejZ9vJ0GVQKeGv3mxZHUgLhoS8hHzyYAXF6if9zZLsMcFoCo269t67O9OlgGkKZeNyid0dHRZgNRRG3JJf4wjJNbGEAAF7Xt6yxzUFARABaG0rqyV6Y+GZiFKH0nwrCVjUZjO4vaceowDKMq5RwjcLl5eHcxb5TQO4m2EFEWLHsj0AZyMuDEgeN4WbldZlI4zPniCAwjImjc3Nwc3t1NrvnEcRzGQiWjKPJX7CvLrge+yQDDrXbpdL3MYRn32JenXzSgGE1ub+H/TtufKIYWOgSIrP8iiSuB345EOkugjyXGHx49CT2aQwAYuEUCLobbGW6VkgBJwtsEqBtAFBWJNoBB62ZO5kSKdUlOObgeaf1RQyJ4NIkIXDdUyEFkrdjWhk8OYhOBVA4ZKDiFr5vgChm4PKxtZ7hJSB5rgCcB4ACsoqQirsIEAE86TqY5zKlawctnt8PDeQnzXANKjhDcMCeAsDYsnUPuzQhQSC3ypHPfpBw9a1xOYKuZ6cvMoyS4JgnCWq0AacgY+dUGKALTvM5pf357u11F7+E6q5KQcJ8A9QqA9wBcXpKSjfCPUs0c6DvB/Do3baTwkMuk4yIHIQ8weKJurRgHucLMHyw4tUAKrClCFHwTRdZul4XQPy1eoIlAYMaKmbgHYDx4mq6v0xKkn9T/er1eLCy9PKnqqjS3JV/Hw00DWLHq6KIdpe8wlYdKJeROeWFCLUzweIyL1U+V6i8l00vO9wAvdBGz0NljsUki4k0V5sU8YSapPNWJqSppmYO6jxczUhoQLwfKjAFVbLMZ6hKhy6YOHEl6N5FBm/eWgDZPCOBN9HgxWbCKEDbZLKl+iEL/U9wF4B2jWYwAq5YGGJ+o1oyeWVR1wNzYWwaQySxTWcaKkgBhOqdJoLeKWmwTwaNKYtxUkiP5klDEy6LiZTavbZaOTDVAEKDXe423UcdQmBgWeBepLQpn6XsZAG/yPzAjKm5S0MY6HPce43Wu+5jffIkSgwV0nalgc6QWotIJPTDQ50xu3txsc1VFQBN57wUAqxYBfKVj8BZeNv/j4ubas2RGFwjAWBaJnDnZemO95LlLtcKnNI31NmzrwyeUG1lItAUurzc3bxol3qwFjw0g5tIzQ4FFKdW1xuYUwfnOpw+YlevaQkAWgFjw9UZjncYiXZdmWucqd82o5lzXKhlABB4iaFljxCCI0NZpRBAjVZpyAA6Lq8NwQ1cQva5Gz6ZYy3sUwZiWthUuMMsHRVgRyty5rwMhqjogvRSJAfjTABk4fwyxZZ+QBUHbp1QH4XoL9Lok6CQaP167rPS9/gBDQAZO9PJurwBA+xGmPbgOX8SMfTuMkDsCmXS1Pv3flAKAgRO9vJOFnrbQTt7pKJiyZKwnJVes6yuYLkVe6dm0QwHAwIex2aEgC0IT5jx8pwFurqTFYw8OML15BcdCl1ABQe/OqwBe6D0OAVrjDaunCVMe6jzQtJueYwyBoYkIc4LLjJ4FRr+/c3K/RwKpviS03YpAM3eS50LlOaXOyBH/FHokwNvZMNs0s09s2SvWORGCKcbCZcvmhjHmKv1by8O4X+kRwMm3O9XXSIPSHgZT4X5FuIKmciPH8unXKH+x1v/23Vb348fWjiZE/qA/j92qW5pQQteYDxnvHyz1j5f6+8322G7t9DwgIoTRDwTDbp961YCEdt9RH7vZttbrEny43QfhMWKLhUBJTbEgCQ95DFMWJm7ajaYHB3ovDTn1P/7JgWNsv3/c2ycEVeWgg8PLVB+agg4d3PD6RBz6dH9/rcrfwyNPy7Zf9M5B6MEF6nIw7RCFTm8DvYuh7tPzndZ9/D+c2j5TGGQippeDNnK60V4Eax3J9/efv/9O/+DYh1svds6BMD70iqgXxJjUHuQt+1v/Px48W8jE2ptzwyAr1Mz3fcjX7K/p/7ujL/HXnuPpirEU779ZQ+/j8S8cvgnRWnv+/M3+fXvznNT2+OSXTu9AaJ+tVmtNt5bJ2m+tnz37f2zaIHOJeenjAAAAAElFTkSuQmCC"><!-- radar:icone-fim -->
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="brand"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 18V8l8-6 8 6v10h-6v-6H8v6z" fill="currentColor"/></svg>Radar Extrajudicial</div>
+    <nav aria-label="Navegação da página">
+      <a class="opt" href="#grupo-N">Fichas</a>
+      <a class="opt" href="#nota">Nota metodológica</a>
+      <a class="opt" href="#apendice">Apêndice</a>
+      <button type="button" class="tema-btn" id="temaBtn" role="switch" aria-checked="false" aria-label="Modo escuro" title="Alternar entre modo claro e escuro"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg><span>Modo escuro</span></button>
+      <a class="radar-voltar" href="../index.html" aria-label="Voltar ao índice do Radar Extrajudicial">← Voltar ao Radar</a>
+    </nav>
+  </div>
+</div>
+
+<header class="wrap">
+  <div class="hero">
+    <div class="hero-main">
+      <div class="hero-kicker"><span>Conselho Nacional de Justiça · Plenário</span><span>Informativos n. 11 a 20/2023</span></div>
+      <h1>
+        <span class="row">CNJ <span class="dash" aria-hidden="true"></span> <span class="aside">Julgados e atos normativos publicados no segundo semestre de 2023, triados para o edital.</span></span>
+        <span class="row">2º sem. 2023</span>
+      </h1>
+    </div>
+    <div class="hero-side">
+      <p class="side-intro">Triagem dos Informativos de Jurisprudência do CNJ n. 11/2023 a 20/2023, publicados entre 3 de julho e 22 de dezembro de 2023, com fichas de revisão sobre concursos de outorga, regime da delegação, alienação fiduciária e matérias correlatas.</p>
+      <div class="overview">
+        <h2>Visão geral</h2>
+        <dl>
+          <dt>Período</dt><dd>2º semestre de 2023</dd>
+          <dt>Fonte</dt><dd>Informativos 11 a 20/2023</dd>
+          <dt>Órgão</dt><dd>CNJ: Plenário (julgados e atos normativos)</dd>
+          <dt>Atos normativos</dt><dd>4 selecionados</dd>
+          <dt>Produzido</dt><dd>05/12/2026</dd>
+        </dl>
+      </div>
+      <a class="go" href="#grupo-N" aria-label="Ir para as fichas">
+        <svg viewBox="0 0 60 60" aria-hidden="true"><path d="M12 48L48 12M20 12h28v28"/></svg>
+        <span class="go-foot"><span>Ir para as fichas</span><b id="goCount">0/22 conferidas</b></span>
+      </a>
+    </div>
+  </div>
+
+  <section class="statement" aria-label="Resumo">
+    <p>Dez informativos, 103 destaques examinados e 22 fichas: onze de direito notarial e registral, cinco de outras matérias e seis de leitura tangencial.</p>
+    <div class="kpis">
+      <div class="kpi"><div class="kpi-in"><p class="k-t">Informativos<br>analisados</p><div><div class="k-n">10</div><span class="k-s">n. 11 a 20/2023</span></div></div></div>
+      <div class="kpi"><div class="kpi-in"><p class="k-t">Julgados e atos<br>examinados</p><div><div class="k-n">103</div><span class="k-s">84 julgados + 19 atos normativos</span></div></div></div>
+      <div class="kpi hot"><div class="kpi-in"><p class="k-t">Julgados e atos<br>selecionados</p><div><div class="k-n">22</div><span class="k-s">18 julgados + 4 atos · 21% do universo</span></div></div></div>
+      <div class="kpi"><div class="kpi-in"><p class="k-t">Fichas<br>conferidas</p><div><div class="k-n" id="kDone">0/22</div><div class="k-bar" aria-hidden="true"><i id="kBar"></i></div></div></div></div>
+    </div>
+  </section>
+
+  <section class="offer" aria-label="Grupos temáticos">
+    <div class="offer-h"><h2>Grupos do relatório</h2><p>Clique em um grupo para filtrar as fichas. Clique de novo para voltar a todas.</p></div>
+    <div class="offer-grid" id="cells"></div>
+  </section>
+</header>
+
+<div class="toolbar" id="toolbar">
+  <div class="wrap">
+    <div class="tb">
+      <label class="search" for="q">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+        <input id="q" type="search" placeholder="Buscar por tese, processo, relator ou dispositivo legal" autocomplete="off">
+      </label>
+      <div class="chips" id="chips" role="group" aria-label="Grupo temático"></div>
+      <div class="seg" role="group" aria-label="Situação">
+        <button type="button" data-st="all" aria-pressed="true">Todas</button>
+        <button type="button" data-st="pending" aria-pressed="false">Pendentes</button>
+        <button type="button" data-st="done" aria-pressed="false">Conferidas</button>
+      </div>
+      <div class="progress" aria-live="polite">
+        <div class="bar" aria-hidden="true"><i id="barFill"></i></div>
+        <span><b id="pDone">0</b>/<b id="pTot">22</b><span class="w"> conferidas</span></span>
+      </div>
+      <span id="clearWrap" class="clear"><button type="button" class="btn danger" id="clearBtn">Limpar<span class="w"> marcações</span></button></span>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="layout">
+    <nav class="index" id="index" aria-label="Índice das fichas"></nav>
+    <main id="main">
+      <div id="groups"></div>
+      <p class="empty" id="empty" hidden>Nenhuma ficha corresponde à busca e aos filtros selecionados.</p>
+    </main>
+  </div>
+
+  <section class="notes" id="nota">
+    <div class="notes-in">
+      <div class="notes-side"><p class="ttl-s">Nota metodológica</p><h2>Período, critério e cobertura</h2></div>
+      <div class="notes-body">
+        <p><b>Período coberto.</b> Segundo semestre de 2023: Informativos de Jurisprudência do CNJ n. 11/2023 (03/07/2023), n. 12/2023 (18/08/2023), n. 13/2023 (04/09/2023), n. 14/2023 (15/09/2023), n. 15/2023 (25/09/2023), n. 16/2023 (02/10/2023), n. 17/2023 (27/10/2023), n. 18/2023 (10/11/2023), n. 19/2023 (29/11/2023) e n. 20/2023 (22/12/2023).</p>
+        <p><b>Critério temporal.</b> Data de publicação no informativo, e não data do julgamento. Por isso constam julgados realizados entre 19/05/2023 e 13/12/2023, todos divulgados em informativos publicados no semestre.</p>
+        <p><b>Fontes e lacuna da pasta.</b> A pasta de trabalho continha os Informativos n. 13 a 20/2023. Os Informativos n. 11/2023 e n. 12/2023, também publicados no semestre, não constavam da pasta; foram examinados a partir do texto publicado no portal do CNJ. As três fichas deles extraídas (01, 02 e 05) trazem aviso próprio e convém conferi-las com o inteiro teor. Recomenda-se acrescentar os dois PDFs à pasta.</p>
+        <p><b>Universo examinado.</b> 103 destaques, contados como aparecem nos informativos: 15 no n. 11, 10 no n. 12, 12 no n. 13, 11 no n. 14, 8 no n. 15, 6 no n. 16, 9 no n. 17, 7 no n. 18, 14 no n. 19 e 11 no n. 20. São 84 julgados e 19 atos normativos. Processos julgados em conjunto sob um mesmo destaque foram contados uma vez.</p>
+        <p><b>Seleção.</b> 22 itens: 11 de direito notarial e registral, 5 de outras matérias e 6 tangenciais, dos quais 4 são atos normativos. A classificação seguiu o filtro de pertinência (perguntas P1, P2 e P3); o nível de cada ficha aparece na etiqueta, e a justificativa, ao passar o cursor sobre ela. Os 81 itens restantes constam do apêndice.</p>
+        <p><b>Identificação.</b> Os números de processo seguem o padrão numérico do CNJ. Quando houve relator para o acórdão, a linha de identificação indica o redator, e a ficha registra o relator originário. Nos destaques que reúnem mais de um processo, indica-se o primeiro listado no informativo. A sigla Pleno designa o Plenário do CNJ; o botão de sigla vale para todas as fichas ao mesmo tempo. Os atos normativos receberam linha de identificação no mesmo formato, com a classe ATO.</p>
+        <p><b>Observação de contexto.</b> Os informativos do CNJ divulgam apenas atos normativos e teses do Plenário. Os provimentos da Corregedoria Nacional de Justiça não são objeto dessas publicações; por isso, o Provimento CNJ n. 149/2023, que instituiu o CNN/CN/CNJ em 30/08/2023, e suas alterações no semestre não aparecem neste relatório e devem ser acompanhados por fonte própria.</p>
+        <p><b>Temas sem julgados no período.</b> Não houve julgados ou atos do Plenário sobre:</p>
+        <ul>
+          <li>emolumentos, gratuidades, selos, fundos de compensação e tributação da atividade;</li>
+          <li>teto remuneratório e remuneração de interinos em tese própria (o teto aparece apenas, em termos gerais, na ficha 12);</li>
+          <li>responsabilidade civil de notários e registradores;</li>
+          <li>tabelionato de notas (requisitos de escrituras, atos eletrônicos, inventário, partilha e divórcio extrajudiciais);</li>
+          <li>tabelionato de protesto de títulos;</li>
+          <li>registro civil das pessoas naturais (nome, gênero, filiação socioafetiva, casamento e união estável), salvo a resolução sobre adoção (ficha 16);</li>
+          <li>registro de títulos e documentos e registro civil das pessoas jurídicas;</li>
+          <li>usucapião e adjudicação compulsória extrajudiciais, REURB e regularização fundiária;</li>
+          <li>controle de leis estaduais sobre serventias e alterações do CNN/CN/CNJ.</li>
+        </ul>
+      </div>
+    </div>
+    <hr>
+    <div class="notes-in" id="apendice">
+      <div class="notes-side"><p class="ttl-s">Apêndice</p><h2>Matérias examinadas e descartadas</h2></div>
+      <div class="notes-body">
+        <p>Itens lidos e descartados por impertinência com o edital dos concursos de outorga de delegações: processos disciplinares de magistrados sem tese transponível, orçamento, precatórios, gestão de pessoas e políticas judiciárias, carreira da magistratura e atos sem conexão com a atividade notarial e registral.</p>
+        <div id="appendix"></div>
+      </div>
+    </div>
+  </section>
+  <div class="foot"><span>Radar Extrajudicial · CNJ · 2º semestre de 2023</span><span>Produzido em 05/12/2026</span></div>
+</div>
+
+<script>
+(function(){
+"use strict";
+
+var GROUPS = {
+  N: {roman:"I", name:"Direito Notarial e Registral", short:"Notarial e Registral", color:"var(--accent)", desc:"Julgamentos e atos com repercussão objetiva ou subjetiva na atividade notarial e registral e na vida funcional de notários, registradores e serventias.",
+      icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M6 30L32 8l26 22"/><path d="M12 25v31h40V25"/><path d="M24 56V38h16v18"/><path d="M18 30l14-12 14 12"/><path d="M2 56h60"/></svg>'},
+  O: {roman:"II", name:"Outras matérias", short:"Outras matérias", color:"var(--ink)", desc:"Julgamentos e atos de outras disciplinas do edital com relevância direta para o concurso.",
+      icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 14h18v42H10z"/><path d="M28 22h14v34H28z"/><path d="M42 30h12v26H42z"/><path d="M10 14l6-6h18l-6 6"/><path d="M28 22l6-6h14l-6 6"/><path d="M42 30l6-6h12l-6 6"/><path d="M54 30v26l6-6V24"/></svg>'},
+  T: {roman:"III", name:"Julgamentos e atos tangenciais", short:"Tangenciais", color:"var(--line-2)", desc:"Julgamentos de relevância indireta, para leitura rápida.",
+      icon:'<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 8h36v48H14z"/><path d="M14 8l8 8v48"/><path d="M22 16h28"/><path d="M28 26v22M36 26v22"/><path d="M22 64h28"/></svg>'}
+};
+
+var INF = {"11/2023":"03/07/2023","12/2023":"18/08/2023","13/2023":"04/09/2023","14/2023":"15/09/2023","15/2023":"25/09/2023","16/2023":"02/10/2023","17/2023":"27/10/2023","18/2023":"10/11/2023","19/2023":"29/11/2023","20/2023":"22/12/2023"};
+var FONTE_WEB = "O PDF deste informativo não constava da pasta de trabalho. A ficha foi elaborada a partir do informativo publicado no portal do CNJ; recomenda-se conferir com o inteiro teor.";
+
+var F = [
+/* ===================== I. DIREITO NOTARIAL E REGISTRAL ===================== */
+{
+  g:"N", k:"j", title:"Alienação fiduciária de imóvel: é legal o provimento do TJMG que restringe o instrumento particular às entidades do SFI, às cooperativas de crédito e às administradoras de consórcio de imóveis",
+  tipo:"PCA", num:"0000145-56.2018.2.00.0000", cargo:"cons.", nome:"mário goulart maia", turma:"Pleno", data:"08/08/2023", inf:"12/2023", web:true,
+  nivel:"A", pert:"P1 (a): forma do título e qualificação registral na alienação fiduciária de imóvel. P2: Plenário do CNJ, por unanimidade. P3: questão binária (é legal a norma local que restringe o instrumento particular às entidades do SFI e assemelhadas?).",
+  disc:"Direito Notarial e Registral; Direito Civil. Alienação fiduciária de bem imóvel, forma do título (escritura pública ou instrumento particular), registro de imóveis e poder regulamentar das corregedorias locais.",
+  sint:"O Plenário, por unanimidade, julgou improcedente o pedido de controle do Provimento TJMG n. 345/2017. A norma admite que qualquer pessoa contrate alienação fiduciária de imóvel, mas só permite o instrumento particular às entidades integrantes do Sistema de Financiamento Imobiliário (SFI), às cooperativas de crédito e às administradoras de consórcio de imóveis. Para o CNJ, o fato de a Lei n. 9514/1997 admitir a escritura pública e o instrumento particular não estende a outros particulares as facilidades nela previstas. A orientação do tribunal é razoável, tem amparo legal e se insere na autogestão dos tribunais, de modo que não cabe ao CNJ intervir nem editar ato normativo nacional sobre o tema.",
+  caso:[
+   "O procedimento impugnava a restrição imposta pela norma de serviço da Corregedoria-Geral de Justiça de Minas Gerais. Fora das hipóteses das entidades mencionadas, o provimento não admite o instrumento particular para a constituição da alienação fiduciária de imóvel.",
+   "Fundamentos do acórdão: poder regulamentar e prerrogativa de autogestão dos tribunais (arts. 96, 99 e 125 da Constituição Federal); risco de que a intervenção do CNJ atingisse grande número de contratos, gerasse insegurança jurídica, decisões sem contraditório e desordem nos registros imobiliários; e alinhamento do entendimento mineiro ao adotado pelo TJPA, pelo TJMA, pelo TJPB e pelo TJBA."
+  ],
+  pts:[
+   "O CNJ recusou-se a uniformizar nacionalmente a matéria por ato normativo e a manteve no âmbito da regulamentação local.",
+   "Dispositivos para estudo: a regra geral da escritura pública para negócios que visem à constituição ou transferência de direitos reais sobre imóveis de valor superior a trinta salários mínimos está no art. 108 do Código Civil; a atribuição de efeitos de escritura pública ao instrumento particular nos atos regidos pela Lei n. 9514/1997 está no art. 38 dessa lei. Segundo o texto consultado, o informativo não cita expressamente esses dispositivos.",
+   "O título do item no informativo destaca a ausência de ilegalidade no Provimento TJMG n. 345/2017, o poder regulamentar e a autogestão dos tribunais."
+  ],
+  kw:"alienação fiduciária imóvel instrumento particular escritura pública SFI Sistema de Financiamento Imobiliário cooperativas de crédito consórcio Provimento TJMG 345/2017 Lei 9514/1997 art. 38 art. 108 Código Civil autogestão poder regulamentar registro de imóveis Minas Gerais"
+},
+{
+  g:"N", k:"j", title:"Concursos de cartório: novo § 4º-A da Resolução CNJ n. 81/2009 condiciona o sorteio por faixa de faturamento à existência de vaga reservada em cada faixa; não cabe arredondamento que desvirtue a ação afirmativa",
+  tipo:"PCA", num:"0000601-30.2023.2.00.0000", cargo:"cons.", nome:"jane granzoto", turma:"Pleno", data:"20/06/2023", inf:"11/2023", web:true,
+  nivel:"A", pert:"P1 (b): ingresso na atividade e reserva de vagas nos concursos de outorga. P2: Plenário do CNJ, com alteração da Resolução CNJ n. 81/2009. P3: questão binária (a fração de vaga reservada deve ser arredondada para cima?) e novidade normativa.",
+  disc:"Direito Notarial e Registral; Direito Constitucional. Concurso de provas e títulos para outorga de delegações, reserva de vagas para pessoas com deficiência e para negros, classes de faturamento e sorteio das serventias reservadas.",
+  sint:"O Plenário, por maioria, julgou improcedente o pedido de republicação do Edital n. 1/2023 do concurso para outorga de delegações do TJSC, que não reservou vaga a pessoas com deficiência depois da Resolução CNJ n. 478/2022. Afastou o arredondamento da fração para o número inteiro seguinte e, para corrigir a situação não prevista, incluiu o § 4º-A no art. 3º da Resolução CNJ n. 81/2009: a regra do § 4º, que manda sortear as serventias reservadas dentro de cada classe de faturamento, só se aplica se houver ao menos uma serventia destinada a candidatos com deficiência e a candidatos negros em cada faixa de faturamento.",
+  caso:[
+   "Antes da Resolução CNJ n. 478/2022, o edital destinava uma vaga a pessoas com deficiência, porque a reserva de 5% incidia sobre o total de serventias vagas. Com a nova sistemática, o percentual passou a incidir dentro de cada uma das três classes de faturamento, e em nenhuma delas o resultado alcançou uma vaga inteira. A Resolução CNJ n. 478/2022 determinara a republicação dos editais suspensos “se for o caso”, cláusula que deixou à comissão do concurso o juízo de conveniência.",
+   "O requerente invocou a Lei estadual n. 17292/2017 e o Decreto n. 9508/2018, que mandam arredondar frações para o inteiro seguinte. O CNJ rejeitou a tese: na classe 1 (provimento) havia apenas duas serventias; 5% resultaria em 0,1, e o arredondamento destinaria 50% das vagas da classe à reserva, muito acima do percentual previsto. Registrou-se que os tribunais superiores também não admitem o arredondamento quando o resultado ultrapassa os limites legais."
+  ],
+  pts:[
+   "A ausência de vaga reservada foi atribuída à lógica do sistema de classes de faturamento, e não a ilegalidade do edital.",
+   "O acórdão ressalva que titulares de serventias não são servidores públicos, mas afirma que as ações afirmativas também alcançam o ingresso na atividade notarial e registral, porque buscam igualdade de oportunidades.",
+   "Vencidos os Conselheiros Mário Goulart Maia, Sidney Madruga, Marcos Vinícius Jardim Rodrigues e Marcello Terto, que julgavam procedente o pedido e sugeriam encaminhar a proposta à comissão permanente competente."
+  ],
+  kw:"Resolução CNJ 81/2009 § 4º-A art. 3º Resolução CNJ 478/2022 reserva de vagas pessoas com deficiência PcD negros cotas faixa de faturamento classes sorteio arredondamento fração TJSC Santa Catarina Edital 1/2023 Lei 17292/2017 Decreto 9508/2018 ação afirmativa concurso de cartório"
+},
+{
+  g:"N", k:"a", title:"Concursos de cartório: Resolução CNJ n. 81/2009 deixa de exigir nota mínima 6,0 dos candidatos negros e veda cláusula de barreira na prova objetiva",
+  tipo:"ATO", num:"0005298-94.2023.2.00.0000", cargo:"cons.", nome:"vieira de mello filho", turma:"Pleno", data:"22/08/2023", inf:"13/2023",
+  nivel:"A", pert:"P1 (b): ingresso na atividade notarial e registral. P2: ato normativo do Plenário do CNJ sobre concursos (resoluções sobre concursos de cartório são sempre nível A). P3: regra objetiva (há nota mínima para cotistas na prova objetiva?) com novidade.",
+  disc:"Direito Notarial e Registral; Direito Constitucional. Concurso de provas e títulos para outorga de delegações, reserva de vagas para negros, nota de corte e comissão de heteroidentificação. Alteração das Resoluções CNJ n. 81/2009 e n. 203/2015.",
+  sint:"O Plenário, por unanimidade, alterou a Resolução CNJ n. 81/2009 para suprimir a nota mínima 6,0 exigida apenas dos candidatos cotistas nos concursos para as serventias extrajudiciais. A nova redação do § 1º-A do art. 3º veda o estabelecimento de nota de corte ou de qualquer espécie de cláusula de barreira para os candidatos negros na prova objetiva seletiva. O § 6º do art. 3º passou a permitir o funcionamento da comissão de heteroidentificação no ato de inscrição ou antes da publicação do resultado final. As novas regras aplicam-se imediatamente a todos os editais, qualquer que seja o estágio do certame.",
+  caso:[
+   "Fundamento da mudança: a nota mínima era exigida somente dos cotistas, sem previsão equivalente para os candidatos da ampla concorrência, o que poderia prejudicá-los e desconfigurar a ação afirmativa.",
+   "O mesmo ato alterou a Resolução CNJ n. 203/2015, que reserva aos negros 20% das vagas nos concursos para servidores e para a magistratura. A nota mínima 6,0 foi mantida apenas para a magistratura. Para os servidores, criou-se a nota mínima variável: basta ao cotista alcançar nota 20% inferior à mínima exigida da ampla concorrência para ser admitido nas fases seguintes, vedada qualquer cláusula de barreira. A justificativa foi a sistemática própria desses concursos, em regra de uma ou duas fases e com nota de corte variável, e a existência de provas por itens cuja nota de corte destoa muito de 6,0."
+  ],
+  pts:[
+   "O regime ficou distinto conforme a carreira: na magistratura, subsiste a nota mínima 6,0 para cotistas; nos concursos de notas e de registro, é vedada qualquer nota de corte ou cláusula de barreira para os candidatos negros na prova objetiva.",
+   "Aplicação imediata a todos os editais em curso, independentemente da fase em que se encontrem.",
+   "A flexibilização do momento da heteroidentificação (inscrição ou antes do resultado final) deve ser lida com a resolução específica sobre as comissões de heteroidentificação, aprovada em dezembro de 2023 (ficha 04)."
+  ],
+  kw:"Resolução CNJ 81/2009 § 1º-A § 6º art. 3º Resolução CNJ 203/2015 cotas raciais negros nota mínima 6,0 nota de corte cláusula de barreira prova objetiva heteroidentificação concurso de cartório magistratura servidores aplicação imediata"
+},
+{
+  g:"N", k:"a", title:"Concursos do Judiciário, inclusive de cartório: CNJ regulamenta as comissões de heteroidentificação para as vagas reservadas a negros",
+  tipo:"ATO", num:"0005090-13.2023.2.00.0000", cargo:"cons.", nome:"vieira de mello filho", turma:"Pleno", data:"12/12/2023", inf:"20/2023",
+  nivel:"A", pert:"P1 (b): ingresso na atividade notarial e registral (aplica-se às cotas da Resolução CNJ n. 81/2009). P2: resolução do Plenário do CNJ sobre concursos. P3: regras objetivas e novas (critério fenotípico, duas etapas, validade restrita ao concurso).",
+  disc:"Direito Notarial e Registral; Direito Constitucional. Concursos públicos do Poder Judiciário, ações afirmativas, autodeclaração racial e procedimento de heteroidentificação (Lei n. 12990/2014).",
+  sint:"O Plenário, por maioria, aprovou resolução que disciplina as comissões de heteroidentificação nos concursos do Poder Judiciário, inclusive para a magistratura e para as serventias extrajudiciais. As regras aplicam-se às cotas para negros previstas nas Resoluções CNJ n. 81/2009, n. 75/2009 e n. 203/2015, nos termos da Lei n. 12990/2014. A autodeclaração, feita na inscrição segundo os critérios de raça e cor do IBGE, goza de presunção relativa de veracidade e é confirmada por heteroidentificação, que considera exclusivamente as características fenotípicas do candidato ao tempo do procedimento.",
+  caso:[
+   "Princípios: dignidade da pessoa humana, contraditório, ampla defesa, devido processo legal, tratamento igual entre os candidatos do mesmo concurso e publicidade, ressalvadas as hipóteses legais de sigilo.",
+   "Composição: cinco titulares e respectivos suplentes, todos com reputação ilibada, residência no Brasil e curso sobre relações raciais e enfrentamento ao racismo; a maioria dos integrantes deve ser negra, atendida a diversidade de gênero. O CNJ criará banco nacional de especialistas em questões raciais para compor as comissões dos tribunais.",
+   "Procedimento em duas etapas: (i) coleta de fotos na inscrição; (ii) somente para quem não tiver a autodeclaração confirmada na primeira etapa, reunião com a comissão, presencial ou telepresencial, conforme o edital, com gravação. A aprovação como cotista depende do voto favorável da maioria dos membros.",
+   "Vigência: 120 dias após a publicação. A resolução não regulamenta a heteroidentificação relativa às cotas para indígenas da Resolução CNJ n. 512/2023."
+  ],
+  pts:[
+   "Excluem-se da avaliação registros e documentos pretéritos, inclusive imagens e certidões de confirmação em procedimentos de heteroidentificação de outros concursos federais, estaduais, distritais e municipais.",
+   "Pelo art. 11, § 1º, as deliberações da comissão valem apenas para o concurso para o qual foi designada. Nesse ponto ficaram vencidos parcialmente os Conselheiros Richard Pae Kim, Marcos Vinicius Jardim Rodrigues, João Paulo Schoucair, Marcello Terto e Luiz Fernando Bandeira de Mello.",
+   "O informativo não indica o número da resolução. Na mesma sessão, o Plenário aplicou essas diretrizes a caso concreto de concurso da magistratura (ficha 15)."
+  ],
+  kw:"heteroidentificação comissão cotas negros autodeclaração presunção relativa fenótipo fenotípicas IBGE Lei 12990/2014 Resolução CNJ 81/2009 75/2009 203/2015 512/2023 indígenas concurso de cartório magistratura duas etapas fotos telepresencial art. 11 § 1º"
+},
+{
+  g:"N", k:"j", title:"Concurso de cartório (PR): dois diplomas de doutorado em dupla titulação, com uma só tese e uma só defesa, valem como um único título; revisão da nota dentro do prazo do art. 54 da Lei n. 9784/1999",
+  tipo:"PP", num:"0006763-75.2022.2.00.0000", cargo:"cons.", nome:"mário goulart maia", turma:"Pleno", data:"08/08/2023", inf:"12/2023", web:true,
+  nivel:"B", pert:"P1 (b): ingresso na atividade e prova de títulos. P2: Plenário do CNJ, com reafirmação de precedente. P3: questões binárias sobre a contagem do título e o prazo da autotutela.",
+  disc:"Direito Notarial e Registral; Direito Administrativo. Concurso de outorga de delegações, prova de títulos, autotutela administrativa e decadência (art. 54 da Lei n. 9784/1999).",
+  sint:"Não há ilegalidade na revisão da nota de títulos de candidato feita pela Administração, em autotutela, dentro do prazo decadencial do art. 54 da Lei n. 9784/1999. O prazo de que o candidato dispõe para recorrer não se confunde com o prazo de que o tribunal dispõe para rever os próprios atos, e a revisão motivada por irregularidade documental não ofende a segurança jurídica. Dois diplomas de doutorado obtidos em regime de dupla titulação, com uma única defesa, uma única tese e a mesma data, correspondem a um só título.",
+  caso:[
+   "Em recurso administrativo, candidato do 3º concurso de provas e títulos para outorga de delegações de notas e de registro do Paraná impugnou a não atribuição de pontos a dois diplomas de doutorado, um brasileiro e outro italiano, obtidos em dupla titulação, conforme previsão do edital. A documentação revelou defesa única, tese única e a mesma data (22/09/2014), isto é, um único título italiano revalidado no Brasil. O Plenário, por unanimidade, negou provimento ao recurso."
+  ],
+  pts:[
+   "O CNJ já havia reconhecido apenas um doutorado em caso análogo, e o STF, em mandado de segurança impetrado pelo próprio candidato, confirmou o entendimento do Conselho.",
+   "Afastou-se ofensa aos princípios da legalidade, da vinculação ao instrumento convocatório e da segurança jurídica."
+  ],
+  kw:"concurso de cartório Paraná prova de títulos doutorado dupla titulação diploma estrangeiro Itália revalidação autotutela decadência art. 54 Lei 9784/1999 revisão de nota vinculação ao edital segurança jurídica"
+},
+{
+  g:"N", k:"j", title:"Concurso de cartório: a realização de audiências de reescolha das serventias remanescentes insere-se na autonomia administrativa do tribunal",
+  tipo:"PP", num:"0003254-05.2023.2.00.0000", cargo:"cons.", nome:"mário goulart maia", turma:"Pleno", data:"19/09/2023", inf:"15/2023",
+  nivel:"B", pert:"P1 (b): ingresso na atividade e escolha de serventias. P2: Plenário do CNJ, com reafirmação de jurisprudência já positivada na Resolução CNJ n. 81/2009. P3: questão binária (o CNJ pode impor nova audiência de reescolha não prevista no edital?).",
+  disc:"Direito Notarial e Registral; Direito Administrativo. Concurso de outorga de delegações, audiência de escolha e reescolha de serventias vagas, vinculação ao edital e autonomia administrativa dos tribunais.",
+  sint:"Se o edital de abertura não previu segunda ou terceira audiência de reescolha das vagas remanescentes e não há lei que a determine, o CNJ não pode impor ao tribunal a realização dessa etapa. Realizar ou não novas audiências de escolha é prerrogativa inserida na autonomia administrativa conferida aos tribunais pela Constituição Federal. A jurisprudência do Conselho nesse sentido foi incorporada à Resolução CNJ n. 81/2009 pela Resolução CNJ n. 478/2022.",
+  caso:[
+   "O recurso administrativo pretendia obrigar o tribunal a realizar nova audiência para a escolha das serventias que permaneceram vagas após o certame. O Plenário, por unanimidade, negou provimento ao recurso, à luz dos princípios da legalidade, da vinculação ao instrumento convocatório e da segurança jurídica, por não haver ilegalidade a corrigir."
+  ],
+  pts:[
+   "Critérios indicados para o juízo do tribunal: circunstâncias locais, número de serventias oferecidas e efetivamente preenchidas, custos da audiência, duração do concurso, previsão de novo certame e demandas administrativas e judiciais em curso, entre outros fatores.",
+   "O CNJ só intervém nos atos dos tribunais nessa matéria em caso de ilegalidade."
+  ],
+  kw:"audiência de reescolha serventias remanescentes vagas escolha concurso de cartório autonomia administrativa Resolução CNJ 81/2009 Resolução CNJ 478/2022 edital vinculação ao instrumento convocatório"
+},
+{
+  g:"N", k:"j", title:"Concurso de cartório (RS): falha na gravação da prova oral só autoriza nova prova aos candidatos efetivamente prejudicados",
+  tipo:"PCA", num:"0007438-38.2022.2.00.0000", cargo:"p/ acórdão cons.", nome:"marcello terto", turma:"Pleno", data:"26/09/2023", inf:"16/2023",
+  nivel:"B", pert:"P1 (b): ingresso na atividade e prova oral. P2: Plenário do CNJ, por maioria, com reafirmação de entendimento. P3: questão binária (a reaplicação da prova oral alcança todos os candidatos do grupo ou só os prejudicados?).",
+  disc:"Direito Notarial e Registral; Direito Administrativo. Concurso de outorga de delegações, prova oral, gravação das arguições, direito de recurso, isonomia e vinculação ao edital.",
+  sint:"A não disponibilização da gravação da prova oral ao candidato que a solicitou, no tempo e na forma adequados, afronta o edital e o devido processo legal. Ainda assim, a reaplicação da prova oral alcança apenas os candidatos efetivamente prejudicados, isto é, aqueles cujas arguições não foram gravadas, que pediram tempestivamente o acesso e por isso não puderam recorrer. As provas dos demais não são afetadas. Estender a nova prova a quem não teve problema de gravação ofende a isonomia, porque dá nova chance a candidatos com notas baixas.",
+  caso:[
+   "No concurso de outorga de delegações do Rio Grande do Sul (Edital n. 002/2019), a comissão examinadora decidiu reaplicar a prova oral do grupo de matérias C (Direito Constitucional, Direito Administrativo e Direito Tributário) a todos os candidatos que o requeressem, porque houve perda do áudio das arguições de 80 candidatos (o informativo menciona, adiante, 81). As provas dos grupos A e B foram mantidas.",
+   "O Plenário, por maioria, deu provimento aos recursos administrativos e julgou procedentes os PCAs. A comissão deve considerar apenas as novas notas dos candidatos efetivamente prejudicados pelas falhas na gravação da primeira prova oral do grupo C, realizada em 30/01/2023, que optaram tempestivamente pela reaplicação. Para os demais, prevalecem as notas da primeira avaliação."
+  ],
+  pts:[
+   "O prejuízo concreto só se configura se o candidato pediu a gravação no prazo do edital, esgotado em outubro de 2022 (Edital n. 78/2022), e não a recebeu, ficando impedido de recorrer.",
+   "A nova prova é opção do prejudicado, não dever: ele pode preferir a nota já obtida a correr o risco de queda de desempenho. Se optar pela nova arguição, a nota anterior é substituída e o recurso poderá basear-se na gravação do novo exame.",
+   "Relator originário o Conselheiro Mauro Pereira Martins. Vencidos o Relator e os Conselheiros Salise Sanchotene, Jane Granzoto, Marcio Luiz Freitas e Rosa Weber. Julgado em conjunto o PCA 0000359-71.2023.2.00.0000."
+  ],
+  kw:"prova oral gravação áudio vídeo falha técnica reaplicação candidatos prejudicados isonomia recurso concurso de cartório Rio Grande do Sul Edital 002/2019 Edital 78/2022 grupo C PCA 0000359-71.2023"
+},
+{
+  g:"N", k:"j", title:"Concurso de cartório (MS): acumulação e desacumulação de serviços vagos não equivalem à criação de serventias nem fixam nova data de vacância",
+  tipo:"PCA", num:"0000536-69.2022.2.00.0000", cargo:"cons.", nome:"jane granzoto", turma:"Pleno", data:"17/10/2023", inf:"17/2023",
+  nivel:"A", pert:"P1 (b): acumulação e desacumulação de serviços, vacância e extinção da delegação. P2: Plenário do CNJ, por unanimidade. P3: questões binárias (a desacumulação cria serventia? a lei de reorganização fixa a data da vacância?).",
+  disc:"Direito Notarial e Registral. Concurso de outorga de delegações, acumulação e desacumulação de serviços, data de vacância, extinção da delegação (art. 39 da Lei n. 8935/1994), critério de provimento ou remoção e material de consulta na prova.",
+  sint:"A reorganização de serventias vagas por lei estadual, mediante acumulação ou desacumulação de atribuições, não se confunde com a criação de novas serventias. Ela não acrescenta unidades ao concurso, não exige reabertura das inscrições e não serve de marco para a data de vacância, porque as causas de extinção da delegação são apenas as do art. 39 da Lei n. 8935/1994.",
+  caso:[
+   "O recorrente não se inscrevera no concurso do TJMS (Edital n. 1/2019, publicado em dezembro de 2019) por falta de delegações de seu interesse. Após a reorganização das serventias pelas Leis estaduais n. 5509/2020 e n. 5644/2021, pediu a nulidade do edital para poder participar. Como não ostentava a condição de interessado, o pedido foi conhecido de ofício.",
+   "O Plenário, por unanimidade, negou provimento ao recurso. A lista de unidades vagas permaneceu a mesma, alterando-se apenas atribuições de algumas serventias. O edital já sinalizava a tramitação de projeto de lei de reorganização durante o certame, e as serventias foram mantidas na mesma ordem do primeiro edital, preservando o critério de preenchimento (provimento ou remoção)."
+  ],
+  pts:[
+   "Adotar como data da vacância a da publicação da Lei estadual n. 5509/2020 violaria o critério de alternância entre provimento e remoção e invalidaria o certame.",
+   "Fundamentos citados: art. 39 da Lei n. 8935/1994, art. 7º da Resolução CNJ n. 80/2009, Código de Normas da Corregedoria-Geral da Justiça de Mato Grosso do Sul e precedentes do CNJ e do STF.",
+   "Material na prova: a Resolução CNJ n. 81/2009 permite a consulta à legislação não comentada ou não anotada e veda obras com formulários, modelos e anotações pessoais, inclusive apostilas. A proibição de material impresso, que obrigaria o candidato a adquirir o Código de Normas estadual, não ofende a isonomia; o CNJ já havia julgado improcedente pedido idêntico."
+  ],
+  kw:"acumulação desacumulação reorganização serventias criação de serventia vacância data de vacância extinção da delegação art. 39 Lei 8935/1994 Resolução CNJ 80/2009 art. 7º Resolução CNJ 81/2009 legislação não comentada material impresso Código de Normas Mato Grosso do Sul TJMS Lei 5509/2020 Lei 5644/2021 provimento remoção alternância"
+},
+{
+  g:"N", k:"j", title:"Concurso de cartório (AL): candidata parturiente cujo parto coincide com a segunda fase tem direito, em caráter excepcional, de fazer a prova em nova data",
+  tipo:"PCA", num:"0006510-53.2023.2.00.0000", cargo:"cons.", nome:"marcos vinícius jardim rodrigues", turma:"Pleno", data:"31/10/2023", inf:"18/2023",
+  nivel:"A", pert:"P1 (b): ingresso na atividade notarial e registral. P2: Plenário do CNJ, com aplicação nova do Tema 973/STF e da perspectiva de gênero a concurso de cartório. P3: questão binária (a candidata parturiente pode fazer a prova escrita e prática em outra data?).",
+  disc:"Direito Notarial e Registral; Direito Constitucional. Concurso de outorga de delegações, isonomia, dignidade humana, proteção à maternidade e julgamento com perspectiva de gênero (Resolução CNJ n. 492/2023).",
+  sint:"Na colisão entre a isonomia nos concursos públicos e a dignidade humana, interpretada em harmonia com os direitos da mulher, prepondera a segunda. A candidata em estágio avançado de gestação, com parto previsto para a semana da prova escrita e prática, tem direito à remarcação apenas em seu favor, de forma presencial e nas mesmas condições conferidas aos demais candidatos, sem suspensão do certame.",
+  caso:[
+   "Concurso de outorga de delegações de notas e de registro de Alagoas (Edital n. 01/2023). Aprovada na prova objetiva, a candidata foi convocada para a prova escrita e prática de 22/10/2023, com parto previsto para 18/10/2023, com variação possível de uma semana. A comissão indeferiu a remarcação por ofensa à isonomia. O parto ocorreu em 10/10/2023, por cesariana.",
+   "O relator negou o pedido principal de suspensão da prova, pelos prejuízos aos demais candidatos e à Administração, mas concedeu parcialmente a tutela de urgência (art. 25, XI, do RICNJ) para determinar a remarcação, observado o prazo mínimo de 45 dias corridos entre o parto e a nova data. O Plenário, por maioria, ratificou a liminar e converteu o julgamento em definitivo."
+  ],
+  pts:[
+   "Fundamentos: Tema 973 da repercussão geral (proteção à gestante, à família, à saúde e à liberdade reprodutiva como direitos fundamentais no âmbito dos concursos), Resolução CNJ n. 492/2023, Convenção sobre a Eliminação de Todas as Formas de Discriminação contra a Mulher e arts. 5º, I, e 37, I, da Constituição Federal.",
+   "A candidata pode fazer a prova como lactante, ainda que não tenha informado essa condição na inscrição. Para não prejudicar os demais, a comissão pode divulgar o resultado preliminar da prova escrita e prática somente depois da prova remarcada.",
+   "Vencidos, quanto à ratificação da liminar, os Conselheiros Vieira de Mello Filho, Salise Sanchotene, Giovanni Olsson e o Presidente, para quem a medida geraria ônus excessivo aos cofres públicos e violaria eficiência, igualdade e confiança legítima."
+  ],
+  kw:"gestante parturiente lactante remarcação prova escrita e prática segunda fase concurso de cartório Alagoas Edital 01/2023 perspectiva de gênero Resolução CNJ 492/2023 Tema 973 STF isonomia dignidade humana CEDAW art. 5º I art. 37 I"
+},
+{
+  g:"N", k:"j", title:"Interinidade: CNJ mantém a interina em exercício e suspende a recondução de ex-interino destituído por nepotismo até o julgamento de mérito",
+  tipo:"PCA", num:"0004665-83.2023.2.00.0000", cargo:"cons.", nome:"jane granzoto", turma:"Pleno", data:"22/08/2023", inf:"13/2023",
+  nivel:"B", pert:"P1 (b): designação e destituição de interinos e nepotismo. P2: Plenário do CNJ, em ratificação de liminar (força reduzida). P3: aplicação da Súmula Vinculante 13 à interinidade e critério de continuidade do serviço.",
+  disc:"Direito Notarial e Registral; Direito Administrativo. Serventia vaga, designação e destituição de interino, nepotismo (Súmula Vinculante 13), continuidade do serviço e tutela de urgência no CNJ.",
+  sint:"O Plenário ratificou liminar que suspendeu decisão do TJMT que, em recurso administrativo, reconduzira ex-interino ao Cartório do 1º Ofício de Paranatinga (MT). A manutenção da situação atual da serventia, com a interina em exercício até o julgamento do mérito, atende ao interesse público, porque evita paralisação ou retardamento dos serviços e desperdício de recursos humanos e materiais antes de decisão definitiva.",
+  caso:[
+   "O ex-interino fora destituído pela Corregedoria-Geral da Justiça de Mato Grosso com fundamento em elemento objetivo: nepotismo, pelo vínculo de parentesco com servidora lotada na própria Corregedoria à época da nomeação. Em PCA anterior, decisão monocrática do CNJ não identificara irregularidade na destituição. Ainda assim, o TJMT deu provimento a recurso administrativo e determinou o retorno do ex-interino.",
+   "A requerente responde interinamente pela serventia desde julho de 2022. Havia indícios de que o ato do TJMT desconsiderou a decisão do CNJ e a Súmula Vinculante 13. Reconhecidos a plausibilidade do direito e o perigo da demora, a liminar foi ratificada por unanimidade."
+  ],
+  pts:[
+   "O acórdão qualifica a destituição e a designação de interino como medida extrema e enumera seus custos: transmissão do acervo, treinamento da equipe, locação de espaço físico, aquisição de materiais, contratação de fornecedores e de colaboradores ou rescisão de contratos de trabalho.",
+   "O fundamento da destituição originária foi o parentesco do interino com servidora da Corregedoria-Geral à época da nomeação, tratado como elemento objetivo de nepotismo à luz da Súmula Vinculante 13.",
+   "Nova alternância na gestão foi considerada prejudicial à população, que necessita da prestação contínua dos serviços notariais."
+  ],
+  kw:"interino interinidade destituição recondução nepotismo Súmula Vinculante 13 serventia vaga Paranatinga Mato Grosso TJMT Corregedoria-Geral liminar continuidade do serviço acervo"
+},
+{
+  g:"N", k:"j", title:"Delegatários: o CNJ não revisa PAD nem pena aplicada a notário ou registrador, salvo flagrante ilegalidade ou teratologia",
+  tipo:"PCA", num:"0009145-80.2018.2.00.0000", cargo:"cons.", nome:"marcio luiz freitas", turma:"Pleno", data:"05/09/2023", inf:"14/2023",
+  nivel:"B", pert:"P1 (b): regime disciplinar e perda da delegação. P2: Plenário do CNJ, com reafirmação de entendimento. P3: questão binária (o CNJ funciona como instância recursal de PAD contra delegatário?).",
+  disc:"Direito Notarial e Registral; Direito Constitucional. Processo administrativo disciplinar contra titular de serventia, perda da delegação e limites do controle administrativo do CNJ (art. 103-B, § 4º, da Constituição Federal).",
+  sint:"O CNJ não atua como instância recursal das decisões disciplinares dos tribunais sobre titulares de serventias extrajudiciais. Em PCA, a cognição é limitada horizontalmente, e o controle só cabe em caso de flagrante ilegalidade ou teratologia. Não compete ao Conselho reexaminar os fundamentos e as provas que levaram à perda da delegação.",
+  caso:[
+   "O requerente pretendia rever a decisão do tribunal local que lhe aplicou a sanção de perda da delegação, inclusive quanto aos fundamentos e aos elementos de prova. O Plenário, por unanimidade, não conheceu dos pedidos e determinou o arquivamento, porque a pretensão excedia a competência constitucional do Conselho e porque as irregularidades alegadas não se confirmaram."
+  ],
+  pts:[
+   "O informativo fundamenta a limitação no art. 103-B, § 4º, V, da Constituição Federal, segundo o qual a competência revisional do CNJ alcança a conduta de juízes e membros de tribunais.",
+   "Para estudo: o art. 103-B, § 4º, III, da Constituição Federal prevê a competência do CNJ para receber reclamações contra os serviços notariais e de registro e para avocar processos disciplinares em curso. O resumo do informativo não aborda esse inciso.",
+   "O número do processo foi grafado no informativo como 0009145-80.2018.2.00.000, com um dígito a menos no segmento final; a identificação adota o padrão completo."
+  ],
+  kw:"perda da delegação processo administrativo disciplinar PAD delegatário notário registrador titular de serventia CNJ instância recursal flagrante ilegalidade teratologia cognição limitada art. 103-B § 4º V III Constituição Federal Lei 8935/1994"
+},
+/* ===================== II. OUTRAS MATÉRIAS ===================== */
+{
+  g:"O", k:"j", title:"Teto remuneratório incide sobre a soma de pensão e remuneração ou proventos (Tema 359/STF); resoluções do CNJ são atos normativos primários e respostas a consultas têm caráter normativo",
+  tipo:"Cons", num:"0005598-27.2021.2.00.0000", cargo:"cons.", nome:"salise sanchotene", turma:"Pleno", data:"19/05/2023", inf:"13/2023",
+  nivel:"B", pert:"P1 indireto: teto constitucional (tema aplicável aos interinos) e natureza jurídica das resoluções e consultas do CNJ, fonte central do direito notarial e registral. P2: Plenário do CNJ. P3: teses objetivas sobre teto e revogação de resoluções.",
+  disc:"Direito Constitucional; Direito Administrativo. Teto remuneratório (art. 37, XI, da Constituição Federal), cumulação de pensão com remuneração ou proventos, natureza normativa das resoluções do CNJ e efeitos das consultas.",
+  sint:"Em resposta a consultas, o Plenário assentou que, para o teto do art. 37, XI, da Constituição Federal, observa-se a tese do Tema 359 da repercussão geral (RE 602584): ocorrida a morte do instituidor da pensão depois da Emenda Constitucional n. 19/1998, o teto incide sobre o somatório de remuneração ou provento e pensão; se a morte for anterior, o limite incide sobre cada vínculo isoladamente. Em consequência, ficaram revogados o art. 6º da Resolução CNJ n. 13/2006 e o parágrafo único do art. 2º da Resolução CNJ n. 14/2006.",
+  caso:[
+   "As Resoluções CNJ n. 13/2006 e n. 14/2006 mandavam considerar individualmente as parcelas de pensão por morte recebidas cumulativamente com subsídio, remuneração ou proventos, em desacordo com a tese do STF. A resposta às consultas foi unânime. Foram julgadas a Cons 0005598-27.2021.2.00.0000 (7ª Sessão Virtual, 19/05/2023) e a Cons 0002272-25.2022.2.00.0000 (12ª Sessão Ordinária, 22/08/2023)."
+  ],
+  pts:[
+   "A superveniência de tese de repercussão geral não revoga, por si só, resolução do CNJ, mas impõe ao Conselho adequar seus atos. Embora a repercussão geral não conste do rol do art. 927 do CPC, o acórdão do STF integra o sistema de precedentes de observância obrigatória.",
+   "As resoluções do CNJ têm status de ato normativo primário: como as leis, só são revogadas por ato que o declare expressamente ou que com elas seja incompatível (art. 2º da LINDB).",
+   "A revogação pode decorrer da própria resposta à consulta, dado o seu caráter normativo geral (art. 89, § 2º, do RICNJ) e vinculante (art. 30, parágrafo único, da LINDB)."
+  ],
+  kw:"teto remuneratório art. 37 XI pensão por morte cumulação somatório Tema 359 RE 602584 Emenda Constitucional 19/1998 Resolução CNJ 13/2006 14/2006 revogação consulta caráter normativo vinculante ato normativo primário art. 2º art. 30 LINDB art. 89 RICNJ art. 927 CPC Cons 0002272-25.2022"
+},
+{
+  g:"O", k:"j", title:"Provimento derivado: CNJ desconstitui enquadramentos de servidores de nível médio em cargos de nível superior com base na Súmula Vinculante 43 e no Tema 697/STF",
+  tipo:"PP", num:"0008609-69.2018.2.00.0000", cargo:"cons.", nome:"mauro pereira martins", turma:"Pleno", data:"22/08/2023", inf:"13/2023",
+  nivel:"B", pert:"P1 indireto: exigência de concurso público e limites do controle do CNJ sobre leis estaduais. P2: Plenário do CNJ, com aplicação de súmula vinculante e de tese de repercussão geral. P3: questão binária sobre provimento derivado.",
+  disc:"Direito Constitucional; Direito Administrativo. Concurso público, provimento derivado, Súmula Vinculante 43, Tema 697 da repercussão geral e competência do CNJ para afastar lei estadual (art. 4º, § 3º, do RICNJ).",
+  sint:"O CNJ não declara a inconstitucionalidade de leis estaduais, mas pode afastar normas cujo conteúdo o STF já reputou inconstitucional e que tenham servido de base a atos administrativos dos tribunais (art. 4º, § 3º, do RICNJ). Com esse fundamento, desconstituiu enquadramentos de servidores do TJPI de cargos de nível médio em cargos de nível superior, por configurarem provimento derivado sem concurso público.",
+  caso:[
+   "Leis do Piauí (Lei n. 5237/2002, Lei n. 5545/2006, Lei Complementar n. 115/2008 e Leis n. 6582/2014 e n. 6585/2014) transformaram cargos de nível intermediário, entre eles os de escrivão judicial, oficial de justiça e avaliador e escrevente cartorário, em cargos de atividade superior ou de analista judiciário. O Plenário, por unanimidade, julgou procedente o pedido e desconstituiu os enquadramentos."
+  ],
+  pts:[
+   "Súmula Vinculante 43: é inconstitucional o provimento que permite ao servidor investir-se, sem prévia aprovação em concurso público destinado ao seu provimento, em cargo que não integra a carreira na qual foi investido.",
+   "Tema 697: é inconstitucional o aproveitamento de servidor aprovado em concurso de nível médio em cargo que pressuponha formação superior. O caso paradigma também envolvia a transformação do cargo de oficial de justiça.",
+   "O julgado delimita o controle exercido pelo CNJ sobre leis estaduais: afastamento de norma já reputada inconstitucional pelo STF, sem declaração de inconstitucionalidade."
+  ],
+  kw:"provimento derivado concurso público Súmula Vinculante 43 Tema 697 nível médio nível superior enquadramento transformação de cargos TJPI Piauí art. 4º § 3º RICNJ CNJ afastar lei inconstitucional escrevente cartorário oficial de justiça"
+},
+{
+  g:"O", k:"j", title:"Valores recebidos de boa-fé por interpretação equivocada da Administração não precisam ser devolvidos; decadência de cinco anos do art. 54 da Lei n. 9784/1999",
+  tipo:"PCA", num:"0006263-19.2016.2.00.0000", cargo:"cons.", nome:"vieira de mello filho", turma:"Pleno", data:"05/09/2023", inf:"14/2023",
+  nivel:"B", pert:"P1 indireto: autotutela, decadência administrativa e proteção da confiança, aplicáveis aos atos de outorga e às serventias. P2: Plenário do CNJ, com aplicação do Tema 531/STJ. P3: questão binária sobre a restituição de valores recebidos de boa-fé.",
+  disc:"Direito Administrativo. Autotutela, decadência administrativa (art. 54 da Lei n. 9784/1999), boa-fé, proteção da confiança legítima e reposição ao erário.",
+  sint:"É inexigível a restituição de valores de auxílio-moradia retroativo pagos a magistrados do TJAC, por dois fundamentos autônomos: (i) decadência, pois o CNJ declarou a ilegalidade em setembro de 2021, mais de cinco anos após a última parcela (agosto de 2016), superado o prazo do art. 54 da Lei n. 9784/1999; (ii) boa-fé dos beneficiários, já que o pagamento decorreu de interpretação equivocada da Administração, amparada na presunção de legalidade do ato.",
+  caso:[
+   "Em setembro de 2014, o STF autorizou o auxílio-moradia do art. 65, II, da LOMAN para todos os magistrados; em dezembro de 2015, o TJAC determinou o pagamento retroativo; em setembro de 2016, liminar do CNJ suspendeu os pagamentos. O Plenário, por unanimidade, julgou parcialmente procedente o pedido para declarar a inexigibilidade da restituição. A Ministra Rosa Weber e o Conselheiro Marcio Luiz Freitas ressalvaram o entendimento apenas quanto à decadência."
+  ],
+  pts:[
+   "O prazo decadencial de cinco anos para anular atos favoráveis aos destinatários conta-se da data em que foram praticados, salvo comprovada má-fé.",
+   "Tema 531/STJ: quando a Administração interpreta erroneamente uma lei e paga indevidamente ao servidor, cria-se falsa expectativa de que os valores são legais e definitivos, o que impede o desconto, ante a boa-fé.",
+   "Fundamentos adicionais: proteção da confiança legítima e presunção de legalidade e veracidade dos atos administrativos, com precedentes do STF, do TCU e do CNJ."
+  ],
+  kw:"decadência administrativa art. 54 Lei 9784/1999 autotutela boa-fé reposição ao erário restituição confiança legítima presunção de legalidade Tema 531 STJ auxílio-moradia TJAC LOMAN art. 65 II"
+},
+{
+  g:"O", k:"j", title:"Heteroidentificação: a comissão recursal deve ser composta por especialistas em questões raciais, e normas do Executivo (IN MGI n. 23/2023) servem de parâmetro supletivo",
+  tipo:"PCA", num:"0005214-93.2023.2.00.0000", cargo:"cons.", nome:"pablo coutinho barreto", turma:"Pleno", data:"12/12/2023", inf:"20/2023",
+  nivel:"B", pert:"P1 indireto: concursos do Judiciário e ações afirmativas, com diretrizes aplicáveis à heteroidentificação nos concursos de cartório. P2: Plenário do CNJ, por unanimidade. P3: requisitos de composição e de motivação da comissão.",
+  disc:"Direito Constitucional; Direito Administrativo. Concurso público, reserva de vagas para negros, comissão de heteroidentificação, comissão recursal e motivação dos atos administrativos.",
+  sint:"O CNJ não funciona como instância revisora das bancas de concurso, mas controla a legalidade dos atos relativos à reserva de vagas para negros. Atos normativos do Poder Executivo, como a Portaria Normativa n. 4/2018, substituída pela Instrução Normativa MGI n. 23/2023, podem ser usados como parâmetro para estruturar as comissões de heteroidentificação naquilo que não contrariar a Resolução CNJ n. 203/2015. A comissão recursal deve ter três integrantes distintos dos da comissão original e ser formada por especialistas em questões raciais e direito da antidiscriminação.",
+  caso:[
+   "Candidato do concurso para a magistratura do TJRS (Edital n. 61/2019) teve negada a condição de pessoa negra. O recurso foi apreciado por comissão sem especialistas, que se limitou a afirmar que o candidato não se encaixava no fenótipo esperado, sem indicar as características avaliadas. O Plenário, por unanimidade, julgou procedente o pedido e determinou a reavaliação dos recursos por nova comissão, com membros distintos da anterior e que atendam à Resolução CNJ n. 203/2015, à IN MGI n. 23/2023 (art. 19 e seguintes) e à resolução sobre comissões de heteroidentificação aprovada na mesma sessão (ficha 04)."
+  ],
+  pts:[
+   "A realização de concurso pelo tribunal é poder-dever vinculado à Constituição Federal, à LOMAN, ao regulamento do próprio tribunal e às resoluções do CNJ, e não ação administrativa desvinculada.",
+   "A decisão da comissão de heteroidentificação deve indicar quais características fenotípicas foram consideradas."
+  ],
+  kw:"heteroidentificação comissão recursal especialistas questões raciais direito da antidiscriminação IN MGI 23/2023 Portaria Normativa 4/2018 Resolução CNJ 203/2015 cotas negros fenótipo motivação TJRS magistratura Edital 61/2019"
+},
+{
+  g:"O", k:"a", title:"Adoção: Resolução CNJ n. 532/2023 veda manifestação contrária a pedidos de habilitação, adoção, guarda e tutela fundada exclusivamente em se tratar de família monoparental, casal homoafetivo ou pessoa transgênero",
+  tipo:"ATO", num:"0007383-53.2023.2.00.0000", cargo:"cons.", nome:"richard pae kim", turma:"Pleno", data:"14/11/2023", inf:"19/2023",
+  nivel:"B", pert:"P1 (c): filiação e conceito de entidade familiar. P2: resolução do Plenário do CNJ. P3: regra objetiva sobre fundamento vedado nos processos de adoção.",
+  disc:"Direito Civil; Direito Constitucional. Família, filiação, adoção, guarda e tutela, entidade familiar (ADPF 132/RJ e ADI 4277/DF) e vedação à discriminação por orientação sexual e identidade de gênero.",
+  sint:"A Resolução CNJ n. 532/2023, aprovada por unanimidade, impõe a tribunais e magistrados o dever de combater qualquer forma de discriminação por orientação sexual e identidade de gênero. Nos processos de habilitação de pretendentes e nos de adoção de crianças e adolescentes, guarda e tutela, ficam vedadas manifestações contrárias aos pedidos pelo fundamento de se tratar de casal ou família monoparental, homoafetivo ou transgênero. O ato observa o conceito de entidade familiar fixado pelo STF na ADPF 132/RJ e na ADI 4277/DF, que abrange as famílias monoparentais e os casais homoafetivos.",
+  caso:[
+   "Origem: estudo do Fórum Nacional da Infância e da Juventude (Foninj) apontou desestímulo à adoção por pessoas LGBTQIAPN+ antes mesmo da formalização do pedido, falta de informação sobre garantias processuais e necessidade de ajustes nos procedimentos de habilitação e adoção.",
+   "Cursos preparatórios: os tribunais de justiça devem elaborar cursos estaduais interdisciplinares, que contemplem a adoção homoparental e esclareçam as garantias processuais, especialmente o direito a assistente técnico, a assistência jurídica, a manifestação dos pretendentes sobre laudos e pareceres antes da decisão e o recurso contra o indeferimento.",
+   "Inspeções: nos serviços de acolhimento institucional e familiar, o juiz deve verificar a qualificação dos responsáveis para preparar crianças e adolescentes para a adoção em qualquer modalidade de família, inclusive homo ou transafetiva, e comunicar eventual deficiência ao Conselho Municipal dos Direitos da Criança e do Adolescente (art. 90, § 3º, II, do ECA)."
+  ],
+  pts:[
+   "A resolução invoca decisões da Corte Interamericana de Direitos Humanos que reconhecem a orientação sexual e a identidade de gênero como categorias protegidas pela Convenção Americana de Direitos Humanos.",
+   "O fundamento central é o tratamento igualitário de todas as entidades familiares reconhecidas pelo STF, sem discriminação em razão da orientação sexual dos postulantes."
+  ],
+  kw:"adoção habilitação guarda tutela homoafetivo homoparental transgênero família monoparental entidade familiar ADPF 132 ADI 4277 Resolução CNJ 532/2023 orientação sexual identidade de gênero Foninj ECA art. 90 Corte Interamericana"
+},
+/* ===================== III. TANGENCIAIS ===================== */
+{
+  g:"T", k:"j", title:"Liberdade religiosa: basta comunicação com 60 dias de antecedência para a ausência no Yom Kippur; o CNJ não pode instituir feriado",
+  tipo:"PP", num:"0004235-68.2022.2.00.0000", cargo:"cons.", nome:"mário goulart maia", turma:"Pleno", data:"22/08/2023", inf:"13/2023",
+  nivel:"B", pert:"Relevância indireta: limites do poder normativo do CNJ (reserva de lei em sentido estrito) e escusa de consciência por motivo religioso.",
+  disc:"Direito Constitucional. Liberdade religiosa, reserva legal e acomodação razoável entre deveres funcionais e crença.",
+  sint:"O CNJ não tem competência para instituir feriado ou ponto facultativo nacional no Poder Judiciário, matéria que exige lei em sentido estrito (Leis n. 9093/1995 e n. 5010/1966). Deve haver, porém, acomodação razoável entre os deveres funcionais e a liberdade religiosa: para a ausência no Yom Kippur, que não tem data fixa, basta comunicação anual com antecedência mínima de 60 dias, sem abertura de processo administrativo a cada ano.",
+  caso:[
+   "O recurso foi parcialmente provido, por unanimidade, com base na Resolução CNJ n. 440/2022 (Política Nacional de Promoção à Liberdade Religiosa) e na jurisprudência do STF que admite critérios alternativos para o exercício dos deveres funcionais em caso de escusa de consciência religiosa, desde que razoáveis, sem desvirtuamento das funções e sem ônus desproporcional à Administração."
+  ],
+  pts:[],
+  kw:"liberdade religiosa Yom Kippur feriado ponto facultativo reserva legal Lei 9093/1995 Lei 5010/1966 Resolução CNJ 440/2022 escusa de consciência acomodação razoável poder normativo CNJ"
+},
+{
+  g:"T", k:"j", title:"Aproveitamento de aprovados em concursos do Judiciário restringe-se a certames da mesma unidade federativa",
+  tipo:"Cons", num:"0004334-72.2021.2.00.0000", cargo:"cons.", nome:"jane granzoto", turma:"Pleno", data:"05/09/2023", inf:"14/2023",
+  nivel:"B", pert:"Relevância indireta: princípios da igualdade e da impessoalidade no aproveitamento de candidatos aprovados em concursos do Judiciário.",
+  disc:"Direito Administrativo. Concurso público, aproveitamento de candidatos e territorialidade.",
+  sint:"Reafirmou-se o entendimento de que o aproveitamento de candidatos aprovados em concursos do Poder Judiciário deve restringir-se a certames realizados na mesma unidade federativa, em observância aos princípios da igualdade e da impessoalidade.",
+  caso:[
+   "A consulta pretendia dispensar a territorialidade em razão das restrições sanitárias da pandemia de Covid-19. Superado o cenário transitório, o Plenário, por unanimidade, não conheceu da consulta, por perda do objeto."
+  ],
+  pts:[],
+  kw:"aproveitamento de candidatos concurso público territorialidade mesma unidade federativa igualdade impessoalidade Covid-19 consulta perda do objeto"
+},
+{
+  g:"T", k:"j", title:"Direito disciplinar: o princípio da insignificância afasta a instauração de PAD por conduta formalmente típica e materialmente inexpressiva",
+  tipo:"RD", num:"0007872-27.2022.2.00.0000", cargo:"p/ acórdão cons.", nome:"luiz fernando bandeira de mello", turma:"Pleno", data:"17/10/2023", inf:"17/2023",
+  nivel:"B", pert:"Relevância indireta: tese geral de direito administrativo sancionador, útil ao estudo do regime disciplinar dos notários e registradores (arts. 31 a 36 da Lei n. 8935/1994).",
+  disc:"Direito Administrativo. Direito disciplinar, tipicidade formal e material e princípio da insignificância.",
+  sint:"O princípio da insignificância, frequentemente aplicado na seara penal, também é aplicável ao direito disciplinar. Conduta reprovável e formalmente típica pode ser materialmente atípica, pela inexpressiva ofensa ao bem jurídico, o que autoriza deixar de instaurar PAD sem resultado útil.",
+  caso:[
+   "Desembargadora federal compartilhou, uma única vez, imagem de conteúdo político-partidário em story do Instagram, de publicidade limitada e duração de 24 horas, sem antecedentes. O Plenário, por maioria, arquivou a reclamação, considerando suficiente a retenção dos perfis já determinada e inaplicáveis a desembargadores as penas de advertência e censura (art. 42, parágrafo único, da LOMAN). Relator originário o Conselheiro Luis Felipe Salomão, vencido com outros cinco conselheiros, que instauravam PAD."
+  ],
+  pts:[],
+  kw:"princípio da insignificância bagatela direito disciplinar tipicidade material PAD reclamação disciplinar redes sociais story LOMAN art. 42"
+},
+{
+  g:"T", k:"j", title:"Processo disciplinar: o acusado defende-se dos fatos, e não da capitulação; recomendações do CNJ não vinculam os tribunais",
+  tipo:"RevDis", num:"0004905-43.2021.2.00.0000", cargo:"cons.", nome:"marcio luiz freitas", turma:"Pleno", data:"17/10/2023", inf:"17/2023",
+  nivel:"B", pert:"Relevância indireta: garantias do processo administrativo disciplinar e força normativa dos atos do CNJ (resolução, provimento e recomendação).",
+  disc:"Direito Administrativo. Processo administrativo disciplinar, correlação entre acusação e decisão, revisão disciplinar e natureza das recomendações do CNJ.",
+  sint:"Não há nulidade quando um dispositivo legal é mencionado apenas no acórdão do PAD, se os fatos foram devidamente delineados na portaria inaugural: o investigado defende-se dos fatos, e não da capitulação, como ocorre no processo penal. As recomendações do CNJ não são de observância obrigatória pelos tribunais.",
+  caso:[
+   "Magistrada punida com advertência por prestar concursos públicos durante licença médica pediu revisão disciplinar, alegando surpresa pela invocação do art. 35, VIII, da LOMAN e pleiteando solução consensual com base na Recomendação CNJ n. 21/2015. O Plenário, por maioria, julgou improcedente a revisão, que não se presta a sucedâneo recursal; o grau de lesividade da conduta não comportava termo de ajustamento de conduta."
+  ],
+  pts:[],
+  kw:"processo administrativo disciplinar defende-se dos fatos capitulação portaria de instauração nulidade revisão disciplinar sucedâneo recursal recomendação CNJ não vinculante Recomendação 21/2015 termo de ajustamento de conduta"
+},
+{
+  g:"T", k:"j", title:"Competência correcional originária do CNJ: prescrição de cinco anos, contada da ciência dos fatos por qualquer autoridade com poder decisório",
+  tipo:"PP", num:"0003539-66.2021.2.00.0000", cargo:"cons.", nome:"luis felipe salomão", turma:"Pleno", data:"14/11/2023", inf:"19/2023",
+  nivel:"B", pert:"Relevância indireta: prescrição da pretensão punitiva disciplinar e distinção entre competência originária e revisional do CNJ; o caso envolve ação de usucapião.",
+  disc:"Direito Administrativo; Direito Constitucional. Competência correcional do CNJ, revisão disciplinar, prescrição disciplinar (art. 24 da Resolução CNJ n. 135/2011) e usucapião.",
+  sint:"Quando o tribunal arquiva a investigação preliminar sem instaurar PAD, a atuação do CNJ é apuração direta, de competência originária, e não revisão disciplinar sujeita ao prazo decadencial de um ano. Aplica-se a prescrição de cinco anos (art. 24 da Resolução CNJ n. 135/2011), contada da data em que qualquer autoridade com poder decisório na estrutura administrativa toma conhecimento dos fatos. A instauração do PAD interrompe o prazo, que recomeça a correr a partir do 141º dia após a abertura.",
+  caso:[
+   "O Plenário, por unanimidade, abriu PAD com afastamento contra desembargadora, por indícios de infração quando, como juíza, conduziu ação de usucapião complexa e milionária com rapidez incomum, sem a citação dos confrontantes e com questionamento do Estado sobre a natureza privada do bem. Os fatos estariam associados às investigações da Operação Faroeste sobre venda de decisões em disputas de terras no oeste da Bahia."
+  ],
+  pts:["A falta de citação dos confrontantes na ação de usucapião foi apontada como inobservância do devido processo legal."],
+  kw:"competência originária CNJ revisão disciplinar decadência um ano prescrição cinco anos art. 24 Resolução CNJ 135/2011 termo inicial conhecimento dos fatos interrupção 141º dia usucapião citação dos confrontantes Operação Faroeste Bahia"
+},
+{
+  g:"T", k:"j", title:"Controle administrativo pelo CNJ: exige manifesta ilegalidade e não alcança pretensões restritas à esfera individual",
+  tipo:"PCA", num:"0005485-39.2022.2.00.0000", cargo:"cons.", nome:"marcos vinícius jardim rodrigues", turma:"Pleno", data:"12/12/2023", inf:"20/2023",
+  nivel:"B", pert:"Relevância indireta: parâmetros de admissibilidade do PCA, via usual de impugnação de atos de concursos de cartório perante o CNJ.",
+  disc:"Direito Administrativo; Direito Constitucional. Procedimento de controle administrativo (art. 91 do RICNJ), princípios do art. 37 da Constituição Federal e interesse individual.",
+  sint:"O PCA cabe apenas nas hipóteses de flagrante violação aos princípios do art. 37 da Constituição Federal (art. 91 do RICNJ). O CNJ não conhece pretensões restritas à esfera individual de direitos nem atua como instância recursal das decisões administrativas dos tribunais; a interferência excepcional em atos de gestão exige a demonstração de manifesta ilegalidade.",
+  caso:[
+   "Magistrada pretendia rever as notas atribuídas pelo TJPE na promoção por merecimento ao desembargo (Editais n. 4/2022 e n. 6/2022). O Plenário, por maioria, negou provimento ao recurso, por verificar cumprida a Resolução CNJ n. 106/2010. Vencidos cinco conselheiros, que afastavam a natureza individual da demanda."
+  ],
+  pts:[],
+  kw:"procedimento de controle administrativo PCA art. 91 RICNJ manifesta ilegalidade interesse individual instância recursal art. 37 Constituição Federal Resolução CNJ 106/2010 promoção por merecimento TJPE"
+}
+];
+
+var DISCARD = [
+ {inf:"11/2023", rows:[
+  ["ATO 0007920-83.2022","Magistratura","Reserva de 3% das vagas nos concursos da magistratura para indígenas."],
+  ["ATO 0003150-13.2023","Administrativo","Recomendação sobre métodos consensuais nos contratos administrativos dos tribunais."],
+  ["ATO 0003474-03.2023","Gestão judiciária","Pontos de Inclusão Digital: conversão da Recomendação CNJ n. 130/2022 em resolução."],
+  ["ATO 0003244-58.2023","Conflitos fundiários","Comissão Nacional e Comissões Regionais de Soluções Fundiárias (ADPF 828)."],
+  ["PCA 0007991-85.2022","Administrativo","Legalidade da Resolução CSJT n. 353/2022 (residência jurídica na Justiça do Trabalho)."],
+  ["PAD 0002416-38.2018","Disciplinar","Delegação de atos privativos de juiz a servidores; pena de disponibilidade."],
+  ["PAD 0000074-15.2022","Disciplinar","Aposentadoria compulsória por decisões teratológicas."],
+  ["RD 0007436-39.2020","Disciplinar; processual penal","Conferência de processos devolvidos e comunicação estatística antes do arquivamento (art. 809, § 3º, do CPP)."],
+  ["RD 0003770-59.2022","Disciplinar; infância","Indícios de abuso em medida protetiva e acolhimento institucional; abertura de PAD."],
+  ["PP 0002344-12.2022","Magistratura","Promoção por antiguidade não é direito subjetivo; recusa do mais antigo exige 2/3."],
+  ["PP 0005753-30.2021","Administrativo","Autonomia dos tribunais para fixar o horário do expediente forense (TJRS)."],
+  ["RevDis 0004261-66.2022","Disciplinar","Remoção compulsória proporcional; revisão improcedente."],
+  ["RevDis 0010252-91.2020","Disciplinar","Desconstituição de censura aplicada pelo tribunal de origem."],
+  ["RevDis 0006247-02.2015","Disciplinar","Prescrição da pretensão punitiva, reconhecível de ofício."]
+ ]},
+ {inf:"12/2023", rows:[
+  ["PP 0004845-02.2023","Orçamento","Aprovação do orçamento do CNJ para 2024."],
+  ["PP 0006445-63.2020","Disciplinar","Menção à cor da pele do acusado em sentença não configurou preconceito; arquivamento."],
+  ["PAD 0006815-81.2016","Disciplinar","Provas declaradas ilícitas em ação penal não podem embasar o PAD; absolvição."],
+  ["PAD 0003072-92.2018","Disciplinar","Conversão de aposentadoria voluntária em compulsória; prorrogação retroativa do prazo do PAD."],
+  ["PAD 0005352-94.2022 e outros","Disciplinar","Prorrogação do prazo de seis PADs por 140 dias."],
+  ["RD 0006352-03.2020","Disciplinar","Prisão domiciliar concedida em plantão sem oitiva do Ministério Público; abertura de PAD."],
+  ["RD 0004494-34.2020","Disciplinar","Revisão disciplinar por atuação do filho advogado na vara sem declaração de impedimento."],
+  ["RevDis 0005889-27.2021","Disciplinar","Saída de desembargador entre sessões não invalida o PAD; disponibilidade mantida."]
+ ]},
+ {inf:"13/2023", rows:[
+  ["ATO 0005171-59.2023","Gestão de pessoas","Alterações na Resolução CNJ n. 351/2020 (assédio moral, assédio sexual e discriminação)."],
+  ["PP 0006185-83.2020","Disciplinar","Revisão de ofício de advertência aplicada a juiz (bloqueio de valores em tutela antecipada)."],
+  ["PAD 0000605-38.2021","Disciplinar","Aposentadoria compulsória de desembargador por tutela em plantão sem urgência."],
+  ["RD 0006418-80.2020","Disciplinar","PAD contra desembargadora por destituição de administrador judicial de falência."],
+  ["RD 0003649-31.2022","Disciplinar; licitação","PAD por locação de escritório de representação em Brasília sem licitação."],
+  ["PCA 0004814-60.2015","Processual","Peticionamento eletrônico em processos físicos no TRF1."],
+  ["RevDis 0000574-47.2023","Disciplinar","Remoção compulsória de juiz que concedeu liberdade ao próprio filho; art. 21, parágrafo único, da Resolução CNJ n. 135/2011."]
+ ]},
+ {inf:"14/2023", rows:[
+  ["ATO 0005234-84.2023","Política judiciária","Política Judiciária sobre Pessoas Idosas e suas interseccionalidades."],
+  ["PAM 0005110-04.2023","Orçamento","Parecer sobre as propostas orçamentárias de 2024 do Judiciário da União."],
+  ["PCA 0001738-52.2020","Magistratura","Art. 31 da LOMAN aplicado à Justiça Federal na mudança de sede do juízo."],
+  ["RD 0007110-11.2022 e 0007153-45.2022","Disciplinar","Manifestações políticas de magistrados em redes sociais; abertura de PAD."],
+  ["RD 0001406-17.2022","Disciplinar","Consultoria jurídica a clube de futebol por desembargador."],
+  ["RD 0003165-84.2020","Disciplinar","Prisão domiciliar em plantão a réu multirreincidente; abertura de PAD."],
+  ["RD 0007348-64.2021","Disciplinar","Assessor com inscrição ativa na OAB no gabinete do juiz."],
+  ["PCA 0007674-24.2021","Administrativo","Ilegalidade da antecipação do horário do plantão no TJMG (Resolução CNJ n. 71/2009)."]
+ ]},
+ {inf:"15/2023", rows:[
+  ["PP 0000020-53.2022.2.00.0613","Disciplinar; eleitoral","Juiz eleitoral em evento político entre os turnos de 2022; PAD e afastamento das funções eleitorais."],
+  ["PCA 0007779-98.2021","Magistratura","Regimento do TRT16 sobre eleição de cargos diretivos incompatível com a LOMAN."],
+  ["PAD 0008186-07.2021 e outros três","Disciplinar","Uso de “copiar e colar” em decisões, sem prova de influência externa, não viola deveres éticos."],
+  ["PP 0008531-70.2021","Disciplinar","Avocação de PAD pelo Corregedor Nacional por decisão monocrática."],
+  ["RD 0006253-33.2020","Disciplinar","Críticas de juiz a ministro do STF durante a pandemia; arquivamento."],
+  ["RD 0005195-24.2022","Disciplinar","Participação de juiz em grupo de mensagens que incitava golpe de Estado; PAD com afastamento."],
+  ["RD 0004083-83.2023","Disciplinar","Erro de julgamento ou de procedimento não desencadeia atividade correcional."]
+ ]},
+ {inf:"16/2023", rows:[
+  ["ATO 0005605-48.2023","Magistratura","Alteração da Resolução CNJ n. 106/2010: editais alternados exclusivos para mulheres na promoção por merecimento."],
+  ["ATO 0005990-93.2023","Infância; socioeducativo","Direitos de adolescentes e jovens indígenas no sistema socioeducativo."],
+  ["ATO 0005977-94.2023","Ambiental; processual","Recomendação do Protocolo para Julgamento de Ações Ambientais (imagens de satélite)."],
+  ["ATO 0005083-21.2023","Magistratura","Proposta sobre transparência em docência e eventos não aprovada; retorno à comissão."],
+  ["CorOrd 0001579-07.2023","Correição","Relatório de correição extraordinária em gabinete de desembargador."]
+ ]},
+ {inf:"17/2023", rows:[
+  ["ATO 0006697-61.2023","Magistratura","Resolução CNJ n. 528/2023: equiparação de direitos e deveres da magistratura e do Ministério Público."],
+  ["PP 0003579-14.2022","Disciplinar","Indícios de violência doméstica contra a ex-esposa; PAD com afastamento."],
+  ["RD 0010416-56.2020","Disciplinar","Recebimento de advogado e partes na residência durante a pandemia; arquivamento."],
+  ["RD 0006684-62.2023","Disciplinar","Afastamento cautelar por prisão domiciliar concedida a preso de alta periculosidade."],
+  ["RD 0002492-57.2021","Disciplinar; curatela","A Corregedoria não avalia diretamente a atuação de curador nomeado pelo juiz."],
+  ["RevDis 0005336-43.2022","Disciplinar","Aposentadoria compulsória por atividade empresarial de juiz mantida."]
+ ]},
+ {inf:"18/2023", rows:[
+  ["ATO 0007233-09.2022","Saúde","Política judiciária de resolução adequada das demandas de assistência à saúde (Fonajus)."],
+  ["PP 0000580-59.2020","Disciplinar","Revisão de censura por morosidade intencional em possessória coletiva."],
+  ["PCA 0004861-87.2022","Disciplinar","Arquivamento de sindicância por falta de quórum; PAD no CNJ."],
+  ["PAD 0008050-73.2022","Disciplinar","Censura por demora no arquivamento de inquérito e na expedição de alvará de soltura."],
+  ["RD 0003084-33.2023","Disciplinar","Paralisação de processos, indícios de advocacia e postagens políticas; PAD."],
+  ["RD 0001065-54.2023","Disciplinar; licitação","Irregularidades na construção de fórum; PAD contra ex-presidentes de tribunal."]
+ ]},
+ {inf:"19/2023", rows:[
+  ["ATO 0007429-42.2023","Magistratura","Resolução CNJ n. 531/2023: Exame Nacional da Magistratura."],
+  ["PP 0000409-93.2022.2.00.0821","Disciplinar","Manifestações de juiz sobre o júri da Boate Kiss; arquivamento."],
+  ["PCA 0003636-66.2021","Precatórios","Plano de pagamento de precatórios do Estado da Bahia de 2021."],
+  ["PCA 0002412-59.2022 e 0002414-29.2022","Precatórios","Índices de juros e correção são matéria de interesse individual; ausência de mora."],
+  ["PAD 0003722-66.2023","Disciplinar","Advertência por omissão diante de perguntas ofensivas à vítima de crime sexual."],
+  ["PAD 0000049-65.2023","Disciplinar","Perfil “restrito” em rede social; censura não aplicada a desembargador (art. 42, parágrafo único, da LOMAN)."],
+  ["PAD 0006548-36.2021","Disciplinar","Diárias de corregedora eleitoral; presunção de inocência."],
+  ["RD 0004714-27.2023","Disciplinar","Excesso de linguagem em decisão de audiência de custódia baseada em notícia falsa."],
+  ["RD 0000039-21.2023","Disciplinar","Decisão que autorizou permanência em ato antidemocrático; PAD."],
+  ["PP 0001261-58.2022","Disciplinar","Participação do corregedor no julgamento do PAD (art. 20, § 3º, da Resolução CNJ n. 135/2011)."],
+  ["PP 0001260-73.2022","Disciplinar","Juízes instrutores de primeiro grau em PAD contra desembargador (art. 18, § 1º, da Resolução CNJ n. 135/2011)."],
+  ["RevDis 0007098-94.2022","Disciplinar","Desconstituição de julgamento de PAD após decisão do STF sobre a censura."]
+ ]},
+ {inf:"20/2023", rows:[
+  ["ATO 0007429-42.2023","Magistratura","Resolução CNJ n. 539/2023: prorrogação da validade da aprovação no Exame Nacional da Magistratura."],
+  ["ATO 0001070-76.2023","Gestão de pessoas","Resolução CNJ n. 540/2023: paridade de gênero nas atividades administrativas dos tribunais."],
+  ["ATO 0007861-61.2023","Política judiciária","Criação do Fórum Nacional de Enfrentamento à Violência contra a Mulher (Fonavim)."],
+  ["PAD 0002268-51.2023","Disciplinar","Disponibilidade de 60 dias; prazo da pena fixado pelo órgão julgador."],
+  ["PAD 0008537-77.2021","Disciplinar","Gravação ilícita e teoria dos frutos da árvore envenenada no PAD."],
+  ["PAD 0000896-04.2022","Disciplinar; processual civil","Dúvida resolvida em favor do magistrado; art. 144, VIII, do CPC declarado inconstitucional (ADI 5953)."],
+  ["RevDis 0009177-80.2021","Disciplinar","Assédio sexual e moral; aposentadoria compulsória mantida."],
+  ["RevDis 0007704-25.2022","Disciplinar","Revisão disciplinar equiparada à revisão criminal na admissibilidade; aposentadoria mantida."]
+ ]}
+];
+
+
+/* ---------- armazenamento local ---------- */
+var KEY = "cnj-2023-s2-v1";
+var state = {done:{}, turma:true};
+try { var raw = localStorage.getItem(KEY); if (raw) { var p = JSON.parse(raw); state.done = p.done || {}; state.turma = p.turma !== false; } } catch(e) {}
+function save(){ try { localStorage.setItem(KEY, JSON.stringify(state)); } catch(e) {} }
+
+/* ---------- utilidades ---------- */
+function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+function fid(i){ return "f" + (i+1); }
+function showT(){ return state.turma; }
+function cLabel(f){ return f.k === "a" ? "Resumo do ato normativo" : "Síntese do caso concreto"; }
+function infLine(f){ return "Informativo de Jurisprudência do CNJ n. " + f.inf + ", de " + INF[f.inf]; }
+function idParts(f, withT){
+  var head = f.seg ? "em segredo de justiça" : (f.tipo + " n. " + f.num);
+  return {head:head, rel:"rel. " + f.cargo + " ", nome:f.nome, t: withT ? f.turma + ", " : "", tail:"j. " + f.data + ", ", inf:"n. " + f.inf};
+}
+function idText(f, withT){ var p = idParts(f, withT); return "(" + p.head + ", " + p.rel + p.nome + ", " + p.t + p.tail + "Informativo " + p.inf + ")"; }
+function idHTML(f, withT, inline){
+  var p = idParts(f, withT);
+  var sc = inline ? '<span style="font-variant:small-caps">' : '<span class="sc">';
+  return "(" + esc(p.head) + ", " + esc(p.rel) + sc + esc(p.nome) + "</span>, " + esc(p.t) + esc(p.tail) + "<b>Informativo</b> " + esc(p.inf) + ")";
+}
+function fichaText(f){
+  var out = [f.title, "",
+    "Identificação: " + idText(f, showT()),
+    "Informativo: " + infLine(f),
+    "Disciplina e assunto: " + f.disc,
+    "Síntese executiva: " + f.sint,
+    cLabel(f) + ": " + f.caso.join("\n\n")];
+  if (f.pts.length) out.push("Pontos relevantes:\n" + f.pts.map(function(p, j){ return (j+1) + ". " + p; }).join("\n"));
+  if (f.web) out.push("Fonte: " + FONTE_WEB);
+  return out.join("\n");
+}
+function fichaHTML(f){
+  return '<p><b>' + esc(f.title) + '</b></p>' +
+    '<p><b>Identificação:</b> ' + idHTML(f, showT(), true) + '</p>' +
+    '<p><b>Informativo:</b> ' + esc(infLine(f)) + '</p>' +
+    '<p><b>Disciplina e assunto:</b> ' + esc(f.disc) + '</p>' +
+    '<p><b>Síntese executiva:</b> ' + esc(f.sint) + '</p>' +
+    '<p><b>' + cLabel(f) + ':</b> ' + f.caso.map(esc).join('</p><p>') + '</p>' +
+    (f.pts.length ? '<p><b>Pontos relevantes:</b></p><ol>' + f.pts.map(function(p){ return '<li>' + esc(p) + '</li>'; }).join('') + '</ol>' : '') +
+    (f.web ? '<p><i>Fonte: ' + esc(FONTE_WEB) + '</i></p>' : '');
+}
+function flash(btn, msg){
+  btn.classList.add("copied");
+  var lab = btn.querySelector("[data-l]");
+  if (lab) { if (!lab.getAttribute("data-o")) lab.setAttribute("data-o", lab.textContent); lab.textContent = msg; }
+  btn.setAttribute("title", msg);
+  clearTimeout(btn._t);
+  btn._t = setTimeout(function(){ btn.classList.remove("copied"); if (lab) lab.textContent = lab.getAttribute("data-o"); btn.setAttribute("title", btn.getAttribute("aria-label") || ""); }, 1600);
+}
+function legacyCopy(text){
+  var ta = document.createElement("textarea"); ta.value = text; ta.setAttribute("readonly","");
+  ta.style.position = "fixed"; ta.style.opacity = "0"; document.body.appendChild(ta); ta.select();
+  var ok = false; try { ok = document.execCommand("copy"); } catch(e) {}
+  document.body.removeChild(ta); return ok;
+}
+function copy(html, text, btn, selectEl){
+  function fail(){
+    if (legacyCopy(text)) { flash(btn, "Copiado"); return; }
+    if (selectEl) { var r = document.createRange(); r.selectNodeContents(selectEl); var s = window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+    flash(btn, "Selecionado: use Ctrl+C");
+  }
+  try {
+    if (navigator.clipboard && window.ClipboardItem && navigator.clipboard.write) {
+      var item = new ClipboardItem({"text/html": new Blob([html], {type:"text/html"}), "text/plain": new Blob([text], {type:"text/plain"})});
+      navigator.clipboard.write([item]).then(function(){ flash(btn, "Copiado"); }, function(){
+        navigator.clipboard.writeText(text).then(function(){ flash(btn, "Copiado"); }, fail);
+      });
+    } else if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function(){ flash(btn, "Copiado"); }, fail);
+    } else { fail(); }
+  } catch(e) { fail(); }
+}
+
+/* ---------- ícones ---------- */
+var IC = {
+  copy:'<svg class="i-cp" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12"></rect><path d="M16 8V4H4v12h4"></path></svg>',
+  ok:'<svg class="i-ok" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>',
+  doc:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l5 5v13H6z"></path><path d="M14 3v5h5M9 13h7M9 17h7"></path></svg>',
+  chk:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>'
+};
+
+/* ---------- renderização ---------- */
+var order = ["N","O","T"];
+var groupsEl = document.getElementById("groups");
+var indexEl = document.getElementById("index");
+var C = {N:0,O:0,T:0}; F.forEach(function(f){ C[f.g]++; });
+
+document.getElementById("cells").innerHTML = order.map(function(g){
+  return '<button type="button" class="cell" data-g="' + g + '" aria-pressed="false">' + GROUPS[g].icon +
+    '<span class="c-t">' + GROUPS[g].short + '<span>' + String(C[g]).padStart(2,"0") + '</span></span>' +
+    '<span class="c-d">' + GROUPS[g].desc + '</span></button>';
+}).join("");
+
+document.getElementById("chips").innerHTML =
+  '<button type="button" class="chip" data-g="all" aria-pressed="true">Todos <span class="n">' + F.length + '</span></button>' +
+  order.map(function(g){
+    return '<button type="button" class="chip" data-g="' + g + '" aria-pressed="false"><span class="sq" style="background:' + GROUPS[g].color + '"></span>' + GROUPS[g].short + ' <span class="n">' + C[g] + '</span></button>';
+  }).join("");
+
+var html = "", idx = '<details open><summary><span>Índice das fichas</span><span class="mono">' + String(F.length).padStart(2,"0") + '</span></summary>';
+var n = 0;
+order.forEach(function(g){
+  var items = []; F.forEach(function(f, i){ if (f.g === g) items.push(i); });
+  html += '<section class="group" data-g="' + g + '" id="grupo-' + g + '"><div class="group-head"><span class="roman">' + GROUPS[g].roman + '</span><h2>' + GROUPS[g].name + ' <span class="n">(' + String(items.length).padStart(2,"0") + ')</span></h2><p>' + GROUPS[g].desc + '</p></div>';
+  idx += '<h3><span class="sq" style="background:' + GROUPS[g].color + '"></span>' + GROUPS[g].short + '</h3><ol>';
+  if (!items.length) { html += '<p class="group-empty">Não houve julgados ou atos deste grupo no período.</p>'; idx += '<li class="i-empty">Sem fichas no período.</li>'; }
+  items.forEach(function(i){
+    var f = F[i]; n++; var id = fid(i), nn = String(n).padStart(2,"0");
+    var tags = '<span class="tag">' + GROUPS[g].short + '</span>' +
+      (f.k === "a" ? '<span class="tag tema">Ato normativo</span>' : '') +
+      '<span class="tag">Inf. ' + esc(f.inf) + '</span>' +
+      '<span class="tag lvl' + (f.nivel === "A" ? ' a' : '') + '" tabindex="0" title="' + esc(f.pert) + '">Nível ' + esc(f.nivel) + '</span>' +
+      '<span class="tag ok" data-ok hidden>' + IC.chk + 'conferida</span>';
+    html += '<article class="ficha' + (g === "T" ? ' tang' : '') + (f.k === "a" ? ' ato' : '') + '" id="' + id + '" data-i="' + i + '" data-g="' + g + '"><div class="ficha-in">' +
+      '<div class="f-top"><span class="f-no">' + nn + '</span><div class="f-meta">' + tags + '</div></div>' +
+      '<h3>' + esc(f.title) + '</h3>' +
+      '<div class="blk"><span class="lbl">Identificação</span><div class="idbox"><div class="id" data-id>' + idHTML(f, showT()) + '</div>' +
+        '<div class="id-tools"><label class="switch" title="Incluir ou suprimir a sigla do órgão julgador em todas as fichas"><input type="checkbox" data-sw' + (showT() ? " checked" : "") + '> ' + esc(f.turma) + '</label>' +
+        '<button type="button" class="ibtn" data-copy-id aria-label="Copiar identificação" title="Copiar identificação">' + IC.copy + IC.ok + '</button></div></div>' +
+        '<p class="infl">' + esc(infLine(f)) + '</p></div>' +
+      '<div class="blk"><span class="lbl">Disciplina e assunto</span><p class="disc">' + esc(f.disc) + '</p></div>' +
+      '<div class="blk"><span class="lbl">Síntese executiva</span><p class="sint">' + esc(f.sint) + '</p></div>' +
+      '<div class="blk ctx"><span class="lbl">' + cLabel(f) + '</span>' + f.caso.map(function(p){ return "<p>" + esc(p) + "</p>"; }).join("") + '</div>' +
+      (f.pts.length ? '<div class="blk"><span class="lbl">Pontos relevantes</span><ol class="pts">' + f.pts.map(function(p){ return "<li><span>" + esc(p) + "</span></li>"; }).join("") + '</ol></div>' : '') +
+      (f.web ? '<div class="blk"><p class="fonte">' + esc(FONTE_WEB) + '</p></div>' : '') +
+      '<div class="blk"><p class="pert"><b>Pertinência (nível ' + esc(f.nivel) + '):</b> ' + esc(f.pert) + '</p></div>' +
+      '<div class="f-foot"><div class="lnks"><button type="button" class="btn" data-copy-f aria-label="Copiar ficha completa">' + IC.doc + '<span data-l>Copiar ficha</span></button></div>' +
+      '<button type="button" class="btn-conf" data-conf aria-pressed="false"><span class="ring">' + IC.chk + '</span><span>Marcar como conferida</span></button></div>' +
+      '</div></article>';
+    idx += '<li><a href="#' + id + '" data-ix="' + i + '"><span class="num">' + nn + '</span><span class="t">' + esc(f.title) + '</span><span class="ck" aria-hidden="true"></span></a></li>';
+  });
+  html += '</section>';
+  idx += '</ol>';
+});
+idx += '</details>';
+groupsEl.innerHTML = html;
+indexEl.innerHTML = idx;
+
+document.getElementById("appendix").innerHTML = DISCARD.map(function(b){
+  return '<h3>Informativo n. ' + esc(b.inf) + ' <span class="n">' + esc(INF[b.inf]) + ' · ' + b.rows.length + ' itens descartados</span></h3><div class="tbl-wrap"><table><thead><tr><th>Processo</th><th>Ramo</th><th>Matéria</th></tr></thead><tbody>' +
+    b.rows.map(function(r){ return '<tr><td class="proc">' + esc(r[0]) + '</td><td>' + esc(r[1]) + '</td><td>' + esc(r[2]) + '</td></tr>'; }).join("") + '</tbody></table></div>';
+}).join("");
+
+/* ---------- estado visual ---------- */
+function paint(i){
+  var id = fid(i), el = document.getElementById(id), done = !!state.done[id];
+  el.classList.toggle("done", done);
+  if (done) el.setAttribute("data-done", "true"); else el.removeAttribute("data-done");
+  el.querySelector("[data-ok]").hidden = !done;
+  var b = el.querySelector("[data-conf]");
+  b.setAttribute("aria-pressed", done ? "true" : "false");
+  b.lastChild.textContent = done ? "Conferida · desmarcar" : "Marcar como conferida";
+  var a = indexEl.querySelector('a[data-ix="' + i + '"]'); if (a) a.classList.toggle("done", done);
+}
+function progress(){
+  var d = F.filter(function(f, i){ return state.done[fid(i)]; }).length, t = F.length, pct = Math.round(100 * d / t);
+  document.getElementById("pDone").textContent = d;
+  document.getElementById("pTot").textContent = t;
+  document.getElementById("barFill").style.width = pct + "%";
+  document.getElementById("kBar").style.width = pct + "%";
+  document.getElementById("kDone").textContent = d + "/" + t;
+  document.getElementById("goCount").textContent = d + "/" + t + " conferidas";
+}
+function paintIds(){
+  groupsEl.querySelectorAll(".ficha").forEach(function(art){
+    var i = +art.getAttribute("data-i");
+    art.querySelector("[data-id]").innerHTML = idHTML(F[i], showT());
+    art.querySelector("[data-sw]").checked = showT();
+  });
+}
+F.forEach(function(f, i){ paint(i); });
+progress();
+
+/* ---------- filtros ---------- */
+var fGroup = "all", fStatus = "all", fQuery = "";
+function norm(s){ return String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[.\-\/]/g,""); }
+var hay = F.map(function(f){
+  return norm([f.title, f.disc, f.sint, f.caso.join(" "), f.pts.join(" "), idText(f, true), f.tipo, f.num, f.nome, f.kw || ""].join(" "));
+});
+function syncGroupButtons(){
+  document.querySelectorAll("#chips .chip").forEach(function(c){ c.setAttribute("aria-pressed", c.getAttribute("data-g") === fGroup ? "true" : "false"); });
+  document.querySelectorAll("#cells .cell").forEach(function(c){ c.setAttribute("aria-pressed", c.getAttribute("data-g") === fGroup ? "true" : "false"); });
+}
+function apply(){
+  var q = norm(fQuery).trim(), terms = q ? q.split(/\s+/) : [], shown = 0;
+  F.forEach(function(f, i){
+    var id = fid(i), done = !!state.done[id];
+    var ok = (fGroup === "all" || f.g === fGroup) &&
+             (fStatus === "all" || (fStatus === "done" ? done : !done)) &&
+             terms.every(function(t){ return hay[i].indexOf(t) !== -1; });
+    document.getElementById(id).hidden = !ok;
+    var a = indexEl.querySelector('a[data-ix="' + i + '"]'); if (a) a.classList.toggle("off", !ok);
+    if (ok) shown++;
+  });
+  groupsEl.querySelectorAll(".group").forEach(function(s){ s.hidden = !s.querySelector(".ficha:not([hidden])"); });
+  document.getElementById("empty").hidden = shown > 0;
+}
+function setGroup(g){ fGroup = g; syncGroupButtons(); apply(); }
+document.getElementById("q").addEventListener("input", function(e){ fQuery = e.target.value; apply(); });
+document.getElementById("chips").addEventListener("click", function(e){
+  var b = e.target.closest(".chip"); if (b) setGroup(b.getAttribute("data-g"));
+});
+document.getElementById("cells").addEventListener("click", function(e){
+  var b = e.target.closest(".cell"); if (!b) return;
+  var g = b.getAttribute("data-g");
+  setGroup(fGroup === g ? "all" : g);
+  document.getElementById("toolbar").scrollIntoView();
+});
+document.querySelector(".seg").addEventListener("click", function(e){
+  var b = e.target.closest("button"); if (!b) return;
+  fStatus = b.getAttribute("data-st");
+  this.querySelectorAll("button").forEach(function(c){ c.setAttribute("aria-pressed", c === b ? "true" : "false"); });
+  apply();
+});
+
+/* ---------- ações das fichas ---------- */
+groupsEl.addEventListener("click", function(e){
+  var art = e.target.closest(".ficha"); if (!art) return;
+  var i = +art.getAttribute("data-i"), f = F[i], id = fid(i), b;
+  if ((b = e.target.closest("[data-copy-id]"))) { copy(idHTML(f, showT(), true), idText(f, showT()), b, art.querySelector("[data-id]")); }
+  else if ((b = e.target.closest("[data-copy-f]"))) { copy(fichaHTML(f), fichaText(f), b, art); }
+  else if ((b = e.target.closest("[data-conf]"))) {
+    if (state.done[id]) delete state.done[id]; else state.done[id] = true;
+    save(); paint(i); progress(); apply();
+  }
+});
+groupsEl.addEventListener("change", function(e){
+  if (!e.target.matches("[data-sw]")) return;
+  state.turma = e.target.checked; save(); paintIds();
+});
+
+/* ---------- limpar marcações ---------- */
+var clearWrap = document.getElementById("clearWrap");
+function clearIdle(){ clearWrap.innerHTML = '<button type="button" class="btn danger" id="clearBtn">Limpar<span class="w"> marcações</span></button>'; }
+clearWrap.addEventListener("click", function(e){
+  var t = e.target.closest("button"); if (!t) return;
+  if (t.id === "clearBtn") {
+    clearWrap.innerHTML = '<span class="confirm">Desmarcar todas? <button type="button" class="btn danger" id="clearYes">Sim</button><button type="button" class="btn" id="clearNo">Não</button></span>';
+    document.getElementById("clearNo").focus();
+  } else if (t.id === "clearYes") {
+    state.done = {}; save(); F.forEach(function(f, i){ paint(i); }); progress(); apply(); clearIdle();
+  } else if (t.id === "clearNo") { clearIdle(); }
+});
+
+/* ---------- altura da barra ---------- */
+var tb = document.getElementById("toolbar");
+function setTb(){ document.documentElement.style.setProperty("--tb-h", tb.offsetHeight + "px"); }
+setTb();
+if (window.ResizeObserver) { var tbObs = new ResizeObserver(setTb); tbObs.observe(tb); } else window.addEventListener("resize", setTb);
+
+if (window.matchMedia) {
+  var mq = window.matchMedia("(max-width:1060px)"), det = indexEl.querySelector("details");
+  var syncDet = function(){ if (det) det.open = !mq.matches; };
+  syncDet();
+  if (mq.addEventListener) mq.addEventListener("change", syncDet); else if (mq.addListener) mq.addListener(syncDet);
+}
+
+apply();
+})();
+</script>
+
+<script>
+/* modo claro/escuro: mesma preferencia do indice do Radar (radar:tema) */
+(function(){
+  var raiz = document.documentElement, btn = document.getElementById("temaBtn");
+  var mq = window.matchMedia("(prefers-color-scheme: dark)");
+  function escuro(){ var t = raiz.getAttribute("data-theme"); return t ? t === "dark" : mq.matches; }
+  function pintar(){
+    var e = escuro();
+    btn.setAttribute("aria-checked", e ? "true" : "false");
+    btn.querySelector("span").textContent = e ? "Modo claro" : "Modo escuro";
+  }
+  btn.addEventListener("click", function(){
+    var t = escuro() ? "light" : "dark";
+    raiz.setAttribute("data-theme", t);
+    try { localStorage.setItem("radar:tema", t); } catch(e) {}
+    pintar();
+  });
+  if (mq.addEventListener) mq.addEventListener("change", pintar);
+  window.addEventListener("storage", function(ev){
+    if (ev.key !== "radar:tema") return;
+    if (ev.newValue) raiz.setAttribute("data-theme", ev.newValue); else raiz.removeAttribute("data-theme");
+    pintar();
+  });
+  /* imprime sempre no tema claro */
+  var antes = null;
+  window.addEventListener("beforeprint", function(){ antes = raiz.getAttribute("data-theme"); raiz.setAttribute("data-theme", "light"); });
+  window.addEventListener("afterprint", function(){ if (antes) raiz.setAttribute("data-theme", antes); else raiz.removeAttribute("data-theme"); });
+  pintar();
+})();
+</script>
+<script type="application/json" id="radar-meta">
+{
+  "slug": "cnj-2023-s2",
+  "titulo": "Jurisprudência do CNJ — 2º semestre de 2023",
+  "orgao": "CNJ",
+  "tipo": "jurisprudencia",
+  "inicio": "2023-07",
+  "fim": "2023-12",
+  "periodo": "2º semestre de 2023",
+  "fonte": "Informativos 11 a 20/2023",
+  "fichas": 22,
+  "produzido": "2026-12-05"
+}
+</script>
+<script>
+/* Radar Extrajudicial - publica o progresso desta pagina para o indice. */
+(function(){
+  var SLUG = "cnj-2023-s2";
+  var FICHA = ".ficha";
+  var FEITA = ".ficha.done,.ficha.feita,.ficha.feito,.ficha.is-done,.ficha.conferida,.ficha[data-done='true']";
+  var t;
+  function publicar(){
+    try{
+      var total = document.querySelectorAll(FICHA).length;
+      if(!total) return;
+      var feitas = document.querySelectorAll(FEITA).length;
+      localStorage.setItem("radar:progresso:" + SLUG, JSON.stringify({
+        feitas: feitas, total: total, visto: Date.now()
+      }));
+    }catch(e){}
+  }
+  function agendar(){ clearTimeout(t); t = setTimeout(publicar, 200); }
+  function iniciar(){
+    agendar();
+    try{
+      new MutationObserver(agendar).observe(document.body, {
+        subtree: true, childList: true,
+        attributes: true, attributeFilter: ["class", "data-done"]
+      });
+    }catch(e){}
+  }
+  if(document.readyState === "loading"){
+    document.addEventListener("DOMContentLoaded", iniciar);
+  } else { iniciar(); }
+})();
+</script>
+</body>
+</html>

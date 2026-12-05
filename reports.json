@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-02",
+  "atualizado": "2026-12-05",
   "github": {
     "usuario": "mottagomesph",
     "repo": "radar",
@@ -167,6 +167,20 @@
       "descricao": "Triagem dos Informativos de Jurisprudência do STJ n. 908 a 911 (novembro de 2026) para concursos de outorga de delegações de notas e de registro."
     },
     {
+      "slug": "cnj-2023-s2",
+      "arquivo": "relatorios/cnj-2023-s2.html",
+      "titulo": "Jurisprudência do CNJ — 2º semestre de 2023",
+      "orgao": "CNJ",
+      "tipo": "jurisprudencia",
+      "inicio": "2023-07",
+      "fim": "2023-12",
+      "periodo": "2º semestre de 2023",
+      "fonte": "Informativos 11 a 20/2023",
+      "fichas": 22,
+      "produzido": "2026-12-05",
+      "descricao": "Triagem dos Informativos de Jurisprudência do CNJ n. 11 a 20/2023 (segundo semestre de 2023) para concursos de outorga de delegações de notas e de registro."
+    },
+    {
       "slug": "cnj-2024-s2",
       "arquivo": "relatorios/cnj-2024-s2.html",
       "titulo": "Jurisprudência do CNJ — 2º semestre de 2024",
@@ -235,6 +249,20 @@
       "fichas": 4,
       "produzido": "2026-11-02",
       "descricao": "Triagem dos Informativos de Jurisprudência do CNJ n. 14/2026 e 15/2026 (outubro de 2026) para concursos de outorga de delegações de notas e de registro."
+    },
+    {
+      "slug": "cnj-2026-nov",
+      "arquivo": "relatorios/cnj-2026-nov.html",
+      "titulo": "Jurisprudência e atos normativos do CNJ — novembro de 2026",
+      "orgao": "CNJ",
+      "tipo": "jurisprudencia",
+      "inicio": "2026-11",
+      "fim": "2026-11",
+      "periodo": "novembro de 2026",
+      "fonte": "Informativos 16 a 18/2026; Provimentos 258 e 259/2026; Resoluções 700 e 703/2026",
+      "fichas": 10,
+      "produzido": "2026-12-05",
+      "descricao": "Triagem dos Informativos de Jurisprudência do CNJ n. 16 a 18/2026 e dos atos normativos de novembro de 2026 para concursos de outorga de delegações de notas e de registro."
     },
     {
       "slug": "cnj-2026-jan-ago",

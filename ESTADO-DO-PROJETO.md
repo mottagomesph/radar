@@ -6,7 +6,7 @@
 > atualize as seções afetadas e acrescente uma linha ao *Histórico*.
 > Um documento desatualizado é pior que nenhum.
 
-Última atualização: 2026-12-02
+Última atualização: 2026-12-05
 
 ---
 
@@ -157,7 +157,7 @@ Radar/
   "Lei n. NNNN/AAAA"; artigos acima de mil sem ponto; LRP; CNN/CN/CNJ;
   "serventias" em vez de "cartórios"; especialidades por extenso.
 
-## 5. Acervo atual (21 relatórios, 478 fichas)
+## 5. Acervo atual (23 relatórios, 510 fichas)
 
 | slug | órgão | recorte | fonte | fichas |
 |---|---|---|---|---|
@@ -172,12 +172,14 @@ Radar/
 | stj-2026-inf-900-903 | STJ | 2026-09 | Inf. 900–903 | 10 |
 | stj-2026-out | STJ | 2026-10 | Inf. 904–907 | 8 |
 | stj-2026-nov | STJ | 2026-11 | Inf. 908–911 | 14 |
+| cnj-2023-s2 | CNJ | 2023-07 → 2023-12 | Inf. 11–20/2023 | 22 |
 | cnj-2024-s2 | CNJ | 2024-07 → 2024-12 | Inf. 9–18/2024 | 21 |
 | cnj-2025-s1 | CNJ | 2025-01 → 2025-06 | Inf. 1/2025–9/2025 | 9 |
 | cnj-2025-s2 | CNJ | 2025-07 → 2025-12 | Inf. 10–17/2025 | 25 |
 | cnj-2026-jan-ago | CNJ | 2026-01 → 2026-08 | Inf. 01–11/2026 | 22 |
 | cnj-2026-set | CNJ | 2026-09 | Inf. 12–13/2026 | 5 |
 | cnj-2026-out | CNJ | 2026-10 | Inf. 14–15/2026 | 4 |
+| cnj-2026-nov | CNJ | 2026-11 | Inf. 16–18/2026 + atos normativos | 10 |
 | kollemata-2026-001 | Kollemata | 2026-08 | n. 001 | 28 |
 | kollemata-2026-09 | Kollemata | 2026-09 | seleção de set/2026 | 48 |
 | kollemata-2026-10 | Kollemata | 2026-10 | seleção de out/2026 | 58 |
@@ -188,11 +190,13 @@ Nasceram conforme a especificação: `cnj-2025-s1`, `cnj-2026-set`,
 `stj-2026-out`, `cnj-2026-out`, `kollemata-2026-10` e `stj-2026-nov` (os seis
 últimos já com botão de voltar próprio); os demais têm farol injetado.
 
-**Lacunas (o que pedir em seguida):**
-- **STJ — a mais grave:** 2024 inteiro, 2025·S1, 2026·S1, julho de 2026.
-- **STF:** 2026·S2. (2024 e 2025 completos.)
-- **CNJ:** 2024·S1, nov–dez de 2026.
-- **Kollemata:** ago, set e out/2026 cobertos; meses seguintes (e antes de ago/2026).
+**Lacunas (o que pedir em seguida):** a matriz passou a começar em 2023.
+- **STJ — a mais grave:** 2023 e 2024 inteiros, 2025·S1, 2026·S1, julho e
+  dezembro de 2026.
+- **STF:** 2023 inteiro, 2026·S2. (2024 e 2025 completos.)
+- **CNJ:** 2023·S1, 2024·S1, dez/2026.
+- **Kollemata:** ago, set e out/2026 cobertos; nov e dez/2026 e tudo antes de
+  ago/2026.
 
 ## 6. Decisões tomadas (não reabrir sem motivo)
 
@@ -337,3 +341,8 @@ Nasceram conforme a especificação: `cnj-2025-s1`, `cnj-2026-set`,
   fichas). Veio completo, já no modelo com botão de tema e de voltar,
   interruptores vinculados e chaves próprias (`KEY`/`SLUG`); só o favicon foi
   injetado. Lacuna do STF em 2024 fechada.
+- **2026-12-05** — Acrescentados `cnj-2023-s2` (Inf. 11–20/2023, 22 fichas) e
+  `cnj-2026-nov` (Inf. 16–18/2026 e atos normativos de nov/2026, 10 fichas).
+  Ambos vieram completos (tema, voltar, interruptores vinculados, números no
+  padrão CNJ); só o favicon foi injetado. A matriz de cobertura recuou sozinha
+  para 2023; lacunas da seção 5 reescritas.
